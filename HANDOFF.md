@@ -11,7 +11,7 @@ DESIGN-HANDOFF.md has the design system and the setup guides for IDX Broker and 
 - **Pages:** home, 40 club pages, 42 communities without a club (33 55+ communities plus 9 Boca and Delray gated communities), the Search pages (55+, gated, waterfront, racquets, non-equity, optional membership, no club), New Developments, Thanks.
 - **Lead form:** "Club Match" (Netlify Forms, form name `club-match`). It works, but no submissions yet, and nobody is notified yet (see step 2).
 - **Listings:** IDX Broker is approved for BeachesMLS (account ID 71715). No saved links or widgets are set up yet.
-- **Domain:** countryclubdudes.com is at GoDaddy and still forwards to the Premier Listings site.
+- **Domain:** countryclubdudes.com is live on Netlify (DNS stays at GoDaddy: A `@` → 75.2.60.5, CNAME `www` → country-club-dudes.netlify.app). `www.countryclubdudes.com` is the primary address; the bare domain redirects to it.
 
 ## Data files
 
