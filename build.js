@@ -26,7 +26,7 @@ function readPost(file) {
   return {
     slug: file.replace(/\.md$/, ''), title: meta.title || file, description: meta.description || '',
     date: meta.date || '', author: meta.author || 'The Country Club Dudes', topic: meta.topic || 'Buying guide',
-    image: meta.image || '', clubs: (meta.clubs || '').split(',').map((x) => x.trim()).filter(Boolean),
+    image: meta.image || ['jpg', 'png', 'webp'].map((x) => `journal/${file.replace(/\.md$/, '')}.${x}`).find((f) => fs.existsSync(path.join(__dirname, 'src', 'images', f))) || '', clubs: (meta.clubs || '').split(',').map((x) => x.trim()).filter(Boolean),
     draft: /^(true|yes)$/i.test(meta.draft || ''), minutes: Math.max(1, Math.round(words / 230)), body,
   };
 }
