@@ -39,7 +39,7 @@ Paragraph text with **bold**, *italic* and [a link](/clubs/boca-west/).
 | `date` | yes | `YYYY-MM-DD`. Newest articles show first. A post without a date isn't published. |
 | `author` | no | Defaults to "The Country Club Dudes". |
 | `topic` | no | Groups articles for the topic filter, e.g. Buying guide, Club comparisons, Costs & dues, 55+, Communities without a club. Defaults to "Buying guide". |
-| `image` | no | A landscape photo saved in `src/images/journal/` (2000px wide, about 300 KB). Used at the top of the article, on its card and in share previews. |
+| `image` | no | A landscape photo saved in `src/images/journal/` (2000px wide, about 300 KB). Used at the top of the article, on its card and in share previews. Easier: name the file after the article (`src/images/journal/<file-name>.jpg`) and leave this line out; the build finds it. |
 | `clubs` | no | Club or community slugs (comma-separated). They appear as cards at the end of the article. |
 | `draft` | no | `true` keeps the article off the site until you're ready. |
 
