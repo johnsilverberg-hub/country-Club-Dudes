@@ -49,16 +49,24 @@ function idxUrl(pairs) {
   pairs.forEach(([k, v]) => u.searchParams.append(k, v));
   return u.toString();
 }
-// An entry is a list of names, or { "city": "<town>", "names": [...] } when the names are common
-// enough that the search must also be limited to that town (city IDs from heroSearch.cityIds).
-const communityUrl = (slug) => {
+// An entry is a list of names, or { "city": ..., "names": [...] }. Every search is limited to the
+// town the club or community is in (its "town" field), so a common name like "STONEBRIDGE" doesn't pull
+// homes from other towns. "city" overrides that: a town, a list of towns (any of them), or [] for no
+// town filter. City IDs come from heroSearch.cityIds.
+const cityIds = () => (SEARCH.heroSearch || {}).cityIds || {};
+const communityUrl = (slug, town) => {
   const e = SUBS[slug];
   const names = Array.isArray(e) ? e : (e && e.names) || [];
   if (!names.length) return '';
-  const cityId = e && e.city && ((SEARCH.heroSearch || {}).cityIds || {})[e.city];
-  return idxUrl([...(cityId ? [['city[]', cityId]] : []), ...names.map((v) => ['a_subdivision[]', v])]);
+  const towns = e && !Array.isArray(e) && e.city !== undefined ? [].concat(e.city) : [town].filter(Boolean);
+  const ids = towns.map((t) => {
+    const id = cityIds()[t];
+    if (!id) console.warn(`IDX: no city ID for "${t}" (${slug}); add it to heroSearch.cityIds in src/search.json.`);
+    return id;
+  }).filter(Boolean);
+  return idxUrl([...ids.map((id) => ['city[]', id]), ...names.map((v) => ['a_subdivision[]', v])]);
 };
-const allHomesUrl = () => idxUrl(Object.values((SEARCH.heroSearch || {}).cityIds || {}).map((id) => ['city[]', id]));
+const allHomesUrl = () => idxUrl(Object.values(cityIds()).map((id) => ['city[]', id]));
 // Communities without a club: same fields as a club (name, slug, town, blurb, tags, idx, photo).
 const communities = readList('communities.json');
 const COMMS = { base: '/communities/', label: 'Communities' };
@@ -698,7 +706,7 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
     }
   }
   if (c.idx) return `${head(0)}\n    <div id="listings" class="idx">${c.idx}</div>`;
-  const live = communityUrl(c.slug);
+  const live = communityUrl(c.slug, c.town);
   if (live) return `${head(0)}
     <div class="listings" id="listings">
         <p class="pending">See every home for sale in ${esc(c.name)} right now, live from the MLS.</p>
@@ -716,7 +724,7 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
 // Hero "See homes for sale" button: opens the live IDX search for this club or community when there is
 // one, otherwise scrolls to the listings section on the page.
 function heroListingsBtn(c) {
-  const live = !c.idx && communityUrl(c.slug);
+  const live = !c.idx && communityUrl(c.slug, c.town);
   return live
     ? `<a class="btn gold" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale</a>`
     : `<a class="btn gold" href="#listings">See homes for sale</a>`;
