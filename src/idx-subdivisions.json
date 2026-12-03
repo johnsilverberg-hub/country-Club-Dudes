@@ -1,5 +1,5 @@
 {
- "_howto": "MLS subdivision names (exact, as BeachesMLS spells them) used to build each club or community page's live IDX search link. Use {\"city\": \"<town>\", \"names\": [...]} when a name is common to several towns.",
+ "_howto": "MLS subdivision names (exact, as BeachesMLS spells them) used to build each club or community page's live IDX search link. Every search is also limited to the club's town. Use {\"city\": ..., \"names\": [...]} to search a different town, a list of towns, or [] for no town filter.",
  "old-palm": [
   "OLD PALM 2",
   "OLD PALM 3",
@@ -187,27 +187,33 @@
   "GLENEAGLES CONDO V",
   "GLENEAGLES CONDO VI"
  ],
- "wycliffe": [
-  "ANDOVER AT WYCLIFFE CONDO",
-  "Andover at Wycliffe Golf and Country Club",
-  "Bayclay at Wycliffe Golf and Country Club",
-  "WYCLIFFE - Huntington",
-  "WYCLIFFE PAR B",
-  "WYCLIFFE PAR C",
-  "WYCLIFFE TR C",
-  "WYCLIFFE TR E",
-  "WYCLIFFE TR F",
-  "WYCLIFFE TR G",
-  "WYCLIFFE TR H",
-  "WYCLIFFE TR I",
-  "WYCLIFFE TR J",
-  "WYCLIFFE TR K",
-  "WYCLIFFE TR N",
-  "Wycliffe",
-  "Wycliffe Golf & Country Club",
-  "Wycliffe- Andover",
-  "Wycliffe- Cambridge"
- ],
+ "wycliffe": {
+  "city": [
+   "Wellington",
+   "Lake Worth"
+  ],
+  "names": [
+   "ANDOVER AT WYCLIFFE CONDO",
+   "Andover at Wycliffe Golf and Country Club",
+   "Bayclay at Wycliffe Golf and Country Club",
+   "WYCLIFFE - Huntington",
+   "WYCLIFFE PAR B",
+   "WYCLIFFE PAR C",
+   "WYCLIFFE TR C",
+   "WYCLIFFE TR E",
+   "WYCLIFFE TR F",
+   "WYCLIFFE TR G",
+   "WYCLIFFE TR H",
+   "WYCLIFFE TR I",
+   "WYCLIFFE TR J",
+   "WYCLIFFE TR K",
+   "WYCLIFFE TR N",
+   "Wycliffe",
+   "Wycliffe Golf & Country Club",
+   "Wycliffe- Andover",
+   "Wycliffe- Cambridge"
+  ]
+ },
  "aberdeen": [
   "ABERDEEN",
   "ABERDEEN / OXFORD PLACE",
@@ -829,13 +835,16 @@
    "Jupiter Country Club"
   ]
  },
- "country-club-of-florida": [
-  "VILLAGE OF GOLF",
-  "GOLF VILLAGE OF",
-  "Village of Golf",
-  "COUNTRY CLUB OF FLORIDA",
-  "Country Club of Florida"
- ],
+ "country-club-of-florida": {
+  "city": [],
+  "names": [
+   "VILLAGE OF GOLF",
+   "GOLF VILLAGE OF",
+   "Village of Golf",
+   "COUNTRY CLUB OF FLORIDA",
+   "Country Club of Florida"
+  ]
+ },
  "breakers-west": [
   "BREAKERS WEST",
   "Breakers West",

@@ -49,16 +49,24 @@ function idxUrl(pairs) {
   pairs.forEach(([k, v]) => u.searchParams.append(k, v));
   return u.toString();
 }
-// An entry is a list of names, or { "city": "<town>", "names": [...] } when the names are common
-// enough that the search must also be limited to that town (city IDs from heroSearch.cityIds).
-const communityUrl = (slug) => {
+// An entry is a list of names, or { "city": ..., "names": [...] }. Every search is limited to the
+// town the club or community is in (its "town" field), so a common name like "STONEBRIDGE" doesn't pull
+// homes from other towns. "city" overrides that: a town, a list of towns (any of them), or [] for no
+// town filter. City IDs come from heroSearch.cityIds.
+const cityIds = () => (SEARCH.heroSearch || {}).cityIds || {};
+const communityUrl = (slug, town) => {
   const e = SUBS[slug];
   const names = Array.isArray(e) ? e : (e && e.names) || [];
   if (!names.length) return '';
-  const cityId = e && e.city && ((SEARCH.heroSearch || {}).cityIds || {})[e.city];
-  return idxUrl([...(cityId ? [['city[]', cityId]] : []), ...names.map((v) => ['a_subdivision[]', v])]);
+  const towns = e && !Array.isArray(e) && e.city !== undefined ? [].concat(e.city) : [town].filter(Boolean);
+  const ids = towns.map((t) => {
+    const id = cityIds()[t];
+    if (!id) console.warn(`IDX: no city ID for "${t}" (${slug}); add it to heroSearch.cityIds in src/search.json.`);
+    return id;
+  }).filter(Boolean);
+  return idxUrl([...ids.map((id) => ['city[]', id]), ...names.map((v) => ['a_subdivision[]', v])]);
 };
-const allHomesUrl = () => idxUrl(Object.values((SEARCH.heroSearch || {}).cityIds || {}).map((id) => ['city[]', id]));
+const allHomesUrl = () => idxUrl(Object.values(cityIds()).map((id) => ['city[]', id]));
 // Communities without a club: same fields as a club (name, slug, town, blurb, tags, idx, photo).
 const communities = readList('communities.json');
 const COMMS = { base: '/communities/', label: 'Communities' };
@@ -138,11 +146,21 @@ function heroMedia() {
 
 const PHONES = { shawn: ['(201) 446-0393', '+12014460393'], john: ['(973) 479-9839', '+19734799839'] };
 
-// Clubs grouped by town, biggest towns first.
-function byTown(list) {
+// Towns listed south to north along the county. A town not listed here sorts after these, A to Z.
+const TOWN_ORDER = [
+  'Boca Raton', 'Highland Beach', 'Delray Beach', 'Gulf Stream', 'Boynton Beach', 'Ocean Ridge',
+  'Lantana', 'Manalapan', 'Lake Worth', 'Lake Worth Beach', 'Greenacres', 'Wellington',
+  'Royal Palm Beach', 'Loxahatchee', 'Westlake', 'West Palm Beach', 'Palm Beach', 'Riviera Beach',
+  'Lake Park', 'North Palm Beach', 'Palm Beach Gardens', 'Juno Beach', 'Jupiter', 'Jupiter Island', 'Tequesta',
+];
+const townRank = (t) => { const i = TOWN_ORDER.indexOf(t); return i === -1 ? TOWN_ORDER.length : i; };
+const townSort = (a, b) => townRank(a) - townRank(b) || a.localeCompare(b);
+
+// Clubs grouped by town, south to north. bySize: biggest towns first (used to pick home page reels).
+function byTown(list, { bySize = false } = {}) {
   const groups = {};
   for (const c of list) (groups[c.town] = groups[c.town] || []).push(c);
-  return Object.entries(groups).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+  return Object.entries(groups).sort((a, b) => (bySize ? b[1].length - a[1].length : 0) || townSort(a[0], b[0]));
 }
 
 function layout({ title, description, body, image, type = 'website', noindex = false, jsonld = '' }) {
@@ -452,7 +470,7 @@ function heroSearch() {
     ...clubs.map((c) => ({ n: c.name, t: c.town, u: `${CLUBS.base}${c.slug}/`, k: 'Club' })),
     ...communities.map((c) => ({ n: c.name, t: c.town, u: `${COMMS.base}${c.slug}/`, k: 'Community' })),
   ];
-  const towns = [...new Set([...clubs, ...communities].map((c) => c.town))].sort();
+  const towns = [...new Set([...clubs, ...communities].map((c) => c.town))].sort(townSort);
   const tabs = { club: (hs.tabs || {}).club || IDX.links['search-club'] || '', noClub: (hs.tabs || {}).noClub || IDX.links['search-noClub'] || '' };
   const cfg = { action: hs.action || IDX.resultsUrl || '', params: hs.params || {}, tabs, fixed: hs.fixed || {}, cityIds: hs.cityIds || {}, places, towns };
   return `<form class="hero-search" role="search" action="/search/" method="get" novalidate>
@@ -486,7 +504,7 @@ function homePage() {
   // then one reel per town. A cover image at src/images/reels/<slug>.jpg is used when present.
   const withReel = clubs.filter((c) => c.reel);
   const picked = withReel.filter((c) => c.featuredReel);
-  for (const [, list] of byTown(clubs)) {
+  for (const [, list] of byTown(clubs, { bySize: true })) {
     const c = list.find((x) => x.reel && !picked.includes(x));
     if (c && picked.length < 4) picked.push(c);
   }
@@ -716,7 +734,7 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
     }
   }
   if (c.idx) return `${head(0)}\n    <div id="listings" class="idx">${c.idx}</div>`;
-  const live = communityUrl(c.slug);
+  const live = communityUrl(c.slug, c.town);
   if (live) return `${head(0)}
     <div class="listings" id="listings">
         <p class="pending">See every home for sale in ${esc(c.name)} right now, live from the MLS.</p>
@@ -734,7 +752,7 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
 // Hero "See homes for sale" button: opens the live IDX search for this club or community when there is
 // one, otherwise scrolls to the listings section on the page.
 function heroListingsBtn(c) {
-  const live = !c.idx && communityUrl(c.slug);
+  const live = !c.idx && communityUrl(c.slug, c.town);
   return live
     ? `<a class="btn gold" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale</a>`
     : `<a class="btn gold" href="#listings">See homes for sale</a>`;
