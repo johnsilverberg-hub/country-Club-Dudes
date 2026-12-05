@@ -422,7 +422,7 @@ footer .brand{margin-bottom:16px;color:var(--cream)}
 .post-hero h1{font-size:clamp(36px,4.6vw,58px)}
 .post-byline{font-size:14px;color:rgba(253,251,245,.7)}
 .post-cover{margin-top:-56px;position:relative;z-index:2}
-.post-cover img{width:100%;max-height:560px;object-fit:cover;border-radius:24px}
+.post-cover img{width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:24px}
 .post-band{padding-top:clamp(56px,6vw,80px)}
 .post-layout{display:flex;justify-content:center}
 .prose{width:100%;max-width:720px;font-size:18px;line-height:1.75;color:#1f3a2b}
