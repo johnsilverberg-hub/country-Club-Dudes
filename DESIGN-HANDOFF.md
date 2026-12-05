@@ -126,7 +126,7 @@ All optional. Add them whenever they're ready; the site fills them in on the nex
 | `membership` | `"Mandatory with the home"` | Membership at a glance |
 | `equity` | `"Equity"` | Membership at a glance |
 | `verified` | `"November 2026"` | Membership at a glance |
-| `scorecard` | `{"Golf": "Two 18-hole courses", "Dining": "..."}` | The Scorecard. Keys: `Golf`, `Tennis, pickleball & padel`, `Fitness & spa`, `Pools`, `Dining`, `Kids & family`, `Social & events`, `Security & gates` |
+| `scorecard` | `{"Golf": "Two 18-hole courses", "Dining": "..."}` | The Scorecard. Keys: `Golf`, `Racquets`, `Fitness & spa`, `Pools`, `Dining`, `Boating & marina`, `Kids & family`, `Social & events`, `Security & gates` |
 | `featuredReel` | `true` | Puts the club's reel in "Inside the gates" (only needed if Behold isn't set up) |
 | `idx`, `reel`, `status` | (existing) | Unchanged. `idx` is now the fallback when there's no `src/listings/<slug>.json` |
 
