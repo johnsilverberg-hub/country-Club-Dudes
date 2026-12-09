@@ -842,9 +842,11 @@ const CONSENT = 'By checking this box, I agree that Country Club Dudes and Premi
 
 // Fee and dues request. Same Netlify form as Club Match ("club-match"), so it reaches John, Shawn
 // and Follow Up Boss through the same notifications. "request" says which form the lead used.
-function feeForm(club) {
+// After sending, the lead lands on that club's own thank-you page (feeThanksPage), whose
+// "Keep browsing" button returns them to the club page they came from.
+function feeForm(club, section = CLUBS) {
   const id = `fees-${club.slug}`;
-  return `<form name="club-match" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company" class="fee-form">
+  return `<form name="club-match" method="POST" action="${section.base}${club.slug}/thanks/" data-netlify="true" netlify-honeypot="company" class="fee-form">
       <input type="hidden" name="form-name" value="club-match">
       <input type="hidden" name="club" value="${esc(club.name)}">
       <input type="hidden" name="request" value="Membership fees and dues schedule">
@@ -860,7 +862,7 @@ function feeForm(club) {
     </form>`;
 }
 
-function feeGate(club) {
+function feeGate(club, section = CLUBS) {
   return `<section class="band dark-2 fee-gate" id="fees">
   <div class="wrap">
     <div class="fee-copy">
@@ -874,7 +876,7 @@ function feeGate(club) {
       </ul>
       <p class="contact-line">Rather talk? Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.</p>
     </div>
-    ${feeForm(club)}
+    ${feeForm(club, section)}
   </div>
 </section>
 `;
@@ -1029,7 +1031,7 @@ ${tagRow(club)}
   </div>
 </section>
 
-${feeGate(club)}${introSection(club)}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
+${feeGate(club, section)}${introSection(club)}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
 <section class="band sand">
   <div class="wrap">
 ${homesIntro(club)}    ${listings}
@@ -1542,17 +1544,44 @@ function thanksPage() {
   });
 }
 
+// Thank-you page for the fees and dues form on one club (or development) page. noindex and left
+// out of the sitemap. "Keep browsing" goes back to that club; the text link goes to the full list.
+function feeThanksPage(club, section = CLUBS) {
+  const all = section === DEVS ? 'Browse all new developments' : 'Browse all clubs';
+  return layout({
+    title: `Thanks | ${club.name} | Country Club Dudes`,
+    description: `Thanks for requesting the ${club.name} fees and dues schedule.`,
+    noindex: true,
+    body: `
+<section class="page-hero dark" style="min-height:60vh">
+  <div class="wrap">
+    <p class="eyebrow">Fees &amp; dues request received</p>
+    <h1>Got it. We'll be in touch soon.</h1>
+    <p class="lede">John or Shawn will send you the current ${esc(club.name)} membership fees and dues schedule, usually the same day.</p>
+    <div class="cta-row"><a class="btn gold" href="${section.base}${club.slug}/">Keep browsing ${esc(club.name)}</a></div>
+    <p class="hero-alt" style="margin-top:18px"><a class="text-link" href="${section.base}">${all}</a></p>
+  </div>
+</section>`,
+  });
+}
+
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 fs.copyFileSync(path.join(SRC, 'styles.css'), path.join(OUT, 'styles.css'));
 if (fs.existsSync(path.join(SRC, 'images'))) fs.cpSync(path.join(SRC, 'images'), path.join(OUT, 'images'), { recursive: true });
 write('index.html', homePage());
 write('clubs/index.html', clubsIndex());
-for (const club of clubs) write(`clubs/${club.slug}/index.html`, clubPage(club));
+for (const club of clubs) {
+  write(`clubs/${club.slug}/index.html`, clubPage(club));
+  write(`clubs/${club.slug}/thanks/index.html`, feeThanksPage(club));
+}
 // New Developments is hidden until src/developments.json has at least one entry.
 if (developments.length) {
   write('new-developments/index.html', developmentsIndex());
-  for (const dev of developments) write(`new-developments/${dev.slug}/index.html`, clubPage(dev, DEVS));
+  for (const dev of developments) {
+    write(`new-developments/${dev.slug}/index.html`, clubPage(dev, DEVS));
+    write(`new-developments/${dev.slug}/thanks/index.html`, feeThanksPage(dev, DEVS));
+  }
 }
 write('search/index.html', searchAllPage());
 write('search/no-club/index.html', noClubPage());
