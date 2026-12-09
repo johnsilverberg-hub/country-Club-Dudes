@@ -1,0 +1,99 @@
+{
+ "membership": "Required for new buyers",
+ "stats": [
+  [
+   "36",
+   "Holes of golf"
+  ],
+  [
+   "8",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "2023",
+   "Woods Course reopened"
+  ],
+  [
+   "Golf",
+   "Standard membership"
+  ]
+ ],
+ "intro": {
+  "head": "Two courses in west Boca Raton",
+  "body": [
+   "Boca Woods Country Club is a gated golf community in west Boca Raton with two championship courses, the Lakes and the Woods. The Woods Course reopened in December 2023 after a Rees Jones renovation.",
+   "Off the course there are 8 Har-Tru tennis courts, pickleball, a renovated clubhouse with fine and casual dining, a fitness center, a spa and a game room."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two courses, the Lakes and the Woods",
+  "Racquets": "8 Har-Tru tennis courts and pickleball",
+  "Fitness & spa": "Fitness center and spa",
+  "Dining": "Renovated clubhouse with fine and casual dining",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Woods Course",
+   "where": "Inside the gates",
+   "by": "Rees Jones renovation, reopened December 2023",
+   "body": "Reopened in December 2023 after a Rees Jones renovation."
+  },
+  {
+   "name": "The Lakes Course",
+   "where": "Inside the gates",
+   "by": "Championship course",
+   "body": "The club's second 18, with many homes along its fairways."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is mandatory for new buyers.",
+   "Golf is the standard membership. Social memberships have mostly closed to new purchasers."
+  ],
+  [
+   "Some older homes are different.",
+   "Homes bought before membership became mandatory may carry a social or tennis membership. Ask us about the home you like."
+  ],
+  [
+   "Part of it may come back.",
+   "Reports describe a refundable portion when you sell. We'll confirm the current terms."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Boca Woods",
+  "body": [
+   "Single-family homes, many on the Lakes or Woods courses.",
+   "Ask us which streets back up to the golf and which face the lakes."
+  ]
+ },
+ "faq": [
+  [
+   "Is membership mandatory at Boca Woods?",
+   "Yes, for new buyers. Golf is the standard membership."
+  ],
+  [
+   "How many golf courses does Boca Woods have?",
+   "Two: the Lakes Course and the Woods Course. The Woods reopened in December 2023 after a Rees Jones renovation."
+  ],
+  [
+   "Does Boca Woods have tennis and pickleball?",
+   "Yes. There are 8 Har-Tru tennis courts and pickleball."
+  ],
+  [
+   "Is Boca Woods gated?",
+   "Yes. It's a gated golf community in west Boca Raton."
+  ],
+  [
+   "What are the membership fees and dues at Boca Woods?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current membership fees and dues schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.tomdayproperties.com/boca-woods-country-club/",
+  "https://isabellascott.com/boca-woods-country-club-membership/",
+  "https://golflifenavigators.com/composite/boca-woods-country-club/",
+  "https://koolik.com/blog/membership-fees-at-boca-ratons-other-country-clubs-polo-club-boca-pointe-stonebridge-boca-woods-boca-grove-and-more-2026/"
+ ],
+ "seoDescription": "Boca Woods Country Club homes for sale in Boca Raton, FL. Two golf courses, 8 tennis courts and a renovated clubhouse. Get the current fees and dues."
+}

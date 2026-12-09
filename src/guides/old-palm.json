@@ -1,0 +1,88 @@
+{
+ "equity": "Equity club",
+ "stats": [
+  [
+   "650",
+   "Acres, gated"
+  ],
+  [
+   "About 314",
+   "Estate homes"
+  ],
+  [
+   "18 + 1",
+   "Holes, with a bye hole"
+  ],
+  [
+   "33",
+   "Acre practice facility"
+  ]
+ ],
+ "intro": {
+  "head": "Private golf on 650 acres in Palm Beach Gardens",
+  "body": [
+   "Old Palm Golf Club is a gated equity golf community in Palm Beach Gardens, with about 314 estate homes on 650 acres. The club keeps its membership small.",
+   "The Raymond Floyd course plays about 7,400 yards from the back tees and adds a 19th bye hole, which few clubs have. Golfers also get a 33-acre practice facility, plus clubhouse dining, fitness and a spa."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Raymond Floyd course plus a 19th bye hole and a 33-acre practice facility",
+  "Fitness & spa": "Fitness center and spa",
+  "Dining": "Clubhouse dining",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "Old Palm",
+   "where": "Inside the gates",
+   "by": "Raymond Floyd",
+   "body": "About 7,400 yards from the back tees, with a 19th bye hole."
+  }
+ ],
+ "memberNotes": [
+  [
+   "It's an equity club.",
+   "The members own the club."
+  ],
+  [
+   "The membership is small.",
+   "The club limits how many members it takes. Ask us what's open now."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Old Palm",
+  "body": [
+   "About 314 estate homes across four neighborhoods.",
+   "Most are large custom estates. Listings often run from about $4 million to well over $20 million."
+  ]
+ },
+ "faq": [
+  [
+   "Is Old Palm Golf Club an equity club?",
+   "Yes. Old Palm is an equity golf club, owned by its members."
+  ],
+  [
+   "Who designed the Old Palm golf course?",
+   "Raymond Floyd. The course plays about 7,400 yards and has a 19th bye hole."
+  ],
+  [
+   "How many homes are in Old Palm?",
+   "About 314 estate homes on 650 acres, across four neighborhoods."
+  ],
+  [
+   "Is Old Palm gated?",
+   "Yes. It's a gated golf community in Palm Beach Gardens."
+  ],
+  [
+   "What are the membership fees and dues at Old Palm?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current membership fees and dues schedule."
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Old_Palm_Golf_Club",
+  "https://members.oldpalmgc.com/",
+  "https://course.bluegolf.com/bluegolf/course/course/oldpalmgc/",
+  "https://meyerlucas.com/neighborhoods/old-palm"
+ ],
+ "seoDescription": "Old Palm Golf Club homes for sale in Palm Beach Gardens, FL. About 314 estate homes, a Raymond Floyd course and equity membership. Get fees and dues."
+}
