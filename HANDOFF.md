@@ -40,7 +40,9 @@ Every list can grow with no limit. Adding a line gives that community its own pa
 - Delete the duplicate project **nimble-pie-79e35c** (Project configuration, then Delete project). Keep **country-club-dudes**.
 
 ### 2. Send leads to John, Shawn and Follow Up Boss
-In the country-club-dudes project: **Forms**, then **Form notifications**, then **Add notification**, then **Email notification**. Add John (johnsilverberg@premierlistings.com) and Shawn. Add one more to John's Follow Up Boss lead-inbox address (Follow Up Boss, Admin, Lead Flow). Send one test lead and confirm it arrives in all three places.
+- **Email:** In Netlify, **Forms**, then **Form notifications**, then **Email notification** for John and Shawn.
+- **Follow Up Boss:** `netlify/functions/submission-created.mjs` sends every verified form submission to Follow Up Boss through its Events API (source `countryclubdudes.com`, type General Inquiry, tagged `CCD Website`, the request type and the club). It needs one environment variable in Netlify: `FUB_API_KEY` (Follow Up Boss, Admin, API). Don't also add FUB's lead-inbox email address as a notification, or every lead arrives twice.
+- Send one test lead and confirm it arrives in all three places. If it doesn't reach FUB, check Netlify, **Logs**, **Functions**, `submission-created`.
 
 ### 3. Fill in the placeholders
 These show on the live pages in square brackets until they're filled:

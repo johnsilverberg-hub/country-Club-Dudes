@@ -25,7 +25,7 @@ function readPost(file) {
   const words = body.split(/\s+/).filter(Boolean).length;
   return {
     slug: file.replace(/\.md$/, ''), title: meta.title || file, description: meta.description || '',
-    date: meta.date || '', author: meta.author || 'The Country Club Dudes', topic: meta.topic || 'Buying guide',
+    date: meta.date || '', updated: meta.updated || '', author: meta.author || 'The Country Club Dudes', topic: meta.topic || 'Buying guide',
     image: meta.image || ['jpg', 'png', 'webp'].map((x) => `journal/${file.replace(/\.md$/, '')}.${x}`).find((f) => fs.existsSync(path.join(__dirname, 'src', 'images', f))) || '', clubs: (meta.clubs || '').split(',').map((x) => x.trim()).filter(Boolean),
     draft: /^(true|yes)$/i.test(meta.draft || ''), minutes: Math.max(1, Math.round(words / 230)), body,
   };
@@ -175,13 +175,21 @@ function byTown(list, { bySize = false } = {}) {
   return Object.entries(groups).sort((a, b) => (bySize ? b[1].length - a[1].length : 0) || townSort(a[0], b[0]));
 }
 
+// Google shows about 60 characters of a title. Use the first version that fits, else the last (shortest).
+const TITLE_MAX = 60;
+const fitTitle = (...options) => options.find((t) => t.length <= TITLE_MAX) || options[options.length - 1];
+
 function layout({ title, description, body, image, type = 'website', noindex = false, jsonld = '' }) {
   const shareImg = SITE + '/images/' + (image && hasImage(image) ? image : 'share/ccd-share.jpg');
   const ga = SITE_CFG.googleAnalyticsId;
+  const gtm = SITE_CFG.googleTagManagerId;
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+${gtm ? `<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${esc(gtm)}');</script>
+<!-- End Google Tag Manager -->` : ''}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
@@ -205,6 +213,9 @@ ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 </head>
 <body>
+${gtm ? `<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${esc(gtm)}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->` : ''}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Country Club Dudes home">${brandMark()}</a>
@@ -528,7 +539,7 @@ function homePage() {
     ['Selling a club home', 'Your buyer picks the club first and the house second. We market the membership and lifestyle alongside the home.', 'Talk through a sale', '#match', 'outline'],
   ];
   return layout({
-    title: 'Palm Beach County Country Club Homes for Sale | Country Club Dudes',
+    title: fitTitle('Palm Beach County Country Club Homes for Sale | Country Club Dudes', 'Palm Beach Country Club Homes for Sale | Country Club Dudes'),
     description: `Country club homes for sale in Boca Raton, Delray Beach, Boynton Beach, Jupiter and Palm Beach Gardens. Guides to ${clubs.length} clubs, real dues, and live listings from John Silverberg and Shawn Miller.`,
     jsonld: JSON.stringify({ '@context': 'https://schema.org', '@graph': [
       { '@type': 'RealEstateAgent', '@id': `${SITE}/#business`, name: 'Country Club Dudes', url: `${SITE}/`,
@@ -986,7 +997,7 @@ function clubPage(club, section = CLUBS) {
   const listings = listingsBlock(club);
   const nearby = (section === DEVS ? developments : clubs).filter((c) => c.town === club.town && c.slug !== club.slug);
   return layout({
-    title: `${club.name} Homes for Sale, ${club.town} | Country Club Dudes`,
+    title: fitTitle(`${club.name} Homes for Sale, ${club.town} | Country Club Dudes`, `${club.name} Homes for Sale, ${club.town}`, `${club.name} Homes for Sale | Country Club Dudes`, `${club.name} Homes for Sale`),
     description: club.seoDescription || `${club.name} homes for sale in ${club.town}, FL. ${club.blurb} See live listings and get the current membership fees and dues.`,
     image: club.photo,
     jsonld: (() => {
@@ -1146,7 +1157,7 @@ function noClubPage() {
   const n = SEARCH.noClub;
   const list = communities.map((c) => ({ ...c, _type: 'community' }));
   return searchShell({
-    title: `${n.title} | Country Club Dudes`,
+    title: fitTitle(`${n.title} | Country Club Dudes`, n.title),
     description: `${n.intro} Palm Beach County homes for sale.`,
     hero: pageHero('Search', esc(n.title), esc(n.intro)),
     active: 'no-club',
@@ -1168,7 +1179,7 @@ function featurePage(cat, clubsOnly) {
       <button type="button" data-show="community" aria-pressed="false">Without a club <span>${nComm}</span></button>
     </div>`;
   return searchShell({
-    title: `${cat.title} | Country Club Dudes`,
+    title: fitTitle(`${cat.title} | Country Club Dudes`, cat.title),
     description: `${cat.intro} Palm Beach County homes for sale and community guides.`,
     hero: pageHero('Search', esc(cat.title), esc(cat.intro)),
     active: cat.slug,
@@ -1181,7 +1192,7 @@ function featurePage(cat, clubsOnly) {
 // Community without a club: hero, highlights, listings and the Club Match form.
 function communityPage(c) {
   return layout({
-    title: `${c.name} Homes for Sale, ${c.town} | Country Club Dudes`,
+    title: fitTitle(`${c.name} Homes for Sale, ${c.town} | Country Club Dudes`, `${c.name} Homes for Sale, ${c.town}`, `${c.name} Homes for Sale | Country Club Dudes`, `${c.name} Homes for Sale`),
     description: c.seoDescription || `${c.name} homes for sale in ${c.town}, FL, with no club membership required. ${c.blurb} See live listings.`,
     image: c.photo,
     jsonld: (() => {
@@ -1226,7 +1237,7 @@ function townPage(t) {
   const n = t.clubs.length;
   const intro = `${n ? `${n} country club${n === 1 ? '' : 's'}` : ''}${n && t.communities.length ? ' and ' : ''}${t.communities.length ? `${t.communities.length} communit${t.communities.length === 1 ? 'y' : 'ies'} without a club` : ''} in ${t.name}, with live listings and what membership costs.`;
   return layout({
-    title: `${t.name} Country Club Homes for Sale | Country Club Dudes`,
+    title: fitTitle(`${t.name} Country Club Homes for Sale | Country Club Dudes`, `${t.name} Country Club Homes for Sale`),
     description: `${t.name}, FL country club homes for sale: ${intro.charAt(0).toLowerCase() + intro.slice(1)}`,
     jsonld: JSON.stringify([JSON.parse(breadcrumbs([['Clubs', '/clubs/'], [t.name, `/towns/${t.slug}/`]])),
       { '@context': 'https://schema.org', '@type': 'ItemList', name: `${t.name} country clubs`,
@@ -1327,7 +1338,7 @@ function postPage(p) {
       { '@type': 'ListItem', position: 2, name: p.title, item: url }] },
   ]);
   return layout({
-    title: `${p.title} | Country Club Dudes`, description: p.description, image: p.image, type: 'article', jsonld,
+    title: fitTitle(`${p.title} | Country Club Dudes`, p.title), description: p.description, image: p.image, type: 'article', jsonld,
     body: `
 <section class="page-hero dark post-hero">
   <div class="wrap">
@@ -1337,7 +1348,7 @@ function postPage(p) {
     <p class="post-byline">${esc(p.author)} · ${fmtDate(p.date)} · ${p.minutes} min read</p>
   </div>
 </section>
-${p.image && hasImage(p.image) ? `<div class="post-cover wrap"><img src="/images/${esc(p.image)}" alt="" fetchpriority="high"></div>` : ''}
+${p.image && hasImage(p.image) ? `<div class="post-cover wrap"><img src="/images/${esc(p.image)}" alt="${esc(p.title)}" width="1440" height="810" fetchpriority="high"></div>` : ''}
 <section class="band light post-band">
   <div class="wrap post-layout">
     <article class="prose">
@@ -1472,6 +1483,12 @@ if (POSTS.length) {
   for (const p of POSTS) write(`journal/${p.slug}/index.html`, postPage(p));
 }
 const urls = ['/', '/clubs/', ...TOWNS.map((t) => `/towns/${t.slug}/`), '/search/', '/search/no-club/', ...LIVE.map((c) => `/search/${c.slug}/`), ...communities.map((c) => `/communities/${c.slug}/`), ...clubs.map((c) => `/clubs/${c.slug}/`), ...(developments.length ? ['/new-developments/', ...developments.map((d) => `/new-developments/${d.slug}/`)] : []), ...(POSTS.length ? ['/journal/', ...POSTS.map((p) => `/journal/${p.slug}/`)] : []), '/privacy/'];
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+// lastmod tells Google when to recrawl: articles use their own date (or "updated"), every other page
+// uses the date of the latest commit, which is when the site's content last changed.
+let SITE_UPDATED = new Date().toISOString().slice(0, 10);
+try { SITE_UPDATED = require('child_process').execSync('git log -1 --format=%cs', { cwd: __dirname, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim() || SITE_UPDATED; } catch (e) { /* not a git checkout: use today */ }
+const postDates = Object.fromEntries(POSTS.map((p) => [`/journal/${p.slug}/`, p.updated || p.date]));
+const lastmod = (u) => postDates[u] || SITE_UPDATED;
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`Built ${clubs.length} club pages and ${developments.length} new development pages into dist/`);
