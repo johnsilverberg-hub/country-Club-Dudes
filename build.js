@@ -25,8 +25,8 @@ function readPost(file) {
   const words = body.split(/\s+/).filter(Boolean).length;
   return {
     slug: file.replace(/\.md$/, ''), title: meta.title || file, description: meta.description || '',
-    date: meta.date || '', author: meta.author || 'The Country Club Dudes', topic: meta.topic || 'Buying guide',
-    image: meta.image || '', clubs: (meta.clubs || '').split(',').map((x) => x.trim()).filter(Boolean),
+    date: meta.date || '', updated: meta.updated || '', author: meta.author || 'The Country Club Dudes', topic: meta.topic || 'Buying guide',
+    image: meta.image || ['jpg', 'png', 'webp'].map((x) => `journal/${file.replace(/\.md$/, '')}.${x}`).find((f) => fs.existsSync(path.join(__dirname, 'src', 'images', f))) || '', clubs: (meta.clubs || '').split(',').map((x) => x.trim()).filter(Boolean),
     draft: /^(true|yes)$/i.test(meta.draft || ''), minutes: Math.max(1, Math.round(words / 230)), body,
   };
 }
@@ -49,16 +49,24 @@ function idxUrl(pairs) {
   pairs.forEach(([k, v]) => u.searchParams.append(k, v));
   return u.toString();
 }
-// An entry is a list of names, or { "city": "<town>", "names": [...] } when the names are common
-// enough that the search must also be limited to that town (city IDs from heroSearch.cityIds).
-const communityUrl = (slug) => {
+// An entry is a list of names, or { "city": ..., "names": [...] }. Every search is limited to the
+// town the club or community is in (its "town" field), so a common name like "STONEBRIDGE" doesn't pull
+// homes from other towns. "city" overrides that: a town, a list of towns (any of them), or [] for no
+// town filter. City IDs come from heroSearch.cityIds.
+const cityIds = () => (SEARCH.heroSearch || {}).cityIds || {};
+const communityUrl = (slug, town) => {
   const e = SUBS[slug];
   const names = Array.isArray(e) ? e : (e && e.names) || [];
   if (!names.length) return '';
-  const cityId = e && e.city && ((SEARCH.heroSearch || {}).cityIds || {})[e.city];
-  return idxUrl([...(cityId ? [['city[]', cityId]] : []), ...names.map((v) => ['a_subdivision[]', v])]);
+  const towns = e && !Array.isArray(e) && e.city !== undefined ? [].concat(e.city) : [town].filter(Boolean);
+  const ids = towns.map((t) => {
+    const id = cityIds()[t];
+    if (!id) console.warn(`IDX: no city ID for "${t}" (${slug}); add it to heroSearch.cityIds in src/search.json.`);
+    return id;
+  }).filter(Boolean);
+  return idxUrl([...ids.map((id) => ['city[]', id]), ...names.map((v) => ['a_subdivision[]', v])]);
 };
-const allHomesUrl = () => idxUrl(Object.values((SEARCH.heroSearch || {}).cityIds || {}).map((id) => ['city[]', id]));
+const allHomesUrl = () => idxUrl(Object.values(cityIds()).map((id) => ['city[]', id]));
 // Communities without a club: same fields as a club (name, slug, town, blurb, tags, idx, photo).
 const communities = readList('communities.json');
 const COMMS = { base: '/communities/', label: 'Communities' };
@@ -81,6 +89,19 @@ const townBeachUrl = (t) => {
   const addrs = list.flatMap((b) => b.search || []);
   return addrs.length ? idxUrl([['zipcode[]', beachTown(t).zip], ...addrs.map((v) => ['aw_address[]', v])]) : '';
 };
+
+// Town pages (/towns/<slug>/): every club and community in one town, for searches like
+// "Boca Raton country club homes for sale". Towns with fewer than two places get no page.
+const townSlug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const TOWNS = (() => {
+  const t = {};
+  for (const c of clubs) (t[c.town] = t[c.town] || { clubs: [], communities: [] }).clubs.push(c);
+  for (const c of communities) (t[c.town] = t[c.town] || { clubs: [], communities: [] }).communities.push(c);
+  return Object.entries(t).filter(([, v]) => v.clubs.length + v.communities.length >= 2)
+    .map(([name, v]) => ({ name, slug: townSlug(name), ...v }))
+    .sort((a, b) => b.clubs.length - a.clubs.length || a.name.localeCompare(b.name));
+})();
+const townHref = (town) => (TOWNS.some((t) => t.name === town) ? `/towns/${townSlug(town)}/` : '');
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -142,20 +163,38 @@ function heroMedia() {
 
 const PHONES = { shawn: ['(201) 446-0393', '+12014460393'], john: ['(973) 479-9839', '+19734799839'] };
 
-// Clubs grouped by town, biggest towns first.
-function byTown(list) {
+// Towns listed south to north along the county. A town not listed here sorts after these, A to Z.
+const TOWN_ORDER = [
+  'Boca Raton', 'Highland Beach', 'Delray Beach', 'Gulf Stream', 'Boynton Beach', 'Ocean Ridge',
+  'Lantana', 'Manalapan', 'Lake Worth', 'Lake Worth Beach', 'Greenacres', 'Wellington',
+  'Royal Palm Beach', 'Loxahatchee', 'Westlake', 'West Palm Beach', 'Palm Beach', 'Riviera Beach',
+  'Lake Park', 'North Palm Beach', 'Palm Beach Gardens', 'Juno Beach', 'Jupiter', 'Jupiter Island', 'Tequesta',
+];
+const townRank = (t) => { const i = TOWN_ORDER.indexOf(t); return i === -1 ? TOWN_ORDER.length : i; };
+const townSort = (a, b) => townRank(a) - townRank(b) || a.localeCompare(b);
+
+// Clubs grouped by town, south to north. bySize: biggest towns first (used to pick home page reels).
+function byTown(list, { bySize = false } = {}) {
   const groups = {};
   for (const c of list) (groups[c.town] = groups[c.town] || []).push(c);
-  return Object.entries(groups).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+  return Object.entries(groups).sort((a, b) => (bySize ? b[1].length - a[1].length : 0) || townSort(a[0], b[0]));
 }
+
+// Google shows about 60 characters of a title. Use the first version that fits, else the last (shortest).
+const TITLE_MAX = 60;
+const fitTitle = (...options) => options.find((t) => t.length <= TITLE_MAX) || options[options.length - 1];
 
 function layout({ title, description, body, image, type = 'website', noindex = false, jsonld = '' }) {
   const shareImg = SITE + '/images/' + (image && hasImage(image) ? image : 'share/ccd-share.jpg');
   const ga = SITE_CFG.googleAnalyticsId;
+  const gtm = SITE_CFG.googleTagManagerId;
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+${gtm ? `<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${esc(gtm)}');</script>
+<!-- End Google Tag Manager -->` : ''}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
@@ -179,6 +218,9 @@ ${jsonld ? `<script type="application/ld+json">${jsonld.replace(/</g, '\\u003c')
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 </head>
 <body>
+${gtm ? `<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${esc(gtm)}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->` : ''}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Country Club Dudes home">${brandMark()}</a>
@@ -377,6 +419,7 @@ function matchForm(club) {
   return `<form name="club-match" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
       <input type="hidden" name="form-name" value="club-match">
       <input type="hidden" name="club" value="${club ? esc(club.name) : ''}">
+      <input type="hidden" name="request" value="Club Match">
       <p class="hidden-field"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
       <fieldset>
         <legend>What matters most?</legend>
@@ -403,13 +446,12 @@ function matchForm(club) {
       <label class="consent" for="${id}-consent"><input type="checkbox" id="${id}-consent" name="consent" value="Agreed to calls, texts and email" required>
         <span>By checking this box, I agree that Country Club Dudes and Premier Listings may contact me by phone call, text message and email at the number and email above about real estate, including calls and texts sent using automated technology. Consent isn't a condition of buying or selling. Message and data rates may apply; message frequency varies. Reply STOP to opt out of texts or HELP for help. See our <a href="/privacy/">Privacy Policy</a>.</span></label>
       <button class="btn gold" type="submit">Send my Club Match</button>
-      <p class="form-msg">John gets this right away. No spam, ever.</p>
-    </form>`;
+${club ? '' : '      <p class="form-msg">John gets this right away. No spam, ever.</p>\n'}    </form>`;
 }
 
-function clubCards(list, base = CLUBS.base) {
+function clubCards(list, base = CLUBS.base, { blurb = true } = {}) {
   return `<div class="card-grid">
-${list.map((c) => `      <a class="club-card" href="${base}${c.slug}/"><span class="eyebrow">${esc(c.town)}${c.status ? ` · ${esc(c.status)}` : ''}</span><h3>${esc(c.name)}</h3><p>${esc(c.blurb)}</p><span class="go">Read the guide →</span></a>`).join('\n')}
+${list.map((c) => `      <a class="club-card" href="${base}${c.slug}/"><span class="eyebrow">${esc(c.town)}${c.status ? ` · ${esc(c.status)}` : ''}</span><h3>${esc(c.name)}</h3>${blurb ? `<p>${esc(c.blurb)}</p>` : ''}<span class="go">Read the guide →</span></a>`).join('\n')}
     </div>`;
 }
 
@@ -457,7 +499,7 @@ function heroSearch() {
     ...communities.map((c) => ({ n: c.name, t: c.town, u: `${COMMS.base}${c.slug}/`, k: 'Community' })),
     ...BEACH.buildings.map((b) => ({ n: b.name, t: b.town, u: `${BEACH_BASE}${b.slug}/`, k: 'Beach condo' })),
   ];
-  const towns = [...new Set([...clubs, ...communities].map((c) => c.town))].sort();
+  const towns = [...new Set([...clubs, ...communities].map((c) => c.town))].sort(townSort);
   const tabs = { club: (hs.tabs || {}).club || IDX.links['search-club'] || '', noClub: (hs.tabs || {}).noClub || IDX.links['search-noClub'] || '' };
   const cfg = { action: hs.action || IDX.resultsUrl || '', params: hs.params || {}, tabs, fixed: hs.fixed || {}, cityIds: hs.cityIds || {}, places, towns };
   return `<form class="hero-search" role="search" action="/search/" method="get" novalidate>
@@ -491,7 +533,7 @@ function homePage() {
   // then one reel per town. A cover image at src/images/reels/<slug>.jpg is used when present.
   const withReel = clubs.filter((c) => c.reel);
   const picked = withReel.filter((c) => c.featuredReel);
-  for (const [, list] of byTown(clubs)) {
+  for (const [, list] of byTown(clubs, { bySize: true })) {
     const c = list.find((x) => x.reel && !picked.includes(x));
     if (c && picked.length < 4) picked.push(c);
   }
@@ -503,8 +545,23 @@ function homePage() {
     ['Selling a club home', 'Your buyer picks the club first and the house second. We market the membership and lifestyle alongside the home.', 'Talk through a sale', '#match', 'outline'],
   ];
   return layout({
-    title: 'Country Club Dudes | Palm Beach County Country Club Homes',
-    description: 'Find the Palm Beach County country club that fits how you live, then the home. Club guides, real dues, and live listings from John Silverberg and Shawn Miller.',
+    title: fitTitle('Palm Beach County Country Club Homes for Sale | Country Club Dudes', 'Palm Beach Country Club Homes for Sale | Country Club Dudes'),
+    description: `Country club homes for sale in Boca Raton, Delray Beach, Boynton Beach, Jupiter and Palm Beach Gardens. Guides to ${clubs.length} clubs, real dues, and live listings from John Silverberg and Shawn Miller.`,
+    jsonld: JSON.stringify({ '@context': 'https://schema.org', '@graph': [
+      { '@type': 'RealEstateAgent', '@id': `${SITE}/#business`, name: 'Country Club Dudes', url: `${SITE}/`,
+        description: 'Palm Beach County country club real estate: club guides, membership costs and homes for sale.',
+        logo: `${SITE}/images/ccd-logo-stacked-dark.png`, image: `${SITE}/images/share/ccd-share.jpg`,
+        telephone: PHONES.john[1], priceRange: '$$$',
+        address: { '@type': 'PostalAddress', addressLocality: 'Delray Beach', addressRegion: 'FL', addressCountry: 'US' },
+        areaServed: [{ '@type': 'AdministrativeArea', name: 'Palm Beach County, Florida' }, ...[...new Set(clubs.map((c) => c.town))].map((t) => ({ '@type': 'City', name: `${t}, Florida` }))],
+        parentOrganization: { '@type': 'Organization', name: 'Premier Listings' },
+        employee: [
+          { '@type': 'Person', name: 'John Silverberg', jobTitle: 'Realtor', telephone: PHONES.john[1] },
+          { '@type': 'Person', name: 'Shawn Miller', jobTitle: 'Realtor', telephone: PHONES.shawn[1] },
+        ],
+        sameAs: ['https://www.instagram.com/countryclubdudes/'] },
+      { '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'Country Club Dudes', url: `${SITE}/`, publisher: { '@id': `${SITE}/#business` } },
+    ] }),
     body: `
 <section class="hero hero-full dark" id="top">
   ${heroMedia()}
@@ -653,7 +710,7 @@ function clubsIndex() {
 ${pageHero('Club guides', 'Every club we cover', `${clubs.length} Palm Beach County clubs, grouped by town. Pick one to see homes for sale and what membership costs.`)}
 <section class="band light">
   <div class="wrap">
-${byTown(clubs).map(([town, list]) => `    <div class="town-group"><h2>${esc(town)}</h2>
+${byTown(clubs).map(([town, list]) => `    <div class="town-group"><h2>${townHref(town) ? `<a href="${townHref(town)}">${esc(town)}</a>` : esc(town)}</h2>
     ${clubCards(list)}
     </div>`).join('\n')}
   </div>
@@ -663,7 +720,7 @@ ${byTown(clubs).map(([town, list]) => `    <div class="town-group"><h2>${esc(tow
 
 // Club scorecard rows. Fill in per club with an optional "scorecard" object in clubs.json,
 // e.g. "scorecard": {"Golf": "Two 18-hole courses", "Dining": "..."}
-const AMENITIES = ['Golf', 'Tennis, pickleball & padel', 'Fitness & spa', 'Pools', 'Dining', 'Kids & family', 'Social & events', 'Security & gates'];
+const AMENITIES = ['Golf', 'Racquets', 'Fitness & spa', 'Pools', 'Dining', 'Boating & marina', 'Kids & family', 'Social & events', 'Security & gates'];
 
 // Listings for one club or community. Three sources, in order:
 //  1. src/listings/<slug>.json, written at build time from the IDX Broker API (see DESIGN-HANDOFF.md).
@@ -675,7 +732,7 @@ const AMENITIES = ['Golf', 'Tennis, pickleball & padel', 'Fitness & spa', 'Pools
 //  3. Neither: a "coming soon" panel with the Club Match form.
 function listingsBlock(c) {
   const head = (count) => `<div class="sec-head"><div><p class="eyebrow">For sale now${count ? ` · ${count} home${count === 1 ? '' : 's'}` : ''}</p><h2 style="margin-top:12px">Homes for sale inside the gates</h2></div>
-      <p>See one you like? Ask us about the club costs that come with it before you book a showing.</p></div>`;
+      <p>See one you like? Ask us about it before you book a showing.</p></div>`;
   const file = path.join(SRC, 'listings', `${c.slug}.json`);
   if (fs.existsSync(file)) {
     const data = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -706,11 +763,10 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
     }
   }
   if (c.idx) return `${head(0)}\n    <div id="listings" class="idx">${c.idx}</div>`;
-  const live = communityUrl(c.slug);
+  const live = communityUrl(c.slug, c.town);
   if (live) return `${head(0)}
     <div class="listings" id="listings">
         <p class="pending">See every home for sale in ${esc(c.name)} right now, live from the MLS.</p>
-        <p>Find one you like? Ask us what the club and HOA costs are before you book a showing.</p>
         <div class="cta-row"><a class="btn solid" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale in ${esc(c.name)}</a><a class="btn outline" href="#match">Get alerts for new listings</a></div>
       </div>`;
   return `${head(0)}
@@ -723,11 +779,11 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
 
 // Hero "See homes for sale" button: opens the live IDX search for this club or community when there is
 // one, otherwise scrolls to the listings section on the page.
-function heroListingsBtn(c) {
-  const live = !c.idx && communityUrl(c.slug);
+function heroListingsBtn(c, cls = 'gold') {
+  const live = !c.idx && communityUrl(c.slug, c.town);
   return live
-    ? `<a class="btn gold" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale</a>`
-    : `<a class="btn gold" href="#listings">See homes for sale</a>`;
+    ? `<a class="btn ${cls}" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale</a>`
+    : `<a class="btn ${cls}" href="#listings">See homes for sale</a>`;
 }
 
 // Membership at a glance: only the facts that are filled in. Hidden entirely when there are none
@@ -762,7 +818,7 @@ function scorecardSection(club) {
       <h2>The Scorecard</h2>
       <hr class="rule">
       <p>Amenities at a glance, hole by hole. Offerings change, so confirm before you buy.</p>
-      <div class="cta-row"><a class="btn solid sm" href="#match">Ask us how it compares</a></div>
+      <div class="cta-row"><a class="btn gold sm" href="#fees">Get the fees and dues</a></div>
     </div>
     <table class="card-table">
       <caption class="hidden-field">${esc(club.name)} amenities</caption>
@@ -777,44 +833,215 @@ ${rows.map((a, i) => `        <tr><td class="n">${i + 1}</td><td class="q">${a}<
 `;
 }
 
+// ---- Club page content sections ------------------------------------------------------------
+// Every section below is optional and only shows when its field is filled in clubs.json.
+// Facts in these fields must pass the 3-round CCD fact check before they go live (sources in "sources").
+// Membership fees and dues are never published: every club page asks for name, phone and email instead.
+
+const CONSENT = 'By checking this box, I agree that Country Club Dudes and Premier Listings may contact me by phone call, text message and email at the number and email above about real estate, including calls and texts sent using automated technology. Consent isn\'t a condition of buying or selling. Message and data rates may apply; message frequency varies. Reply STOP to opt out of texts or HELP for help. See our <a href="/privacy/">Privacy Policy</a>.';
+
+// Fee and dues request. Same Netlify form as Club Match ("club-match"), so it reaches John, Shawn
+// and Follow Up Boss through the same notifications. "request" says which form the lead used.
+function feeForm(club) {
+  const id = `fees-${club.slug}`;
+  return `<form name="club-match" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company" class="fee-form">
+      <input type="hidden" name="form-name" value="club-match">
+      <input type="hidden" name="club" value="${esc(club.name)}">
+      <input type="hidden" name="request" value="Membership fees and dues schedule">
+      <p class="hidden-field"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+      <div class="field"><label for="${id}-name">Name</label><input id="${id}-name" name="name" autocomplete="name" required></div>
+      <div class="two">
+        <div class="field"><label for="${id}-phone">Mobile</label><input id="${id}-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="field"><label for="${id}-email">Email</label><input id="${id}-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label class="consent" for="${id}-consent"><input type="checkbox" id="${id}-consent" name="consent" value="Agreed to calls, texts and email" required>
+        <span>${CONSENT}</span></label>
+      <button class="btn gold" type="submit">Send me the fees and dues</button>
+    </form>`;
+}
+
+function feeGate(club) {
+  return `<section class="band dark-2 fee-gate" id="fees">
+  <div class="wrap">
+    <div class="fee-copy">
+      <p class="eyebrow">Membership fees &amp; dues</p>
+      <h2>Get the current ${esc(club.name)} fees and dues schedule.</h2>
+      <p class="intro">Club fees and dues change, so we don't post them here. Tell us where to send them and we'll get you the current membership fees and dues schedule for ${esc(club.name)}.</p>
+      <ul class="fee-list">
+        <li>Membership fees</li>
+        <li>Dues schedule</li>
+        <li>How ${esc(club.name)} compares with other clubs in ${esc(club.town)}</li>
+      </ul>
+      <p class="contact-line">Rather talk? Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.</p>
+    </div>
+    ${feeForm(club)}
+  </div>
+</section>
+`;
+}
+
+// Slim CTA strip that jumps back to the fee form.
+function feeBand(club, line) {
+  return `<section class="band dark fee-band">
+  <div class="wrap">
+    <div><p class="eyebrow">Membership fees &amp; dues</p><h3>${line || `Want the current ${esc(club.name)} fees and dues?`}</h3></div>
+    <a class="btn gold" href="#fees">Get the fees and dues</a>
+  </div>
+</section>
+`;
+}
+
+function statsStrip(club) {
+  if (!(club.stats || []).length) return '';
+  return `    <div class="stats" style="grid-template-columns:repeat(${club.stats.length},minmax(0,1fr))">
+${club.stats.map(([v, k]) => `      <div><strong>${esc(v)}</strong><span>${esc(k)}</span></div>`).join('\n')}
+    </div>
+`;
+}
+
+function introSection(club) {
+  const i = club.intro; const ins = club.insider;
+  if (!i && !ins && !(club.stats || []).length) return '';
+  return `<section class="band light">
+  <div class="wrap">
+${statsStrip(club)}${i || ins ? `    <div class="split club-intro">
+      <div class="split-intro">
+        <p class="eyebrow">The club</p>
+        ${i ? `<h2>${esc(i.head)}</h2>` : ''}
+        <hr class="rule">
+      </div>
+      <div class="intro-body">
+${i ? i.body.map((p) => `        <p>${esc(p)}</p>`).join('\n') : ''}
+${ins ? `        <aside class="insider">
+          <p class="eyebrow">The insider take</p>
+          <h3>${esc(ins.head)}</h3>
+          <p>${esc(ins.body)}</p>
+          <a class="btn solid sm" href="#fees">Get the fees and dues</a>
+        </aside>` : ''}
+      </div>
+    </div>
+` : ''}  </div>
+</section>
+`;
+}
+
+function coursesSection(club) {
+  if (!(club.courses || []).length) return '';
+  return `<section class="band light" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">The golf</p><h2 style="margin-top:12px">${club.courses.length === 1 ? 'The course' : `${club.courses.length} courses`}</h2></div>${club.coursesNote ? `<p>${esc(club.coursesNote)}</p>` : ''}</div>
+    <div class="card-grid">
+${club.courses.map((c) => `      <article class="course-card"><span class="eyebrow">${esc(c.where)}</span><h3>${esc(c.name)}</h3><p class="by">${esc(c.by)}</p><p>${esc(c.body)}</p></article>`).join('\n')}
+    </div>
+  </div>
+</section>
+`;
+}
+
+function membershipSection(club) {
+  if (!(club.memberNotes || []).length) return '';
+  return `<section class="band light">
+  <div class="wrap split">
+    <div class="split-intro">
+      <p class="eyebrow">Membership</p>
+      <h2>What to know before you join</h2>
+      <hr class="rule">
+      <p>We don't publish fees or dues because they change. Ask us and we'll send the current schedule.</p>
+      <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
+    </div>
+    <ul class="notes">
+${club.memberNotes.map(([b, t]) => `      <li><strong>${esc(b)}</strong> ${esc(t)}</li>`).join('\n')}
+    </ul>
+  </div>
+</section>
+`;
+}
+
+function homesIntro(club) {
+  const h = club.homes;
+  if (!h) return '';
+  return `    <div class="sec-head homes-head"><div><p class="eyebrow">Real estate</p><h2 style="margin-top:12px">${esc(h.head)}</h2></div><div class="homes-body">${h.body.map((p) => `<p>${esc(p)}</p>`).join('')}</div></div>
+`;
+}
+
+function locationSection(club) {
+  if (!(club.location || []).length) return '';
+  return `<section class="band light">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">Location</p><h2 style="margin-top:12px">Where it is</h2></div></div>
+    <div class="glance loc" style="grid-template-columns:repeat(${club.location.length},minmax(0,1fr))">
+${club.location.map(([k, v]) => `      <div><span class="eyebrow">${esc(k)}</span><p>${esc(v)}</p></div>`).join('\n')}
+    </div>
+  </div>
+</section>
+`;
+}
+
+function faqSection(club) {
+  if (!(club.faq || []).length) return '';
+  return `<section class="band light" style="padding-top:0">
+  <div class="wrap split">
+    <div class="split-intro">
+      <p class="eyebrow">FAQ</p>
+      <h2>${esc(club.name)} questions, answered</h2>
+      <hr class="rule">
+      <div class="cta-row"><a class="btn solid sm" href="#fees">Get the fees and dues</a></div>
+    </div>
+    <div class="faq">
+${club.faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
+    </div>
+  </div>
+</section>
+`;
+}
+
+function faqJsonld(club) {
+  return (club.faq || []).length ? { '@type': 'FAQPage', mainEntity: club.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : null;
+}
+
 function clubPage(club, section = CLUBS) {
   const listings = listingsBlock(club);
   const nearby = (section === DEVS ? developments : clubs).filter((c) => c.town === club.town && c.slug !== club.slug);
   return layout({
-    title: `${club.name} Homes for Sale, ${club.town} | Country Club Dudes`,
-    description: `${club.name} in ${club.town}: homes for sale, membership, and what it's like to live there.`,
+    title: fitTitle(`${club.name} Homes for Sale, ${club.town} | Country Club Dudes`, `${club.name} Homes for Sale, ${club.town}`, `${club.name} Homes for Sale | Country Club Dudes`, `${club.name} Homes for Sale`),
+    description: club.seoDescription || `${club.name} homes for sale in ${club.town}, FL. ${club.blurb} See live listings and get the current membership fees and dues.`,
     image: club.photo,
+    jsonld: (() => {
+      const crumbs = breadcrumbs([[section.label, section.base], ...(townHref(club.town) && section === CLUBS ? [[club.town, townHref(club.town)]] : []), [club.name, `${section.base}${club.slug}/`]]);
+      const faq = faqJsonld(club);
+      return faq ? JSON.stringify({ '@context': 'https://schema.org', '@graph': [JSON.parse(crumbs), faq] }) : crumbs;
+    })(),
     body: `
 <section class="hero club-hero dark${heroClass(club.photo)}">
   <div class="wrap">
     <div class="hero-copy">
-      <p class="crumbs"><a href="${section.base}">${section.label}</a> / ${esc(club.town)}</p>
+      <p class="crumbs"><a href="${section.base}">${section.label}</a> / ${townHref(club.town) && section === CLUBS ? `<a href="${townHref(club.town)}">${esc(club.town)}</a>` : esc(club.town)}</p>
       <p class="eyebrow">${esc(club.town)}${club.status ? ` · ${esc(club.status)}` : ''}</p>
       <h1>${esc(club.name)}</h1>
       <p class="lede">${esc(club.blurb)}</p>
 ${tagRow(club)}
       <div class="cta-row">
-        ${heroListingsBtn(club)}
-        <a class="btn outline" href="#match">Ask about this club</a>
+        <a class="btn gold" href="#fees">Get membership fees &amp; dues</a>
+        ${heroListingsBtn(club, 'outline')}
       </div>
     </div>
     ${photo(club.photo, club.name, `${club.name}: clubhouse, course or aerial`)}
   </div>
 </section>
 
-${glanceSection(club)}${scorecardSection(club)}
+${feeGate(club)}${introSection(club)}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
 <section class="band sand">
   <div class="wrap">
-    ${listings}
+${homesIntro(club)}    ${listings}
   </div>
 </section>
-
+${locationSection(club)}${faqSection(club)}
 ${matchSection(club)}
 ${nearby.length ? `
 <section class="band light">
   <div class="wrap">
     <div class="sec-head"><h2>More clubs in ${esc(club.town)}</h2><p><a class="text-link" href="/clubs/">See all clubs →</a></p></div>
-    ${clubCards(nearby.slice(0, 3), section.base)}
+    ${clubCards(nearby.slice(0, 3), section.base, { blurb: false })}
   </div>
 </section>` : ''}`,
   });
@@ -937,7 +1164,7 @@ function noClubPage() {
   const n = SEARCH.noClub;
   const list = communities.map((c) => ({ ...c, _type: 'community' }));
   return searchShell({
-    title: `${n.title} | Country Club Dudes`,
+    title: fitTitle(`${n.title} | Country Club Dudes`, n.title),
     description: `${n.intro} Palm Beach County homes for sale.`,
     hero: pageHero('Search', esc(n.title), esc(n.intro)),
     active: 'no-club',
@@ -959,7 +1186,7 @@ function featurePage(cat, clubsOnly) {
       <button type="button" data-show="community" aria-pressed="false">Without a club <span>${nComm}</span></button>
     </div>`;
   return searchShell({
-    title: `${cat.title} | Country Club Dudes`,
+    title: fitTitle(`${cat.title} | Country Club Dudes`, cat.title),
     description: `${cat.intro} Palm Beach County homes for sale and community guides.`,
     hero: pageHero('Search', esc(cat.title), esc(cat.intro)),
     active: cat.slug,
@@ -972,14 +1199,15 @@ function featurePage(cat, clubsOnly) {
 // Community without a club: hero, highlights, listings and the Club Match form.
 function communityPage(c) {
   return layout({
-    title: `${c.name} Homes for Sale, ${c.town} | Country Club Dudes`,
-    description: `${c.name} in ${c.town}: homes for sale and what it's like to live there.`,
+    title: fitTitle(`${c.name} Homes for Sale, ${c.town} | Country Club Dudes`, `${c.name} Homes for Sale, ${c.town}`, `${c.name} Homes for Sale | Country Club Dudes`, `${c.name} Homes for Sale`),
+    description: `${c.name} homes for sale in ${c.town}, FL, with no club membership required. ${c.blurb} See live listings.`,
     image: c.photo,
+    jsonld: breadcrumbs([['Communities without a club', '/search/no-club/'], ...(townHref(c.town) ? [[c.town, townHref(c.town)]] : []), [c.name, `/communities/${c.slug}/`]]),
     body: `
 <section class="hero club-hero dark${heroClass(c.photo)}">
   <div class="wrap">
     <div class="hero-copy">
-      <p class="crumbs"><a href="/search/no-club/">Communities without a club</a> / ${esc(c.town)}</p>
+      <p class="crumbs"><a href="/search/no-club/">Communities without a club</a> / ${townHref(c.town) ? `<a href="${townHref(c.town)}">${esc(c.town)}</a>` : esc(c.town)}</p>
       <p class="eyebrow">${esc(c.town)} · No club membership</p>
       <h1>${esc(c.name)}</h1>
       <p class="lede">${esc(c.blurb)}</p>
@@ -1018,6 +1246,42 @@ ${towns.map((t) => {
     ${beachCards(townBuildings(t.town))}
     </div>`;
   }).join('\n')}
+  </div>
+</section>
+${matchSection(null)}`,
+  });
+}
+
+// BreadcrumbList schema from [name, path] pairs.
+function breadcrumbs(items) {
+  return JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: items.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + p })) });
+}
+
+// One town: its clubs, its communities without a club, and a live search of every home for sale there.
+function townPage(t) {
+  const cityId = ((SEARCH.heroSearch || {}).cityIds || {})[t.name];
+  const all = cityId ? idxUrl([['city[]', cityId]]) : '';
+  const n = t.clubs.length;
+  const intro = `${n ? `${n} country club${n === 1 ? '' : 's'}` : ''}${n && t.communities.length ? ' and ' : ''}${t.communities.length ? `${t.communities.length} communit${t.communities.length === 1 ? 'y' : 'ies'} without a club` : ''} in ${t.name}, with live listings and what membership costs.`;
+  return layout({
+    title: fitTitle(`${t.name} Country Club Homes for Sale | Country Club Dudes`, `${t.name} Country Club Homes for Sale`),
+    description: `${t.name}, FL country club homes for sale: ${intro.charAt(0).toLowerCase() + intro.slice(1)}`,
+    jsonld: JSON.stringify([JSON.parse(breadcrumbs([['Clubs', '/clubs/'], [t.name, `/towns/${t.slug}/`]])),
+      { '@context': 'https://schema.org', '@type': 'ItemList', name: `${t.name} country clubs`,
+        itemListElement: t.clubs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${SITE}/clubs/${c.slug}/` })) }]),
+    body: `
+${pageHero(`${esc(t.name)}, Florida`, `${esc(t.name)} country club homes`, esc(intro.charAt(0).toUpperCase() + intro.slice(1)))}
+<section class="band light">
+  <div class="wrap">
+${all ? `    <div class="cta-row" style="margin-bottom:32px"><a class="btn solid" href="${esc(all)}" target="_blank" rel="noopener">See every home for sale in ${esc(t.name)}</a><a class="btn outline" href="#match">Help me pick a club</a></div>
+` : ''}${n ? `    <div class="town-group"><h2>Country clubs in ${esc(t.name)}</h2>
+    ${clubCards(t.clubs)}
+    </div>
+` : ''}${t.communities.length ? `    <div class="town-group"><h2>${esc(t.name)} communities without a club</h2>
+    ${clubCards(t.communities, COMMS.base)}
+    </div>
+` : ''}    <p><a class="text-link" href="/clubs/">See clubs in every town →</a></p>
   </div>
 </section>
 ${matchSection(null)}`,
@@ -1159,7 +1423,7 @@ function postPage(p) {
       { '@type': 'ListItem', position: 2, name: p.title, item: url }] },
   ]);
   return layout({
-    title: `${p.title} | Country Club Dudes`, description: p.description, image: p.image, type: 'article', jsonld,
+    title: fitTitle(`${p.title} | Country Club Dudes`, p.title), description: p.description, image: p.image, type: 'article', jsonld,
     body: `
 <section class="page-hero dark post-hero">
   <div class="wrap">
@@ -1169,7 +1433,7 @@ function postPage(p) {
     <p class="post-byline">${esc(p.author)} · ${fmtDate(p.date)} · ${p.minutes} min read</p>
   </div>
 </section>
-${p.image && hasImage(p.image) ? `<div class="post-cover wrap"><img src="/images/${esc(p.image)}" alt="" fetchpriority="high"></div>` : ''}
+${p.image && hasImage(p.image) ? `<div class="post-cover wrap"><img src="/images/${esc(p.image)}" alt="${esc(p.title)}" width="1440" height="810" fetchpriority="high"></div>` : ''}
 <section class="band light post-band">
   <div class="wrap post-layout">
     <article class="prose">
@@ -1299,6 +1563,7 @@ if (BEACH.buildings.length) {
   write('beach/index.html', beachIndex());
   for (const b of BEACH.buildings) write(`beach/${b.slug}/index.html`, beachPage(b));
 }
+for (const t of TOWNS) write(`towns/${t.slug}/index.html`, townPage(t));
 write('thanks/index.html', thanksPage());
 write('privacy/index.html', privacyPage());
 write('404.html', notFoundPage());
@@ -1306,7 +1571,13 @@ if (POSTS.length) {
   write('journal/index.html', journalIndex());
   for (const p of POSTS) write(`journal/${p.slug}/index.html`, postPage(p));
 }
-const urls = ['/', '/clubs/', '/search/', '/search/no-club/', ...LIVE.map((c) => `/search/${c.slug}/`), ...communities.map((c) => `/communities/${c.slug}/`), ...clubs.map((c) => `/clubs/${c.slug}/`), ...(developments.length ? ['/new-developments/', ...developments.map((d) => `/new-developments/${d.slug}/`)] : []), ...(BEACH.buildings.length ? [BEACH_BASE, ...BEACH.buildings.map((b) => `${BEACH_BASE}${b.slug}/`)] : []), ...(POSTS.length ? ['/journal/', ...POSTS.map((p) => `/journal/${p.slug}/`)] : []), '/privacy/'];
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+const urls = ['/', '/clubs/', ...TOWNS.map((t) => `/towns/${t.slug}/`), '/search/', '/search/no-club/', ...LIVE.map((c) => `/search/${c.slug}/`), ...communities.map((c) => `/communities/${c.slug}/`), ...clubs.map((c) => `/clubs/${c.slug}/`), ...(developments.length ? ['/new-developments/', ...developments.map((d) => `/new-developments/${d.slug}/`)] : []), ...(BEACH.buildings.length ? [BEACH_BASE, ...BEACH.buildings.map((b) => `${BEACH_BASE}${b.slug}/`)] : []), ...(POSTS.length ? ['/journal/', ...POSTS.map((p) => `/journal/${p.slug}/`)] : []), '/privacy/'];
+// lastmod tells Google when to recrawl: articles use their own date (or "updated"), every other page
+// uses the date of the latest commit, which is when the site's content last changed.
+let SITE_UPDATED = new Date().toISOString().slice(0, 10);
+try { SITE_UPDATED = require('child_process').execSync('git log -1 --format=%cs', { cwd: __dirname, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim() || SITE_UPDATED; } catch (e) { /* not a git checkout: use today */ }
+const postDates = Object.fromEntries(POSTS.map((p) => [`/journal/${p.slug}/`, p.updated || p.date]));
+const lastmod = (u) => postDates[u] || SITE_UPDATED;
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod(u)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`Built ${clubs.length} club pages, ${BEACH.buildings.length} beach building pages and ${developments.length} new development pages into dist/`);

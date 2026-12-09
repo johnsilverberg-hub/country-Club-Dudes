@@ -11,7 +11,7 @@ DESIGN-HANDOFF.md has the design system and the setup guides for IDX Broker and 
 - **Pages:** home, 40 club pages, 42 communities without a club (33 55+ communities plus 9 Boca and Delray gated communities), the Search pages (55+, gated, waterfront, racquets, non-equity, optional membership, no club), New Developments, Thanks.
 - **Lead form:** "Club Match" (Netlify Forms, form name `club-match`). It works, but no submissions yet, and nobody is notified yet (see step 2).
 - **Listings:** IDX Broker is approved for BeachesMLS (account ID 71715). No saved links or widgets are set up yet.
-- **Domain:** countryclubdudes.com is at GoDaddy and still forwards to the Premier Listings site.
+- **Domain:** countryclubdudes.com is live on Netlify (DNS stays at GoDaddy: A `@` → 75.2.60.5, CNAME `www` → country-club-dudes.netlify.app). `www.countryclubdudes.com` is the primary address; the bare domain redirects to it.
 
 ## Data files
 
@@ -41,7 +41,9 @@ Every list can grow with no limit. Adding a line gives that community its own pa
 - Delete the duplicate project **nimble-pie-79e35c** (Project configuration, then Delete project). Keep **country-club-dudes**.
 
 ### 2. Send leads to John, Shawn and Follow Up Boss
-In the country-club-dudes project: **Forms**, then **Form notifications**, then **Add notification**, then **Email notification**. Add John (johnsilverberg@premierlistings.com) and Shawn. Add one more to John's Follow Up Boss lead-inbox address (Follow Up Boss, Admin, Lead Flow). Send one test lead and confirm it arrives in all three places.
+- **Email:** In Netlify, **Forms**, then **Form notifications**, then **Email notification** for John and Shawn.
+- **Follow Up Boss:** `netlify/functions/submission-created.mjs` sends every verified form submission to Follow Up Boss through its Events API (source `countryclubdudes.com`, type General Inquiry, tagged `CCD Website`, the request type and the club). It needs one environment variable in Netlify: `FUB_API_KEY` (Follow Up Boss, Admin, API). Don't also add FUB's lead-inbox email address as a notification, or every lead arrives twice.
+- Send one test lead and confirm it arrives in all three places. If it doesn't reach FUB, check Netlify, **Logs**, **Functions**, `submission-created`.
 
 ### 3. Fill in the placeholders
 These show on the live pages in square brackets until they're filled:
