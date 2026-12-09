@@ -384,6 +384,32 @@ ${BEACH.buildings.length ? `      <a href="${BEACH_BASE}">Beach condos</a>\n` : 
       }
     }
 
+    // Lead forms send in the background and show "Got it" in place of the form, so the visitor
+    // stays on the page they're reading. If sending fails, the form posts the normal way and
+    // lands on its thank-you page instead.
+    document.querySelectorAll('form[data-netlify][data-done]').forEach(function (form) {
+      form.addEventListener('submit', function (e) {
+        if (!window.fetch || !window.FormData || !window.URLSearchParams) return;
+        e.preventDefault();
+        var btn = form.querySelector('button[type=submit]');
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+        fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() })
+          .then(function (r) {
+            if (!r.ok) throw new Error('send failed');
+            var box = document.createElement('div');
+            box.className = 'form-done';
+            box.setAttribute('role', 'status');
+            box.setAttribute('tabindex', '-1');
+            box.innerHTML = '<p class="eyebrow">Request received</p><h3>Got it. We’ll be in touch soon.</h3><p></p>';
+            box.querySelector('p:last-child').textContent = form.getAttribute('data-done');
+            form.innerHTML = '';
+            form.appendChild(box);
+            box.focus();
+          })
+          .catch(function () { form.submit(); });
+      });
+    });
+
     // Inside the gates: live Instagram reels from Behold. Falls back to the linked tiles.
     var grid = document.querySelector('.reels[data-feed]');
     if (grid && window.fetch) {
@@ -416,7 +442,10 @@ ${BEACH.buildings.length ? `      <a href="${BEACH_BASE}">Beach condos</a>\n` : 
 // Field names are unchanged from the original build.
 function matchForm(club) {
   const id = club ? club.slug : 'home';
-  return `<form name="club-match" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
+  const done = club
+    ? `John or Shawn will reach out about ${esc(club.name)} with current listings and membership costs, usually the same day.`
+    : 'John or Shawn will reach out with your short list, usually the same day.';
+  return `<form name="club-match" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company" data-done="${done}">
       <input type="hidden" name="form-name" value="club-match">
       <input type="hidden" name="club" value="${club ? esc(club.name) : ''}">
       <input type="hidden" name="request" value="Club Match">
@@ -846,7 +875,8 @@ const CONSENT = 'By checking this box, I agree that Country Club Dudes and Premi
 // "Keep browsing" button returns them to the club page they came from.
 function feeForm(club, section = CLUBS) {
   const id = `fees-${club.slug}`;
-  return `<form name="club-match" method="POST" action="${section.base}${club.slug}/thanks/" data-netlify="true" netlify-honeypot="company" class="fee-form">
+  const done = `John or Shawn will send you the current ${esc(club.name)} membership fees and dues schedule, usually the same day.`;
+  return `<form name="club-match" method="POST" action="${section.base}${club.slug}/thanks/" data-netlify="true" netlify-honeypot="company" class="fee-form" data-done="${done}">
       <input type="hidden" name="form-name" value="club-match">
       <input type="hidden" name="club" value="${esc(club.name)}">
       <input type="hidden" name="request" value="Membership fees and dues schedule">
