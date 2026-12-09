@@ -9,8 +9,8 @@
    "Years built"
   ],
   [
-   "10",
-   "Har-Tru tennis courts"
+   "10 + 4",
+   "Tennis and pickleball courts"
   ],
   [
    "24/7",
@@ -21,15 +21,15 @@
   "head": "A big 55+ community west of Lake Worth",
   "body": [
    "Bellaggio is a guard-gated 55+ community of about 1,100 single-family homes, built by Levitt and Sons and Ansca from 2001 to 2004. It sits on Hypoluxo Road between Lyons Road and State Road 7.",
-   "Life centers on Club Bellaggio: a ballroom, indoor and outdoor pools, a fitness center, 10 Har-Tru tennis courts, card rooms, billiards and a café. Outside there's bocce, shuffleboard, a putting green and walking and biking trails."
+   "Life centers on the clubhouse: a grand ballroom, media room, card rooms, billiards, a library and an arts and crafts room. There's a heated indoor pool with saunas, a heated outdoor pool and spa, a poolside bistro, 10 Har-Tru tennis courts, 4 pickleball courts (with a pickleball pro), and bocce and shuffleboard."
   ]
  },
  "scorecard": {
-  "Racquets": "10 Har-Tru tennis courts",
-  "Fitness & spa": "Fitness and aerobics center",
-  "Pools": "Indoor and outdoor pools",
-  "Dining": "Café at the clubhouse",
-  "Social & events": "Ballroom, card rooms, billiards, bocce and shuffleboard",
+  "Racquets": "10 Har-Tru tennis courts and 4 pickleball courts, with a pickleball pro",
+  "Fitness & spa": "Fitness center, therapy room and saunas",
+  "Pools": "Heated indoor pool, and a heated outdoor pool and spa",
+  "Dining": "Poolside bistro",
+  "Social & events": "Grand ballroom, media room, card rooms, billiards, library, bocce and shuffleboard",
   "Security & gates": "Guard-gated, 24 hours"
  },
  "homes": {
@@ -42,7 +42,7 @@
  "location": [
   [
    "Address",
-   "Hypoluxo Road, between Lyons Road and State Road 7"
+   "Bellaggio Lakes Boulevard, off Hypoluxo Road between Lyons Road and State Road 7"
   ],
   [
    "Town",
@@ -72,10 +72,13 @@
   ]
  ],
  "sources": [
+  "https://www.bellaggiohoa.com/facilities-amenities/",
+  "https://www.bellaggiohoa.com/home/",
+  "https://www.bellaggiolakeworth.com/amenities.html",
   "https://www.55places.com/florida/communities/bellaggio",
   "https://southflorida55plushomes.com/bellaggio-55-plus",
   "https://www.echofineproperties.com/communities/lake-worth/bellaggio/",
   "https://www.bocaexpert.com/bellaggio.php"
  ],
- "seoDescription": "Bellaggio homes for sale in Lake Worth, FL. A guard-gated 55+ community of about 1,100 homes with a big clubhouse and 10 tennis courts. See listings."
+ "seoDescription": "Bellaggio homes for sale in Lake Worth, FL. A guard-gated 55+ community of about 1,100 homes with 10 tennis and 4 pickleball courts. See listings."
 }

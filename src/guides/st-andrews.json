@@ -22,26 +22,31 @@
  "intro": {
   "head": "Boca Raton's guard-gated equity club",
   "body": [
-   "St. Andrews Country Club is a guard-gated equity club community in Boca Raton, with about 740 custom estate homes on more than 720 acres. Membership is required to buy and live there.",
-   "Both courses were renovated: the Palmer Course was redesigned by the Arnold Palmer Design Company in 2003, and the second course was renovated by Tommy Fazio in 2017 as part of a club improvement program of about $25 million."
+   "St. Andrews Country Club is a guard-gated, residents-only equity club in Boca Raton, with about 740 custom estate homes on more than 720 acres. Membership is required to buy and live there.",
+   "It has 36 holes: the Arnold Palmer signature Palmer Course and the Fazio II Course. Off the course there's a Golf Performance Center, clay tennis courts, a spa and salon, a fitness center, a Recreation & Aquatic Center with three pools, a Kids Club and several dining venues."
   ]
  },
  "scorecard": {
-  "Golf": "Two championship courses, the Palmer Course and a Tommy Fazio-renovated course",
-  "Security & gates": "Guard-gated community"
+  "Golf": "36 holes: the Palmer Course and the Fazio II Course, plus a Golf Performance Center",
+  "Racquets": "Clay tennis courts and a tennis program",
+  "Fitness & spa": "Full-service spa and salon and a fitness center",
+  "Pools": "Recreation & Aquatic Center with three pools",
+  "Dining": "Several dining venues",
+  "Kids & family": "Kids Club and junior golf",
+  "Security & gates": "Guard-gated, residents-only community"
  },
  "courses": [
   {
    "name": "The Palmer Course",
    "where": "Inside the gates",
-   "by": "Arnold Palmer Design Company, redesigned 2003",
-   "body": "Named for Arnold Palmer, whose design firm redesigned it in 2003."
+   "by": "Arnold Palmer signature design",
+   "body": "Set among more than 70 acres of lakes, waterways and woods."
   },
   {
-   "name": "The Fazio Course",
+   "name": "The Fazio II Course",
    "where": "Inside the gates",
-   "by": "Tommy Fazio, renovated 2017",
-   "body": "Renovated in 2017 as part of the club's improvement program."
+   "by": "Tom Fazio II",
+   "body": "Renovated, with new practice areas."
   }
  ],
  "memberNotes": [
@@ -72,7 +77,7 @@
   ],
   [
    "How many golf courses does St. Andrews have?",
-   "Two: the Palmer Course and a second course renovated by Tommy Fazio in 2017."
+   "Two 18-hole courses: the Palmer Course and the Fazio II Course."
   ],
   [
    "Is St. Andrews gated?",
@@ -88,10 +93,11 @@
   ]
  ],
  "sources": [
+  "https://www.standrewscc.com/",
+  "https://standrewscc.com/default.aspx?p=DynamicModule&pageid=48&ssid=100063&vnf=1",
+  "https://standrewscc.com/default.aspx?p=DynamicModule&pageid=35&ssid=100050&vnf=1",
   "https://koolik.com/blog/st-andrews-country-club-boca-raton-the-complete-guide-2026/",
-  "https://www.tomdayproperties.com/st-andrews-country-club/",
-  "https://gregorycfrank.com/st-andrews-country-club-boca-raton-2026-guide/",
-  "https://www.palmbeachluxury.com/communities/st-andrews-country-club/"
+  "https://www.tomdayproperties.com/st-andrews-country-club/"
  ],
  "seoDescription": "St. Andrews Country Club homes for sale in Boca Raton, FL. A guard-gated equity club with about 740 estate homes and 36 holes. Get fees and dues."
 }

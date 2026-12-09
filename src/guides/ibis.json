@@ -22,13 +22,12 @@
   "head": "54 holes of Nicklaus golf in West Palm Beach",
   "body": [
    "Ibis Golf & Country Club is a large gated community in West Palm Beach, next to the Grassy Waters Preserve. It has 33 neighborhoods and more than 1,850 homes.",
-   "Its three courses, the Heritage, the Legend and the Tradition, were all designed by the Nicklaus family. The club is in the middle of a $63 million improvement plan that began in August 2026 with the main clubhouse."
+   "Its three courses were designed by the Nicklaus family: the Legend by Jack Nicklaus, the Heritage by Jack Nicklaus II and the Tradition by Steve Nicklaus. The club is in the middle of a $63 million improvement plan that began in August 2026 with the main clubhouse."
   ]
  },
  "scorecard": {
-  "Golf": "54 holes: the Heritage, Legend and Tradition courses, all Nicklaus family designs",
-  "Racquets": "Tennis and pickleball",
-  "Fitness & spa": "Fitness center",
+  "Golf": "54 holes: the Legend, Heritage and Tradition courses, plus a driving range and short-game area",
+  "Dining": "Casual and fine dining at the clubhouse",
   "Security & gates": "Gated community"
  },
  "memberNotes": [
@@ -65,7 +64,7 @@
   ],
   [
    "How many golf courses does Ibis have?",
-   "Three: the Heritage, the Legend and the Tradition, all designed by the Nicklaus family."
+   "Three: the Legend by Jack Nicklaus, the Heritage by Jack Nicklaus II and the Tradition by Steve Nicklaus."
   ],
   [
    "How many homes are in Ibis?",
@@ -81,10 +80,32 @@
   ]
  ],
  "sources": [
+  "https://www.clubatibis.com/golf",
+  "https://www.golfdigest.com/courses/fl/the-club-at-ibis-legend-course",
   "https://ibisresales.com/",
   "https://meyerlucas.com/neighborhoods/ibis",
   "https://www.echofineproperties.com/communities/west-palm-beach-homes/ibis/",
   "https://maps.apple.com/place?place-id=I6AC098FF36ACE89C"
  ],
- "seoDescription": "Ibis Golf & Country Club homes for sale in West Palm Beach, FL. 54 holes of Nicklaus golf and 33 neighborhoods. See live listings and get fees and dues."
+ "seoDescription": "Ibis Golf & Country Club homes for sale in West Palm Beach, FL. 54 holes of Nicklaus golf and 33 neighborhoods. See live listings and get fees and dues.",
+ "courses": [
+  {
+   "name": "The Legend",
+   "where": "Inside the gates",
+   "by": "Jack Nicklaus, 1991, renovated 2017",
+   "body": "Golfweek has listed it among America's most distinctive courses."
+  },
+  {
+   "name": "The Heritage",
+   "where": "Inside the gates",
+   "by": "Jack Nicklaus II",
+   "body": "The friendlier course, used for club events and everyday rounds."
+  },
+  {
+   "name": "The Tradition",
+   "where": "Inside the gates",
+   "by": "Steve Nicklaus, 2001",
+   "body": "A par-72, links-style layout."
+  }
+ ]
 }

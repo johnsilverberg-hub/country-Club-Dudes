@@ -23,14 +23,16 @@
   "head": "Golf and a private beach club in Palm Beach Gardens",
   "body": [
    "Frenchman's Creek Beach & Country Club is a gated, residents-only club community in Palm Beach Gardens, with two golf courses and its own private beach club on the ocean in Juno Beach.",
-   "Off the course there's tennis, pickleball, a fitness center and a spa. The beach club sets it apart from most inland clubs."
+   "The 124,450-square-foot clubhouse has dining and a ballroom. There's also a 24/7 fitness center, a spa, tennis, pickleball, bocce and a dog park. The Beach Club, which the club has owned since 1986, has a heated pool, a children's swimming area and its own restaurant."
   ]
  },
  "scorecard": {
-  "Golf": "Two 18-hole courses, North and South, plus a two-level driving range",
-  "Racquets": "Tennis and pickleball",
-  "Fitness & spa": "Fitness center and spa",
-  "Social & events": "Private oceanfront beach club in Juno Beach",
+  "Golf": "Two 18-hole courses: the North by Jim Fazio and the South by Robert Cupp, plus a two-level driving range",
+  "Racquets": "Tennis and pickleball courts",
+  "Fitness & spa": "24/7 fitness center and a spa",
+  "Pools": "Heated pool and children's swimming area at the Beach Club",
+  "Dining": "Clubhouse dining and a restaurant at the Beach Club",
+  "Social & events": "Private oceanfront Beach Club in Juno Beach, ballroom, bocce and a dog park",
   "Security & gates": "Gated, residents-only community"
  },
  "memberNotes": [
@@ -61,7 +63,7 @@
   ],
   [
    "How many golf courses does Frenchman's Creek have?",
-   "Two 18-hole courses, the North and the South."
+   "Two 18-hole courses: the North by Jim Fazio and the South by Robert Cupp."
   ],
   [
    "Does Frenchman's Creek have a beach club?",
@@ -78,9 +80,25 @@
  ],
  "sources": [
   "https://www.frenchmanscreek.com/",
-  "https://www.golfdigest.com/courses/fl/frenchmans-creek-beach-and-country-club-south",
+  "https://www.frenchmanscreek.com/golf",
+  "https://www.frenchmanscreek.com/beach-club",
+  "https://www.frenchmanscreek.com/amenities",
   "https://bundle.golf/community/florida/frenchmans-creek-beach-and-country-club/",
   "https://www.palmbeachluxury.com/communities/frenchmans-creek/"
  ],
- "seoDescription": "Frenchman's Creek homes for sale in Palm Beach Gardens, FL. 36 holes of golf and a private beach club in Juno Beach. See listings and get fees and dues."
+ "seoDescription": "Frenchman's Creek homes for sale in Palm Beach Gardens, FL. 36 holes of golf and a private beach club in Juno Beach. See listings and get fees and dues.",
+ "courses": [
+  {
+   "name": "The North Course",
+   "where": "Inside the gates",
+   "by": "Jim Fazio",
+   "body": "A par 72 with more pines than palms and rolling terrain, unusual for Florida."
+  },
+  {
+   "name": "The South Course",
+   "where": "Inside the gates",
+   "by": "Robert Cupp",
+   "body": "18 tree-lined holes with water in play."
+  }
+ ]
 }

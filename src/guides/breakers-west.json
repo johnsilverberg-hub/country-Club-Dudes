@@ -5,8 +5,8 @@
    "Holes, Rees Jones course"
   ],
   [
-   "Par 72",
-   "Championship layout"
+   "7 + 2",
+   "Har-Tru tennis and pickleball courts"
   ],
   [
    "3",
@@ -14,33 +14,38 @@
   ],
   [
    "Summer",
-   "Beach Club access for golf members"
+   "Beach Club and Ocean Course access"
   ]
  ],
  "intro": {
   "head": "The Breakers' country club, in West Palm Beach",
   "body": [
-   "Breakers West is a gated country club community off Flagler Parkway in West Palm Beach, tied to The Breakers Palm Beach.",
-   "The Rees Jones course is the centerpiece. Members also get a fitness center, Har-Tru tennis, pickleball, a Junior Olympic-size pool and a Kids' Club. Golf members can use The Breakers Beach Club and the Ocean Course in the summer."
+   "Breakers West is a private club community off Flagler Parkway in West Palm Beach, tied to The Breakers Palm Beach.",
+   "The Rees Jones course is the centerpiece. The Sport & Activity Complex has an infinity pool, seven Har-Tru tennis courts, a Kids' Club and a fitness center, plus two pickleball courts. Annual golf and racquet members can use The Breakers' Beach Club and historic Ocean Golf Course from June through August."
   ]
  },
  "scorecard": {
-  "Golf": "18-hole, par-72 Rees Jones course",
-  "Racquets": "Har-Tru tennis and pickleball courts",
+  "Golf": "18-hole Rees Jones course",
+  "Racquets": "7 Har-Tru tennis courts and 2 pickleball courts",
   "Fitness & spa": "Fitness center",
-  "Pools": "Junior Olympic-size pool",
+  "Pools": "Infinity pool at the Sport & Activity Complex",
+  "Dining": "The Grille Room",
   "Kids & family": "Kids' Club",
-  "Social & events": "Summer access to The Breakers Beach Club for golf members",
+  "Social & events": "Summer access to The Breakers Beach Club and Ocean Golf Course",
   "Security & gates": "Gated community"
  },
  "memberNotes": [
   [
-   "There are several membership types.",
-   "The club lists a Rees Jones annual membership, a summer membership and a Sport & Social membership."
+   "There are three membership types.",
+   "Rees Jones Annual (golf), Sport & Social Annual (no golf) and Rees Jones Summer, May 15 to September 30."
   ],
   [
-   "Golf members get time at The Breakers.",
-   "In summer they can use The Breakers Beach Club and the Ocean Course in Palm Beach."
+   "Members get time at The Breakers.",
+   "Annual golf and racquet members can use The Breakers Beach Club and Ocean Golf Course from June through August."
+  ],
+  [
+   "No assessments or food minimums.",
+   "The club says it has no assessment fees or food and beverage minimums."
   ],
   [
    "Membership may not come with every home.",
@@ -58,10 +63,6 @@
   [
    "Address",
    "Off Flagler Parkway in West Palm Beach"
-  ],
-  [
-   "Setting",
-   "The club sits within a wildlife sanctuary"
   ]
  ],
  "faq": [
@@ -71,15 +72,15 @@
   ],
   [
    "What golf course is at Breakers West?",
-   "An 18-hole, par-72 course by Rees Jones."
+   "An 18-hole course by Rees Jones."
   ],
   [
    "Do Breakers West members get access to The Breakers?",
-   "Golf members get summer access to The Breakers Beach Club and the Ocean Course in Palm Beach."
+   "Annual golf and racquet members can use The Breakers Beach Club and the historic Ocean Golf Course from June through August."
   ],
   [
    "What amenities does Breakers West have?",
-   "A fitness center, Har-Tru tennis, pickleball, a Junior Olympic-size pool and a Kids' Club."
+   "An infinity pool, seven Har-Tru tennis courts, two pickleball courts, a fitness center, a Kids' Club and the Grille Room."
   ],
   [
    "What are the membership fees and dues at Breakers West?",
@@ -92,5 +93,5 @@
   "https://www.thepalmbeaches.com/listing/breakers-west-country-club",
   "https://breakerswestproperties.com/neighborhoods/breakers-west-country-club"
  ],
- "seoDescription": "Breakers West homes for sale in West Palm Beach, FL. A gated community with a Rees Jones course and summer access to The Breakers. Get fees and dues."
+ "seoDescription": "Breakers West homes for sale in West Palm Beach, FL. A Rees Jones course, 7 tennis courts and summer access to The Breakers. Get fees and dues."
 }

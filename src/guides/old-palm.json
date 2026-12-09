@@ -6,7 +6,7 @@
    "Acres, gated"
   ],
   [
-   "About 314",
+   "314",
    "Estate homes"
   ],
   [
@@ -14,29 +14,36 @@
    "Holes, with a bye hole"
   ],
   [
-   "33",
-   "Acre practice facility"
+   "9",
+   "Hole par-3 course, The Preserve"
   ]
  ],
  "intro": {
   "head": "Private golf on 650 acres in Palm Beach Gardens",
   "body": [
-   "Old Palm Golf Club is a gated equity golf community in Palm Beach Gardens, with about 314 estate homes on 650 acres. The club keeps its membership small.",
-   "The Raymond Floyd course plays about 7,400 yards from the back tees and adds a 19th bye hole, which few clubs have. Golfers also get a 33-acre practice facility, plus clubhouse dining, fitness and a spa."
+   "Old Palm Golf Club is a gated equity golf community in Palm Beach Gardens, with 314 estate homes across four neighborhoods on 650 acres.",
+   "The Raymond Floyd course adds a 19th bye hole, and The Preserve is a walkable 9-hole par-3 course. Practice happens at the Golf Studio, kept apart from the course, with a double-ended range, a short-game area and three practice holes. The clubhouse has dining, a spa and a fitness center, and members get a beach club at the Hilton on Singer Island."
   ]
  },
  "scorecard": {
-  "Golf": "18-hole Raymond Floyd course plus a 19th bye hole and a 33-acre practice facility",
-  "Fitness & spa": "Fitness center and spa",
+  "Golf": "18-hole Raymond Floyd course with a 19th bye hole, plus The Preserve, a 9-hole par-3 course",
+  "Fitness & spa": "Spa and fitness center at the clubhouse",
   "Dining": "Clubhouse dining",
+  "Social & events": "Beach club at the Hilton on Singer Island, and four golf casitas for guests",
   "Security & gates": "Gated community"
  },
  "courses": [
   {
-   "name": "Old Palm",
+   "name": "The Old Palm course",
    "where": "Inside the gates",
    "by": "Raymond Floyd",
-   "body": "About 7,400 yards from the back tees, with a 19th bye hole."
+   "body": "18 holes plus a 19th bye hole."
+  },
+  {
+   "name": "The Preserve",
+   "where": "Inside the gates",
+   "by": "9-hole par 3",
+   "body": "A walkable par-3 course for a quick round."
   }
  ],
  "memberNotes": [
@@ -52,7 +59,7 @@
  "homes": {
   "head": "Homes in Old Palm",
   "body": [
-   "About 314 estate homes across four neighborhoods.",
+   "314 estate homes in four neighborhoods: Golf, Isle, Grand and Custom Estates.",
    "Most are large custom estates. Listings often run from about $4 million to well over $20 million."
   ]
  },
@@ -62,12 +69,12 @@
    "Yes. Old Palm is an equity golf club, owned by its members."
   ],
   [
-   "Who designed the Old Palm golf course?",
-   "Raymond Floyd. The course plays about 7,400 yards and has a 19th bye hole."
+   "What golf is at Old Palm?",
+   "An 18-hole Raymond Floyd course with a 19th bye hole, plus The Preserve, a 9-hole par-3 course."
   ],
   [
    "How many homes are in Old Palm?",
-   "About 314 estate homes on 650 acres, across four neighborhoods."
+   "314 estate homes on 650 acres, in four neighborhoods: Golf, Isle, Grand and Custom Estates."
   ],
   [
    "Is Old Palm gated?",
@@ -79,10 +86,12 @@
   ]
  ],
  "sources": [
-  "https://en.wikipedia.org/wiki/Old_Palm_Golf_Club",
-  "https://members.oldpalmgc.com/",
-  "https://course.bluegolf.com/bluegolf/course/course/oldpalmgc/",
-  "https://meyerlucas.com/neighborhoods/old-palm"
+  "https://www.oldpalmgolfclub.com/",
+  "https://www.oldpalmgolfclub.com/golf-studio",
+  "https://www.oldpalmgolfclub.com/neighborhoods",
+  "https://www.oldpalmgolfclub.com/clubhouse",
+  "https://en.wikipedia.org/wiki/Old_Palm_Golf_Club"
  ],
- "seoDescription": "Old Palm Golf Club homes for sale in Palm Beach Gardens, FL. About 314 estate homes, a Raymond Floyd course and equity membership. Get fees and dues."
+ "seoDescription": "Old Palm Golf Club homes for sale in Palm Beach Gardens, FL. 314 estate homes, a Raymond Floyd course and equity membership. Get fees and dues.",
+ "coursesNote": "The Golf Studio has a double-ended driving range, a short-game area, three practice holes modeled on the course, and swing and putting analysis."
 }
