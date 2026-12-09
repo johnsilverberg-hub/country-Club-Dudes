@@ -391,6 +391,7 @@ function matchForm(club) {
   return `<form name="club-match" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
       <input type="hidden" name="form-name" value="club-match">
       <input type="hidden" name="club" value="${club ? esc(club.name) : ''}">
+      <input type="hidden" name="request" value="Club Match">
       <p class="hidden-field"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
       <fieldset>
         <legend>What matters most?</legend>
@@ -417,13 +418,12 @@ function matchForm(club) {
       <label class="consent" for="${id}-consent"><input type="checkbox" id="${id}-consent" name="consent" value="Agreed to calls, texts and email" required>
         <span>By checking this box, I agree that Country Club Dudes and Premier Listings may contact me by phone call, text message and email at the number and email above about real estate, including calls and texts sent using automated technology. Consent isn't a condition of buying or selling. Message and data rates may apply; message frequency varies. Reply STOP to opt out of texts or HELP for help. See our <a href="/privacy/">Privacy Policy</a>.</span></label>
       <button class="btn gold" type="submit">Send my Club Match</button>
-      <p class="form-msg">John gets this right away. No spam, ever.</p>
-    </form>`;
+${club ? '' : '      <p class="form-msg">John gets this right away. No spam, ever.</p>\n'}    </form>`;
 }
 
-function clubCards(list, base = CLUBS.base) {
+function clubCards(list, base = CLUBS.base, { blurb = true } = {}) {
   return `<div class="card-grid">
-${list.map((c) => `      <a class="club-card" href="${base}${c.slug}/"><span class="eyebrow">${esc(c.town)}${c.status ? ` · ${esc(c.status)}` : ''}</span><h3>${esc(c.name)}</h3><p>${esc(c.blurb)}</p><span class="go">Read the guide →</span></a>`).join('\n')}
+${list.map((c) => `      <a class="club-card" href="${base}${c.slug}/"><span class="eyebrow">${esc(c.town)}${c.status ? ` · ${esc(c.status)}` : ''}</span><h3>${esc(c.name)}</h3>${blurb ? `<p>${esc(c.blurb)}</p>` : ''}<span class="go">Read the guide →</span></a>`).join('\n')}
     </div>`;
 }
 
@@ -691,7 +691,7 @@ ${byTown(clubs).map(([town, list]) => `    <div class="town-group"><h2>${townHre
 
 // Club scorecard rows. Fill in per club with an optional "scorecard" object in clubs.json,
 // e.g. "scorecard": {"Golf": "Two 18-hole courses", "Dining": "..."}
-const AMENITIES = ['Golf', 'Tennis, pickleball & padel', 'Fitness & spa', 'Pools', 'Dining', 'Kids & family', 'Social & events', 'Security & gates'];
+const AMENITIES = ['Golf', 'Racquets', 'Fitness & spa', 'Pools', 'Dining', 'Boating & marina', 'Kids & family', 'Social & events', 'Security & gates'];
 
 // Listings for one club or community. Three sources, in order:
 //  1. src/listings/<slug>.json, written at build time from the IDX Broker API (see DESIGN-HANDOFF.md).
@@ -703,7 +703,7 @@ const AMENITIES = ['Golf', 'Tennis, pickleball & padel', 'Fitness & spa', 'Pools
 //  3. Neither: a "coming soon" panel with the Club Match form.
 function listingsBlock(c) {
   const head = (count) => `<div class="sec-head"><div><p class="eyebrow">For sale now${count ? ` · ${count} home${count === 1 ? '' : 's'}` : ''}</p><h2 style="margin-top:12px">Homes for sale inside the gates</h2></div>
-      <p>See one you like? Ask us about the club costs that come with it before you book a showing.</p></div>`;
+      <p>See one you like? Ask us about it before you book a showing.</p></div>`;
   const file = path.join(SRC, 'listings', `${c.slug}.json`);
   if (fs.existsSync(file)) {
     const data = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -738,7 +738,6 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
   if (live) return `${head(0)}
     <div class="listings" id="listings">
         <p class="pending">See every home for sale in ${esc(c.name)} right now, live from the MLS.</p>
-        <p>Find one you like? Ask us what the club and HOA costs are before you book a showing.</p>
         <div class="cta-row"><a class="btn solid" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale in ${esc(c.name)}</a><a class="btn outline" href="#match">Get alerts for new listings</a></div>
       </div>`;
   return `${head(0)}
@@ -751,11 +750,11 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
 
 // Hero "See homes for sale" button: opens the live IDX search for this club or community when there is
 // one, otherwise scrolls to the listings section on the page.
-function heroListingsBtn(c) {
+function heroListingsBtn(c, cls = 'gold') {
   const live = !c.idx && communityUrl(c.slug, c.town);
   return live
-    ? `<a class="btn gold" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale</a>`
-    : `<a class="btn gold" href="#listings">See homes for sale</a>`;
+    ? `<a class="btn ${cls}" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale</a>`
+    : `<a class="btn ${cls}" href="#listings">See homes for sale</a>`;
 }
 
 // Membership at a glance: only the facts that are filled in. Hidden entirely when there are none
@@ -790,7 +789,7 @@ function scorecardSection(club) {
       <h2>The Scorecard</h2>
       <hr class="rule">
       <p>Amenities at a glance, hole by hole. Offerings change, so confirm before you buy.</p>
-      <div class="cta-row"><a class="btn solid sm" href="#match">Ask us how it compares</a></div>
+      <div class="cta-row"><a class="btn gold sm" href="#fees">Get the fees and dues</a></div>
     </div>
     <table class="card-table">
       <caption class="hidden-field">${esc(club.name)} amenities</caption>
@@ -805,14 +804,184 @@ ${rows.map((a, i) => `        <tr><td class="n">${i + 1}</td><td class="q">${a}<
 `;
 }
 
+// ---- Club page content sections ------------------------------------------------------------
+// Every section below is optional and only shows when its field is filled in clubs.json.
+// Facts in these fields must pass the 3-round CCD fact check before they go live (sources in "sources").
+// Membership fees and dues are never published: every club page asks for name, phone and email instead.
+
+const CONSENT = 'By checking this box, I agree that Country Club Dudes and Premier Listings may contact me by phone call, text message and email at the number and email above about real estate, including calls and texts sent using automated technology. Consent isn\'t a condition of buying or selling. Message and data rates may apply; message frequency varies. Reply STOP to opt out of texts or HELP for help. See our <a href="/privacy/">Privacy Policy</a>.';
+
+// Fee and dues request. Same Netlify form as Club Match ("club-match"), so it reaches John, Shawn
+// and Follow Up Boss through the same notifications. "request" says which form the lead used.
+function feeForm(club) {
+  const id = `fees-${club.slug}`;
+  return `<form name="club-match" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company" class="fee-form">
+      <input type="hidden" name="form-name" value="club-match">
+      <input type="hidden" name="club" value="${esc(club.name)}">
+      <input type="hidden" name="request" value="Membership fees and dues schedule">
+      <p class="hidden-field"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+      <div class="field"><label for="${id}-name">Name</label><input id="${id}-name" name="name" autocomplete="name" required></div>
+      <div class="two">
+        <div class="field"><label for="${id}-phone">Mobile</label><input id="${id}-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="field"><label for="${id}-email">Email</label><input id="${id}-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label class="consent" for="${id}-consent"><input type="checkbox" id="${id}-consent" name="consent" value="Agreed to calls, texts and email" required>
+        <span>${CONSENT}</span></label>
+      <button class="btn gold" type="submit">Send me the fees and dues</button>
+    </form>`;
+}
+
+function feeGate(club) {
+  return `<section class="band dark-2 fee-gate" id="fees">
+  <div class="wrap">
+    <div class="fee-copy">
+      <p class="eyebrow">Membership fees &amp; dues</p>
+      <h2>Get the current ${esc(club.name)} fees and dues schedule.</h2>
+      <p class="intro">Club fees and dues change, so we don't post them here. Tell us where to send them and we'll get you the current membership fees and dues schedule for ${esc(club.name)}.</p>
+      <ul class="fee-list">
+        <li>Membership fees</li>
+        <li>Dues schedule</li>
+        <li>How ${esc(club.name)} compares with other clubs in ${esc(club.town)}</li>
+      </ul>
+      <p class="contact-line">Rather talk? Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.</p>
+    </div>
+    ${feeForm(club)}
+  </div>
+</section>
+`;
+}
+
+// Slim CTA strip that jumps back to the fee form.
+function feeBand(club, line) {
+  return `<section class="band dark fee-band">
+  <div class="wrap">
+    <div><p class="eyebrow">Membership fees &amp; dues</p><h3>${line || `Want the current ${esc(club.name)} fees and dues?`}</h3></div>
+    <a class="btn gold" href="#fees">Get the fees and dues</a>
+  </div>
+</section>
+`;
+}
+
+function statsStrip(club) {
+  if (!(club.stats || []).length) return '';
+  return `    <div class="stats" style="grid-template-columns:repeat(${club.stats.length},minmax(0,1fr))">
+${club.stats.map(([v, k]) => `      <div><strong>${esc(v)}</strong><span>${esc(k)}</span></div>`).join('\n')}
+    </div>
+`;
+}
+
+function introSection(club) {
+  const i = club.intro; const ins = club.insider;
+  if (!i && !ins && !(club.stats || []).length) return '';
+  return `<section class="band light">
+  <div class="wrap">
+${statsStrip(club)}${i || ins ? `    <div class="split club-intro">
+      <div class="split-intro">
+        <p class="eyebrow">The club</p>
+        ${i ? `<h2>${esc(i.head)}</h2>` : ''}
+        <hr class="rule">
+      </div>
+      <div class="intro-body">
+${i ? i.body.map((p) => `        <p>${esc(p)}</p>`).join('\n') : ''}
+${ins ? `        <aside class="insider">
+          <p class="eyebrow">The insider take</p>
+          <h3>${esc(ins.head)}</h3>
+          <p>${esc(ins.body)}</p>
+          <a class="btn solid sm" href="#fees">Get the fees and dues</a>
+        </aside>` : ''}
+      </div>
+    </div>
+` : ''}  </div>
+</section>
+`;
+}
+
+function coursesSection(club) {
+  if (!(club.courses || []).length) return '';
+  return `<section class="band light" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">The golf</p><h2 style="margin-top:12px">${club.courses.length === 1 ? 'The course' : `${club.courses.length} courses`}</h2></div>${club.coursesNote ? `<p>${esc(club.coursesNote)}</p>` : ''}</div>
+    <div class="card-grid">
+${club.courses.map((c) => `      <article class="course-card"><span class="eyebrow">${esc(c.where)}</span><h3>${esc(c.name)}</h3><p class="by">${esc(c.by)}</p><p>${esc(c.body)}</p></article>`).join('\n')}
+    </div>
+  </div>
+</section>
+`;
+}
+
+function membershipSection(club) {
+  if (!(club.memberNotes || []).length) return '';
+  return `<section class="band light">
+  <div class="wrap split">
+    <div class="split-intro">
+      <p class="eyebrow">Membership</p>
+      <h2>What to know before you join</h2>
+      <hr class="rule">
+      <p>We don't publish fees or dues because they change. Ask us and we'll send the current schedule.</p>
+      <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
+    </div>
+    <ul class="notes">
+${club.memberNotes.map(([b, t]) => `      <li><strong>${esc(b)}</strong> ${esc(t)}</li>`).join('\n')}
+    </ul>
+  </div>
+</section>
+`;
+}
+
+function homesIntro(club) {
+  const h = club.homes;
+  if (!h) return '';
+  return `    <div class="sec-head homes-head"><div><p class="eyebrow">Real estate</p><h2 style="margin-top:12px">${esc(h.head)}</h2></div><div class="homes-body">${h.body.map((p) => `<p>${esc(p)}</p>`).join('')}</div></div>
+`;
+}
+
+function locationSection(club) {
+  if (!(club.location || []).length) return '';
+  return `<section class="band light">
+  <div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">Location</p><h2 style="margin-top:12px">Where it is</h2></div></div>
+    <div class="glance loc" style="grid-template-columns:repeat(${club.location.length},minmax(0,1fr))">
+${club.location.map(([k, v]) => `      <div><span class="eyebrow">${esc(k)}</span><p>${esc(v)}</p></div>`).join('\n')}
+    </div>
+  </div>
+</section>
+`;
+}
+
+function faqSection(club) {
+  if (!(club.faq || []).length) return '';
+  return `<section class="band light" style="padding-top:0">
+  <div class="wrap split">
+    <div class="split-intro">
+      <p class="eyebrow">FAQ</p>
+      <h2>${esc(club.name)} questions, answered</h2>
+      <hr class="rule">
+      <div class="cta-row"><a class="btn solid sm" href="#fees">Get the fees and dues</a></div>
+    </div>
+    <div class="faq">
+${club.faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
+    </div>
+  </div>
+</section>
+`;
+}
+
+function faqJsonld(club) {
+  return (club.faq || []).length ? { '@type': 'FAQPage', mainEntity: club.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : null;
+}
+
 function clubPage(club, section = CLUBS) {
   const listings = listingsBlock(club);
   const nearby = (section === DEVS ? developments : clubs).filter((c) => c.town === club.town && c.slug !== club.slug);
   return layout({
     title: `${club.name} Homes for Sale, ${club.town} | Country Club Dudes`,
-    description: `${club.name} homes for sale in ${club.town}, FL. ${club.blurb} See live listings and what membership really costs.`,
+    description: club.seoDescription || `${club.name} homes for sale in ${club.town}, FL. ${club.blurb} See live listings and get the current membership fees and dues.`,
     image: club.photo,
-    jsonld: breadcrumbs([[section.label, section.base], ...(townHref(club.town) && section === CLUBS ? [[club.town, townHref(club.town)]] : []), [club.name, `${section.base}${club.slug}/`]]),
+    jsonld: (() => {
+      const crumbs = breadcrumbs([[section.label, section.base], ...(townHref(club.town) && section === CLUBS ? [[club.town, townHref(club.town)]] : []), [club.name, `${section.base}${club.slug}/`]]);
+      const faq = faqJsonld(club);
+      return faq ? JSON.stringify({ '@context': 'https://schema.org', '@graph': [JSON.parse(crumbs), faq] }) : crumbs;
+    })(),
     body: `
 <section class="hero club-hero dark${heroClass(club.photo)}">
   <div class="wrap">
@@ -823,27 +992,27 @@ function clubPage(club, section = CLUBS) {
       <p class="lede">${esc(club.blurb)}</p>
 ${tagRow(club)}
       <div class="cta-row">
-        ${heroListingsBtn(club)}
-        <a class="btn outline" href="#match">Ask about this club</a>
+        <a class="btn gold" href="#fees">Get membership fees &amp; dues</a>
+        ${heroListingsBtn(club, 'outline')}
       </div>
     </div>
     ${photo(club.photo, club.name, `${club.name}: clubhouse, course or aerial`)}
   </div>
 </section>
 
-${glanceSection(club)}${scorecardSection(club)}
+${feeGate(club)}${introSection(club)}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
 <section class="band sand">
   <div class="wrap">
-    ${listings}
+${homesIntro(club)}    ${listings}
   </div>
 </section>
-
+${locationSection(club)}${faqSection(club)}
 ${matchSection(club)}
 ${nearby.length ? `
 <section class="band light">
   <div class="wrap">
     <div class="sec-head"><h2>More clubs in ${esc(club.town)}</h2><p><a class="text-link" href="/clubs/">See all clubs →</a></p></div>
-    ${clubCards(nearby.slice(0, 3), section.base)}
+    ${clubCards(nearby.slice(0, 3), section.base, { blurb: false })}
   </div>
 </section>` : ''}`,
   });
