@@ -166,7 +166,7 @@ const PHONES = { shawn: ['(201) 446-0393', '+12014460393'], john: ['(973) 479-98
 // Towns listed south to north along the county. A town not listed here sorts after these, A to Z.
 const TOWN_ORDER = [
   'Boca Raton', 'Highland Beach', 'Delray Beach', 'Gulf Stream', 'Boynton Beach', 'Ocean Ridge',
-  'Lantana', 'Manalapan', 'Lake Worth', 'Lake Worth Beach', 'Greenacres', 'Wellington',
+  'Lantana', 'Manalapan', 'Lake Worth', 'Lake Worth Beach', 'Atlantis', 'Greenacres', 'Wellington',
   'Royal Palm Beach', 'Loxahatchee', 'Westlake', 'West Palm Beach', 'Palm Beach', 'Riviera Beach',
   'Lake Park', 'North Palm Beach', 'Palm Beach Gardens', 'Juno Beach', 'Jupiter', 'Jupiter Island', 'Tequesta',
 ];
