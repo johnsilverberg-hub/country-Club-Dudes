@@ -2,7 +2,7 @@
 
 Not part of the website. This branch only holds the files for review; nothing here is posted or merged.
 
-Post Schedule now runs Mon Jan 4 to Tue Feb 2, 2027.
+Post Schedule now runs Mon Jan 4 to Tue Feb 2, 2027. The full 30-day schedule, with scripts and the posting checklist, is in [Post-Schedule-Jan4-Feb2.pdf](Post-Schedule-Jan4-Feb2.pdf).
 
 | Post day | File |
 | --- | --- |
