@@ -15,21 +15,22 @@
   ],
   [
    "9",
-   "Hole par-3 course, The Preserve"
+   "Hole par-3 course by Beau Welling Design"
   ]
  ],
  "intro": {
   "head": "Private golf on 650 acres in Palm Beach Gardens",
   "body": [
    "Old Palm Golf Club is a gated equity golf community in Palm Beach Gardens, with 314 estate homes across four neighborhoods on 650 acres.",
-   "The Raymond Floyd course adds a 19th bye hole, and The Preserve is a walkable 9-hole par-3 course. Practice happens at the Golf Studio, kept apart from the course, with a double-ended range, a short-game area and three practice holes. The clubhouse has dining, a spa and a fitness center, and members get a beach club at the Hilton on Singer Island."
+   "The Raymond Floyd course has a 19th bye hole, and The Preserve is a walkable 9-hole par-3 course by Beau Welling Design. Practice happens at the 33-acre Golf Studio, with a double-tiered, double-ended driving range and a full short-game area; new hitting bays and indoor simulator bays are set to debut in summer 2027. Off the course there's the Clubhouse, the Bistro & Bar 19 and The Turn for dining, a 29,000-square-foot fitness center with a Pilates studio, a spa and salon with steam, sauna and cold plunge, two pools and four guest casitas."
   ]
  },
  "scorecard": {
-  "Golf": "18-hole Raymond Floyd course with a 19th bye hole, plus The Preserve, a 9-hole par-3 course",
-  "Fitness & spa": "Spa and fitness center at the clubhouse",
-  "Dining": "Clubhouse dining",
-  "Social & events": "Beach club at the Hilton on Singer Island, and four golf casitas for guests",
+  "Golf": "18-hole Raymond Floyd course with a 19th bye hole, plus The Preserve, a 9-hole par-3 course by Beau Welling Design",
+  "Fitness & spa": "29,000-square-foot fitness center with a Pilates studio, plus a spa and salon with steam, sauna and cold plunge",
+  "Pools": "The Bistro family pool and whirlpool, and an adult lap pool at the Lifestyle Center",
+  "Dining": "The Clubhouse, the Bistro & Bar 19 and The Turn",
+  "Social & events": "Four guest casitas near the Bistro Pool, and OP Kids programs",
   "Security & gates": "Gated community"
  },
  "courses": [
@@ -42,8 +43,8 @@
   {
    "name": "The Preserve",
    "where": "Inside the gates",
-   "by": "9-hole par 3",
-   "body": "A walkable par-3 course for a quick round."
+   "by": "Beau Welling Design, 9-hole par 3",
+   "body": "A walkable par-3 course for a quick round or a family game."
   }
  ],
  "memberNotes": [
@@ -59,7 +60,7 @@
  "homes": {
   "head": "Homes in Old Palm",
   "body": [
-   "314 estate homes in four neighborhoods: Golf, Isle, Grand and Custom Estates.",
+   "314 estate homes in four neighborhoods: Golf Estates (4,000 to 5,000 sq ft), Isle Estates (4,300 to 6,800 sq ft), Grand Estates (4,800 to 7,000 sq ft) and Custom Estates on full-acre lots (7,000 to more than 15,000 sq ft).",
    "Most are large custom estates. Listings often run from about $4 million to well over $20 million."
   ]
  },
@@ -70,11 +71,11 @@
   ],
   [
    "What golf is at Old Palm?",
-   "An 18-hole Raymond Floyd course with a 19th bye hole, plus The Preserve, a 9-hole par-3 course."
+   "An 18-hole Raymond Floyd course with a 19th bye hole, plus The Preserve, a 9-hole par-3 course by Beau Welling Design."
   ],
   [
    "How many homes are in Old Palm?",
-   "314 estate homes on 650 acres, in four neighborhoods: Golf, Isle, Grand and Custom Estates."
+   "314 estate homes on 650 acres, in four neighborhoods: Golf Estates, Isle Estates, Grand Estates and Custom Estates."
   ],
   [
    "Is Old Palm gated?",
@@ -86,12 +87,9 @@
   ]
  ],
  "sources": [
-  "https://www.oldpalmgolfclub.com/",
-  "https://www.oldpalmgolfclub.com/golf-studio",
-  "https://www.oldpalmgolfclub.com/neighborhoods",
-  "https://www.oldpalmgolfclub.com/clubhouse",
+  "https://members.oldpalmgc.com/",
   "https://en.wikipedia.org/wiki/Old_Palm_Golf_Club"
  ],
  "seoDescription": "Old Palm Golf Club homes for sale in Palm Beach Gardens, FL. 314 estate homes, a Raymond Floyd course and equity membership. Get fees and dues.",
- "coursesNote": "The Golf Studio has a double-ended driving range, a short-game area, three practice holes modeled on the course, and swing and putting analysis."
+ "coursesNote": "The 33-acre Golf Studio has a double-tiered, double-ended driving range and a short-game practice area. New hitting bays, swing and putting analysis, and indoor simulator bays are set to debut in summer 2027."
 }

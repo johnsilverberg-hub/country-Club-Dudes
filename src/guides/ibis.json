@@ -21,14 +21,17 @@
  "intro": {
   "head": "54 holes of Nicklaus golf in West Palm Beach",
   "body": [
-   "Ibis Golf & Country Club is a large gated community in West Palm Beach, next to the Grassy Waters Preserve. It has 33 neighborhoods and more than 1,850 homes.",
-   "Its three courses were designed by the Nicklaus family: the Legend by Jack Nicklaus, the Heritage by Jack Nicklaus II and the Tradition by Steve Nicklaus. The club is in the middle of a $63 million improvement plan that began in August 2026 with the main clubhouse."
+   "The Club at Ibis is a gated club community in West Palm Beach, founded in 1991 on 2,000 acres next to the Grassy Waters Nature Preserve. It has 33 gated neighborhoods of golf villas, condominiums, single-family homes and custom estates.",
+   "Its three courses were designed by the Nicklaus family: the Legend by Jack Nicklaus, the Heritage by Jack Nicklaus II and the Tradition by Steve Nicklaus. There's a 20-acre practice facility with a double-ended range and three short-game areas, 15 tennis courts plus pickleball (padel is coming), The CORE, a 26,000-square-foot fitness and spa center with pools, and four restaurants: Panache, The Pub, Amici and The Atrium. A multi-year Capital Investment Plan is now underway."
   ]
  },
  "scorecard": {
-  "Golf": "54 holes: the Legend, Heritage and Tradition courses, plus a driving range and short-game area",
-  "Dining": "Casual and fine dining at the clubhouse",
-  "Security & gates": "Gated community"
+  "Golf": "54 holes: the Legend, Heritage and Tradition courses, plus a 20-acre practice facility and the Ibis Golf Academy",
+  "Racquets": "15 tennis courts and pickleball courts, with padel coming soon",
+  "Fitness & spa": "The CORE, a 26,000-square-foot fitness center with a full-service spa and physical therapy",
+  "Pools": "Resort-style pools and lap swimming at The CORE",
+  "Dining": "Panache, The Pub & Pub Terrace, Amici Ristorante and The Atrium",
+  "Security & gates": "Gated community of 33 gated neighborhoods"
  },
  "memberNotes": [
   [
@@ -36,14 +39,18 @@
    "Every home comes with a club membership."
   ],
   [
+   "There are three membership types.",
+   "Premier Golf, Signature Golf and Tennis. All members get the clubhouse, fitness, spa, pools and dining."
+  ],
+  [
    "Construction is underway.",
-   "The $63 million plan started with the main clubhouse in August 2026 and is being done in phases. Ask us how it affects the home you like."
+   "A Capital Investment Plan covering golf, fitness, dining and the clubhouse is being done in phases. Ask us how it affects the home you like."
   ]
  ],
  "homes": {
   "head": "Homes in Ibis",
   "body": [
-   "More than 1,850 homes across 33 neighborhoods, from villas to custom estates.",
+   "33 gated neighborhoods on 2,000 acres, with golf villas, condominiums, single-family homes and custom estates.",
    "Each neighborhood has its own feel and price range, so compare a few before you pick a house."
   ]
  },
@@ -72,7 +79,7 @@
   ],
   [
    "Is Ibis under construction?",
-   "Yes. A $63 million improvement plan began in August 2026 with the main clubhouse and is being done in phases."
+   "Yes. A Capital Investment Plan is underway and is being done in phases."
   ],
   [
    "What are the membership fees and dues at Ibis?",
@@ -80,12 +87,13 @@
   ]
  ],
  "sources": [
+  "https://www.clubatibis.com/our-story",
   "https://www.clubatibis.com/golf",
-  "https://www.golfdigest.com/courses/fl/the-club-at-ibis-legend-course",
-  "https://ibisresales.com/",
-  "https://meyerlucas.com/neighborhoods/ibis",
-  "https://www.echofineproperties.com/communities/west-palm-beach-homes/ibis/",
-  "https://maps.apple.com/place?place-id=I6AC098FF36ACE89C"
+  "https://www.clubatibis.com/courts",
+  "https://www.clubatibis.com/life",
+  "https://www.clubatibis.com/residences",
+  "https://www.clubatibis.com/membership",
+  "https://www.golfdigest.com/courses/fl/the-club-at-ibis-legend-course"
  ],
  "seoDescription": "Ibis Golf & Country Club homes for sale in West Palm Beach, FL. 54 holes of Nicklaus golf and 33 neighborhoods. See live listings and get fees and dues.",
  "courses": [
