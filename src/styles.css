@@ -512,3 +512,8 @@ footer .brand{margin-bottom:16px;color:var(--cream)}
 .fee-form input:not([type=checkbox]):focus{border-color:var(--gold)}
 .fee-form .consent input{accent-color:var(--green)}
 .fee-form .consent a{color:var(--green)}
+
+/* Lead form after sending: the form is replaced by this message (see the script in build.js). */
+.form-done{display:flex;flex-direction:column;gap:12px;outline:none}
+.form-done h3{font-size:30px;line-height:1.15;margin:0}
+.form-done p{margin:0}

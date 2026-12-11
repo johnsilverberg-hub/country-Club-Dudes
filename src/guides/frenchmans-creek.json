@@ -1,0 +1,105 @@
+{
+ "membership": "Required with the home",
+ "equity": "Equity club",
+ "stats": [
+  [
+   "36",
+   "Holes of golf"
+  ],
+  [
+   "600+",
+   "Homes"
+  ],
+  [
+   "About 720",
+   "Acres"
+  ],
+  [
+   "Beach club",
+   "Private, on the ocean"
+  ]
+ ],
+ "intro": {
+  "head": "Golf and a private beach club in Palm Beach Gardens",
+  "body": [
+   "Frenchman's Creek Beach & Country Club is a gated, residents-only club community in Palm Beach Gardens, with two golf courses and its own private beach club on the ocean in Juno Beach.",
+   "The new 124,450-square-foot clubhouse has several dining venues, golf and tennis pro shops and a ballroom. There are 26 Har-Tru and stadium courts for tennis, pickleball and creek ball, two bocce courts, a 24/7 fitness center with on-site therapy through Jupiter Medical Center, a salon and spa, and a dog park. The Beach Club in Juno Beach has a heated pool, a children's swimming area, cabanas and its own restaurant. About 95 homes have deep-water docks with Intracoastal access."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole courses: the North by Jim Fazio and the South by Robert Cupp, plus a bi-level driving range and new practice facilities opening in 2026",
+  "Racquets": "26 Har-Tru and stadium courts for tennis, pickleball and creek ball",
+  "Fitness & spa": "24/7 fitness center with on-site therapy through Jupiter Medical Center, and a salon and spa",
+  "Pools": "Heated pool and children's swimming area at the Beach Club",
+  "Dining": "Clubhouse dining and a restaurant at the Beach Club",
+  "Social & events": "Private oceanfront Beach Club in Juno Beach with cabanas, ballroom, two bocce courts and a dog park",
+  "Security & gates": "Gated, residents-only community"
+ },
+ "memberNotes": [
+  [
+   "Membership comes with the home.",
+   "Listings describe it as a mandatory equity membership."
+  ],
+  [
+   "It's residents-only.",
+   "Members are homeowners in the community."
+  ],
+  [
+   "The beach club is included.",
+   "Members use the club's private beach club on the ocean in Juno Beach."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Frenchman's Creek",
+  "body": [
+   "Just over 600 homes, from townhomes to custom estates and waterfront homes. About 95 have deep-water docks with direct Intracoastal access, and the Loggerhead Club and Marina is next door.",
+   "Ask us which neighborhoods fit your budget; prices vary a lot by street and view."
+  ]
+ },
+ "faq": [
+  [
+   "Is membership mandatory at Frenchman's Creek?",
+   "Listings describe it as a mandatory equity membership for homeowners. We'll confirm the current terms."
+  ],
+  [
+   "How many golf courses does Frenchman's Creek have?",
+   "Two 18-hole courses: the North by Jim Fazio and the South by Robert Cupp."
+  ],
+  [
+   "Does Frenchman's Creek have a beach club?",
+   "Yes. Members have a private beach club on the ocean in Juno Beach."
+  ],
+  [
+   "How many homes are in Frenchman's Creek?",
+   "Just over 600 homes, from townhomes to custom estates and waterfront homes."
+  ],
+  [
+   "What are the membership fees and dues at Frenchman's Creek?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current membership fees and dues schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.frenchmanscreek.com/",
+  "https://www.frenchmanscreek.com/golf",
+  "https://www.frenchmanscreek.com/beach-club",
+  "https://www.frenchmanscreek.com/about-us",
+  "https://www.frenchmanscreek.com/membership",
+  "https://www.frenchmanscreek.com/racquet-court-sports",
+  "https://www.palmbeachluxury.com/communities/frenchmans-creek/"
+ ],
+ "seoDescription": "Frenchman's Creek homes for sale in Palm Beach Gardens, FL. 36 holes of golf and a private beach club in Juno Beach. See listings and get fees and dues.",
+ "courses": [
+  {
+   "name": "The North Course",
+   "where": "Inside the gates",
+   "by": "Jim Fazio",
+   "body": "A par 72 with more pines than palms and rolling terrain, unusual for Florida."
+  },
+  {
+   "name": "The South Course",
+   "where": "Inside the gates",
+   "by": "Robert Cupp",
+   "body": "18 tree-lined holes with water in play and multiple sets of tees."
+  }
+ ]
+}
