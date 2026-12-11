@@ -877,7 +877,8 @@ ${rows.map((a, i) => `        <tr><td class="n">${i + 1}</td><td class="q">${a}<
 // ---- Club page content sections ------------------------------------------------------------
 // Every section below is optional and only shows when its field is filled in clubs.json.
 // Facts in these fields must pass the 3-round CCD fact check before they go live (sources in "sources").
-// Membership fees and dues are never published: every club page asks for name, phone and email instead.
+// Exact membership fees and dues are never published: every club page asks for name, phone and email instead.
+// A club may show rounded estimates in the Rangefinder bar (see rangefinder() below).
 
 const CONSENT = 'By checking this box, I agree that Country Club Dudes and Premier Listings may contact me by phone call, text message and email at the number and email above about real estate, including calls and texts sent using automated technology. Consent isn\'t a condition of buying or selling. Message and data rates may apply; message frequency varies. Reply STOP to opt out of texts or HELP for help. See our <a href="/privacy/">Privacy Policy</a>.';
 
@@ -904,18 +905,59 @@ function feeForm(club, section = CLUBS) {
     </form>`;
 }
 
+// Rangefinder: rounded buy-in and annual dues estimates under the hero, so people can see if a club is in
+// their range without filling in a form. Only shows for clubs with a "rangefinder" field in their guide:
+//   "rangefinder": {"short": "Ibis", "buyIn": "$130K–$200K", "dues": "$17K–$28K", "checked": "2026-11-01"}
+// "checked" is the date the Dudes last confirmed the numbers with the club. After RANGEFINDER_DAYS the bar
+// grays out and asks people to request the fee sheet instead, both when the site is built and in the browser,
+// so it goes stale on time even without a new build. Update the numbers and "checked" to bring it back.
+const RANGEFINDER_DAYS = 90;
+function rangefinder(club) {
+  const r = club.rangefinder;
+  if (!r) return '';
+  const checked = new Date(r.checked + 'T12:00:00Z');
+  const asOf = checked.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const stale = !r.buyIn || !r.dues || Date.now() - checked > RANGEFINDER_DAYS * 864e5;
+  const name = esc(r.short || club.name);
+  return `<div class="rf-band">
+  <div class="wrap">
+    <div class="rf${stale ? ' stale' : ''}" data-checked="${esc(r.checked)}" data-days="${RANGEFINDER_DAYS}">
+      <div class="rf-scope">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="#BC9C22" stroke-width="4"/><circle cx="60" cy="60" r="32" fill="none" stroke="rgba(253,251,245,.35)" stroke-width="2"/><path d="M60 2v36M60 82v36M2 60h36M82 60h36" stroke="#BC9C22" stroke-width="4"/><circle cx="60" cy="60" r="12" fill="#FDFBF5"/></svg>
+        <div><p class="rf-name">Rangefinder</p><p class="rf-tag">What it costs to join ${name}</p></div>
+      </div>
+      <div class="rf-num"><p class="rf-lbl">Est. buy-in</p><p class="rf-val"><span class="rf-live">${esc(r.buyIn || '')}</span><span class="rf-nolock">$ — —</span></p></div>
+      <div class="rf-num"><p class="rf-lbl">Est. annual dues</p><p class="rf-val"><span class="rf-live">${esc(r.dues || '')}<small>/yr</small></span><span class="rf-nolock">$ — —</span></p></div>
+      <div class="rf-note">
+        <p class="rf-fine rf-live">Rounded estimates as of ${asOf}, not a quote. Clubs change their fees and dues often, and these numbers leave out extras that may apply, like food minimums, assessments or taxes. For the full, current fee sheet, ask us below. We check with the club to make sure nothing has changed before we send it.</p>
+        <p class="rf-fine rf-nolock">Our ${name} numbers are due for a fresh check. Request the fee sheet below and we'll send the full, current breakdown.</p>
+        <a class="rf-jump" href="#fees">Get the exact fee sheet ↓</a>
+      </div>
+    </div>
+  </div>
+  <script>(function(){var r=document.currentScript.previousElementSibling.querySelector('.rf');if(Date.now()-new Date(r.dataset.checked+'T12:00:00Z')>r.dataset.days*864e5)r.classList.add('stale');})();</script>
+</div>
+`;
+}
+
 function feeGate(club, section = CLUBS) {
   return `<section class="band dark-2 fee-gate" id="fees">
   <div class="wrap">
     <div class="fee-copy">
       <p class="eyebrow">Membership fees &amp; dues</p>
-      <h2>Get the current ${esc(club.name)} fees and dues schedule.</h2>
+${club.rangefinder ? `      <h2>Get the exact ${esc(club.rangefinder.short || club.name)} fees and dues.</h2>
+      <p class="intro">Our Rangefinder gives you an idea of what it takes to join ${esc(club.rangefinder.short || club.name)}. The full fee sheet gives you the rest: every membership category and any additional fees, confirmed with the club before we send it.</p>
+      <ul class="fee-list">
+        <li>Every membership category, side by side</li>
+        <li>Extra fees the Rangefinder leaves out</li>
+        <li>Confirmed with the club, not copied from last year</li>
+      </ul>` : `      <h2>Get the current ${esc(club.name)} fees and dues schedule.</h2>
       <p class="intro">Club fees and dues change, so we don't post them here. Tell us where to send them and we'll get you the current membership fees and dues schedule for ${esc(club.name)}.</p>
       <ul class="fee-list">
         <li>Membership fees</li>
         <li>Dues schedule</li>
         <li>How ${esc(club.name)} compares with other clubs in ${esc(club.town)}</li>
-      </ul>
+      </ul>`}
       <p class="contact-line">Rather talk? Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.</p>
     </div>
     ${feeForm(club, section)}
@@ -990,7 +1032,7 @@ function membershipSection(club) {
       <p class="eyebrow">Membership</p>
       <h2>What to know before you join</h2>
       <hr class="rule">
-      <p>We don't publish fees or dues because they change. Ask us and we'll send the current schedule.</p>
+      <p>${club.rangefinder ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
       <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
     </div>
     <ul class="notes">
@@ -1073,7 +1115,7 @@ ${tagRow(club)}
   </div>
 </section>
 
-${feeGate(club, section)}${introSection(club)}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
+${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
 <section class="band sand">
   <div class="wrap">
 ${homesIntro(club)}    ${listings}
