@@ -911,7 +911,7 @@ function feeForm(club, section = CLUBS) {
 // "checked" is the date the Dudes last confirmed the numbers with the club. After RANGEFINDER_DAYS the bar
 // grays out and asks people to request the fee sheet instead, both when the site is built and in the browser,
 // so it goes stale on time even without a new build. Update the numbers and "checked" to bring it back.
-const RANGEFINDER_DAYS = 90;
+const RANGEFINDER_DAYS = 365;
 function rangefinder(club) {
   const r = club.rangefinder;
   if (!r) return '';
