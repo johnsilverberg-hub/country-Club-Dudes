@@ -83,7 +83,7 @@
   ],
   [
    "What are the membership fees and dues at Ibis?",
-   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current membership fees and dues schedule."
+   "For the 2026–27 season, joining costs roughly $130K to $200K and annual dues run roughly $17K to $28K, depending on the membership category. Those are rounded estimates. Fill out the form on this page and we'll send you the full, current fee sheet."
   ]
  ],
  "sources": [
@@ -115,5 +115,12 @@
    "by": "Steve Nicklaus, 2001",
    "body": "A par-72, links-style layout."
   }
- ]
+ ],
+ "rangefinder": {
+  "short": "Ibis",
+  "buyIn": "$130K–$200K",
+  "dues": "$17K–$28K",
+  "checked": "2026-11-01",
+  "source": "Club at Ibis 2026–27 Schedule of Club Charges (Nov 1, 2026 to Oct 31, 2027)"
+ }
 }

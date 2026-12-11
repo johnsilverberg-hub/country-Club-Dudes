@@ -517,3 +517,39 @@ footer .brand{margin-bottom:16px;color:var(--cream)}
 .form-done{display:flex;flex-direction:column;gap:12px;outline:none}
 .form-done h3{font-size:30px;line-height:1.15;margin:0}
 .form-done p{margin:0}
+
+/* club pages: Rangefinder bar (rounded fee estimates, between the hero and the fee form) */
+.rf-band{background:linear-gradient(var(--green) 50%,var(--green-2) 50%)}
+.rf{display:grid;grid-template-columns:300px auto auto minmax(0,1fr);background:#fff;color:var(--ink);border-radius:var(--radius);box-shadow:0 0 0 1px rgba(188,156,34,.55),0 20px 50px -24px rgba(0,0,0,.5);overflow:hidden}
+.rf p{margin:0}
+.rf-scope{background:var(--green);color:var(--on-green);padding:18px 22px;display:flex;align-items:center;gap:16px;min-width:0;border-right:4px solid var(--gold)}
+.rf-scope svg{width:62px;height:62px;flex:none}
+.rf-name{font:600 12px/1.2 var(--label);letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.rf-tag{font:500 21px/1.25 var(--display);color:var(--cream);margin-top:5px !important;text-wrap:balance}
+.rf-num{padding:18px 24px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--line)}
+.rf-lbl{font:600 11px/1.2 var(--label);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.rf-val{font:500 28px/1.1 var(--display);margin-top:6px !important;white-space:nowrap;color:var(--green)}
+.rf-val small{font-size:.5em;color:var(--soft);margin-left:3px}
+.rf-note{padding:16px 22px;display:flex;flex-direction:column;justify-content:center}
+.rf-fine{font-size:12.5px;line-height:1.55;color:var(--muted)}
+.rf-jump{align-self:flex-start;margin-top:8px;font:600 12px/1.2 var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--green);text-decoration:none;border-bottom:1.5px solid var(--gold);padding-bottom:2px}
+.rf-nolock{display:none}
+.rf.stale .rf-live{display:none}
+.rf.stale .rf-nolock{display:inline}
+.rf.stale p.rf-nolock{display:block}
+.rf.stale .rf-scope{border-right-color:#6c7a70}
+.rf.stale .rf-scope svg{opacity:.45}
+.rf.stale .rf-val{color:#b9c0ba;letter-spacing:.08em}
+@media (max-width:1100px){
+  .rf{grid-template-columns:1fr 1fr}
+  .rf-scope{grid-column:1/-1;border-right:0;border-bottom:4px solid var(--gold)}
+  .rf.stale .rf-scope{border-bottom-color:#6c7a70}
+  .rf-num:nth-child(3){border-right:0}
+  .rf-note{grid-column:1/-1;border-top:1px solid var(--line)}
+}
+@media (max-width:560px){
+  .rf-num{padding:14px 16px}
+  .rf-val{font-size:24px}
+  .rf-note{padding:14px 16px}
+}
+.rf-band + .fee-gate{padding-top:clamp(48px,6vw,72px)}
