@@ -69,6 +69,18 @@ const communityUrl = (slug, town) => {
 const allHomesUrl = () => idxUrl(Object.values(cityIds()).map((id) => ['city[]', id]));
 // Communities without a club: same fields as a club (name, slug, town, blurb, tags, idx, photo).
 const communities = readList('communities.json');
+// Full guides: src/guides/<slug>.json adds guide fields (intro, stats, scorecard, courses, memberNotes,
+// homes, location, faq, sources, seoDescription) to the club or community with that slug.
+// Kept out of clubs.json so long guide text doesn't crowd the one-line club list.
+const GUIDES_DIR = path.join(SRC, 'guides');
+if (fs.existsSync(GUIDES_DIR)) {
+  const bySlug = Object.fromEntries([...clubs, ...communities].map((x) => [x.slug, x]));
+  for (const f of fs.readdirSync(GUIDES_DIR).filter((n) => n.endsWith('.json'))) {
+    const target = bySlug[f.replace(/\.json$/, '')];
+    if (!target) throw new Error(`src/guides/${f} doesn't match a club or community slug`);
+    Object.assign(target, JSON.parse(fs.readFileSync(path.join(GUIDES_DIR, f), 'utf8')));
+  }
+}
 const COMMS = { base: '/communities/', label: 'Communities' };
 const CLUBS = { base: '/clubs/', label: 'Clubs' };
 const DEVS = { base: '/new-developments/', label: 'New developments' };
@@ -931,14 +943,14 @@ ${club.stats.map(([v, k]) => `      <div><strong>${esc(v)}</strong><span>${esc(k
 `;
 }
 
-function introSection(club) {
+function introSection(club, eyebrow = 'The club') {
   const i = club.intro; const ins = club.insider;
   if (!i && !ins && !(club.stats || []).length) return '';
   return `<section class="band light">
   <div class="wrap">
 ${statsStrip(club)}${i || ins ? `    <div class="split club-intro">
       <div class="split-intro">
-        <p class="eyebrow">The club</p>
+        <p class="eyebrow">${eyebrow}</p>
         ${i ? `<h2>${esc(i.head)}</h2>` : ''}
         <hr class="rule">
       </div>
@@ -1009,7 +1021,7 @@ ${club.location.map(([k, v]) => `      <div><span class="eyebrow">${esc(k)}</spa
 `;
 }
 
-function faqSection(club) {
+function faqSection(club, cta = ['#fees', 'Get the fees and dues']) {
   if (!(club.faq || []).length) return '';
   return `<section class="band light" style="padding-top:0">
   <div class="wrap split">
@@ -1017,7 +1029,7 @@ function faqSection(club) {
       <p class="eyebrow">FAQ</p>
       <h2>${esc(club.name)} questions, answered</h2>
       <hr class="rule">
-      <div class="cta-row"><a class="btn solid sm" href="#fees">Get the fees and dues</a></div>
+      <div class="cta-row"><a class="btn solid sm" href="${cta[0]}">${cta[1]}</a></div>
     </div>
     <div class="faq">
 ${club.faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
@@ -1232,9 +1244,13 @@ function featurePage(cat, clubsOnly) {
 function communityPage(c) {
   return layout({
     title: fitTitle(`${c.name} Homes for Sale, ${c.town} | Country Club Dudes`, `${c.name} Homes for Sale, ${c.town}`, `${c.name} Homes for Sale | Country Club Dudes`, `${c.name} Homes for Sale`),
-    description: `${c.name} homes for sale in ${c.town}, FL, with no club membership required. ${c.blurb} See live listings.`,
+    description: c.seoDescription || `${c.name} homes for sale in ${c.town}, FL, with no club membership required. ${c.blurb} See live listings.`,
     image: c.photo,
-    jsonld: breadcrumbs([['Communities without a club', '/search/no-club/'], ...(townHref(c.town) ? [[c.town, townHref(c.town)]] : []), [c.name, `/communities/${c.slug}/`]]),
+    jsonld: (() => {
+      const crumbs = breadcrumbs([['Communities without a club', '/search/no-club/'], ...(townHref(c.town) ? [[c.town, townHref(c.town)]] : []), [c.name, `/communities/${c.slug}/`]]);
+      const faq = faqJsonld(c);
+      return faq ? JSON.stringify({ '@context': 'https://schema.org', '@graph': [JSON.parse(crumbs), faq] }) : crumbs;
+    })(),
     body: `
 <section class="hero club-hero dark${heroClass(c.photo)}">
   <div class="wrap">
@@ -1249,11 +1265,12 @@ ${tagRow(c)}
     ${photo(c.photo, c.name, `${c.name}: entrance, streetscape or aerial`)}
   </div>
 </section>
-<section class="band sand">
+${introSection(c, 'The community')}${scorecardSection(c).replace(/href="#fees">Get the fees and dues/, 'href="#match">Ask about this community')}<section class="band sand">
   <div class="wrap">
-    ${listingsBlock(c)}
+${homesIntro(c)}    ${listingsBlock(c)}
   </div>
 </section>
+${locationSection(c)}${faqSection(c, ['#match', 'Ask about this community'])}
 ${matchSection(null)}`,
   });
 }

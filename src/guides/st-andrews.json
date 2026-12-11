@@ -1,0 +1,102 @@
+{
+ "membership": "Required with the home",
+ "equity": "Equity club",
+ "stats": [
+  [
+   "36",
+   "Holes of golf"
+  ],
+  [
+   "About 740",
+   "Estate homes"
+  ],
+  [
+   "720+",
+   "Acres"
+  ],
+  [
+   "Equity",
+   "Membership required"
+  ]
+ ],
+ "intro": {
+  "head": "Boca Raton's guard-gated equity club",
+  "body": [
+   "St. Andrews Country Club is a guard-gated, residents-only equity club in Boca Raton, with about 740 custom estate homes on more than 720 acres. Membership is required to buy and live there.",
+   "It has 36 holes: the Arnold Palmer Signature Design Palmer Course and the newly renovated Championship Course by Kipp Schulties. Off the course there's a Golf Performance Center with an indoor hitting bay and club fitting, a stand-alone fitness and tennis center, a full-service spa and salon, seven dining venues, and a Recreation & Aquatic Center with three pools, poolside dining, a playground and a game room."
+  ]
+ },
+ "scorecard": {
+  "Golf": "36 holes: the Palmer Course and the Championship Course, plus a Golf Performance Center",
+  "Racquets": "Tennis at the stand-alone fitness and tennis center",
+  "Fitness & spa": "Full-service spa and salon, and a stand-alone fitness and tennis center",
+  "Pools": "Recreation & Aquatic Center with three pools and poolside dining",
+  "Dining": "Seven dining venues",
+  "Kids & family": "Playground, game room and junior golf",
+  "Security & gates": "Guard-gated, residents-only community"
+ },
+ "courses": [
+  {
+   "name": "The Palmer Course",
+   "where": "Inside the gates",
+   "by": "Arnold Palmer signature design",
+   "body": "Set among more than 70 acres of lakes, waterways and woods."
+  },
+  {
+   "name": "The Championship Course",
+   "where": "Inside the gates",
+   "by": "Kipp Schulties",
+   "body": "Newly renovated, with rolling fairways, terraced greens and water in play."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is required.",
+   "You join the equity club when you buy a home here."
+  ],
+  [
+   "Part of it may be refundable.",
+   "Ask us which parts of the current contribution come back when you sell."
+  ],
+  [
+   "The numbers changed recently.",
+   "Reports say the club contribution went up in September 2026. We'll send the current schedule."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in St. Andrews",
+  "body": [
+   "About 740 custom estate homes on more than 720 acres.",
+   "Many sit on the golf courses or the community's lakes."
+  ]
+ },
+ "faq": [
+  [
+   "Is membership mandatory at St. Andrews Country Club?",
+   "Yes. Equity membership is required to buy and live in St. Andrews."
+  ],
+  [
+   "How many golf courses does St. Andrews have?",
+   "Two 18-hole courses: the Palmer Course, an Arnold Palmer Signature Design, and the Championship Course, renovated by Kipp Schulties."
+  ],
+  [
+   "Is St. Andrews gated?",
+   "Yes. It's a guard-gated community in Boca Raton."
+  ],
+  [
+   "How many homes are in St. Andrews?",
+   "About 740 custom estate homes on more than 720 acres."
+  ],
+  [
+   "What are the membership fees and dues at St. Andrews?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current membership fees and dues schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.standrewscc.com/",
+  "https://standrewscc.com/default.aspx?p=DynamicModule&pageid=48&ssid=100063&vnf=1",
+  "https://standrewscc.com/default.aspx?p=DynamicModule&pageid=35&ssid=100050&vnf=1",
+  "https://www.tomdayproperties.com/st-andrews-country-club/"
+ ],
+ "seoDescription": "St. Andrews Country Club homes for sale in Boca Raton, FL. A guard-gated equity club with about 740 estate homes and 36 holes. Get fees and dues."
+}
