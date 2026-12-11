@@ -1,0 +1,95 @@
+{
+ "membership": "Member-owned club",
+ "stats": [
+  [
+   "18",
+   "Holes, par 72"
+  ],
+  [
+   "236",
+   "Custom homes"
+  ],
+  [
+   "2019",
+   "Course reopened"
+  ],
+  [
+   "5",
+   "Har-Tru tennis courts"
+  ]
+ ],
+ "intro": {
+  "head": "A boutique, member-owned golf club",
+  "body": [
+   "Bocaire Country Club is a private, member-owned club of 236 custom-built homes in Boca Raton. It's small enough that members play when they like, without tee times.",
+   "Kipp Schulties rebuilt the course, first laid out by Joe Lee, and it reopened in January 2019 as The Challenge at Bocaire. The clubhouse has also been renovated, adding new dining spaces, an indoor and outdoor bar and an expanded patio."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole, par-72 course redesigned by Kipp Schulties, reopened in January 2019; no tee times needed",
+  "Racquets": "5 Har-Tru tennis courts with leagues for every level",
+  "Fitness & spa": "About 4,300 sq ft fitness center and spa with classes and massage",
+  "Pools": "Aquatic Center with a large sun deck",
+  "Dining": "Casual and fine dining in the renovated clubhouse, poolside service and Sunday brunch"
+ },
+ "courses": [
+  {
+   "name": "The Challenge at Bocaire",
+   "where": "Inside the gates",
+   "by": "Joe Lee, redesigned by Kipp Schulties",
+   "body": "Par 72. Reopened in January 2019 after a full rebuild that reshaped a flat layout and added new lakes."
+  }
+ ],
+ "memberNotes": [
+  [
+   "The club is member-owned.",
+   "Members own and run the club."
+  ],
+  [
+   "Family plays easily.",
+   "Members can bring children, parents or grandchildren to play without paying green fees."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Bocaire",
+  "body": [
+   "236 custom-built single-family homes.",
+   "Ask us which homes have golf views and which have been updated."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "4989 Bocaire Blvd, Boca Raton"
+  ]
+ ],
+ "faq": [
+  [
+   "Is Bocaire member-owned?",
+   "Yes. Bocaire is a private, member-owned club of 236 homes."
+  ],
+  [
+   "Who designed the golf course at Bocaire?",
+   "Joe Lee laid out the original course. Kipp Schulties redesigned it, and it reopened in January 2019 as The Challenge at Bocaire."
+  ],
+  [
+   "Do you need a tee time at Bocaire?",
+   "No. The club says members can play whenever they like, without tee times."
+  ],
+  [
+   "Does Bocaire have tennis?",
+   "Yes. There are five Har-Tru tennis courts and leagues for several skill levels."
+  ],
+  [
+   "What are the membership fees and dues at Bocaire?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.bocairecc.com/",
+  "https://bocairecc.com/club-life/",
+  "https://bocairecc.com/dining/",
+  "https://ksgolfdesign.com/portfolio/bocaire-country-club/"
+ ],
+ "seoDescription": "Bocaire Country Club homes for sale in Boca Raton, FL. 236 custom homes, a member-owned club and a Kipp Schulties course. Get fees and dues."
+}

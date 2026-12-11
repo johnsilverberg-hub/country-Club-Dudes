@@ -1,0 +1,91 @@
+{
+ "membership": "Comes with the home",
+ "stats": [
+  [
+   "36",
+   "Holes of golf"
+  ],
+  [
+   "1,082",
+   "Homes and condos"
+  ],
+  [
+   "20",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "2025",
+   "Tennis & Pickleball Center"
+  ]
+ ],
+ "intro": {
+  "head": "Two courses and a big racquets scene in west Delray",
+  "body": [
+   "Gleneagles Country Club is a private, gated community of 1,082 homes and condos in west Delray Beach, with two 18-hole courses, the Legends and the Victory.",
+   "The 90,000 sq ft clubhouse opened in 2014. The Healthy Lifestyle Center has a fitness center, spa and resort-style pool. A new Tennis & Pickleball Center opened in March 2025."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole courses, the Legends and the Victory",
+  "Racquets": "20 Har-Tru tennis courts including a stadium court, plus a hard court and pickleball, in a Tennis & Pickleball Center opened in 2025",
+  "Fitness & spa": "Two-story Healthy Lifestyle Center with fitness, spa and physical therapy",
+  "Pools": "Resort-style pool complex",
+  "Dining": "Restaurants and lounges in a 90,000 sq ft clubhouse, including the open-air Veranda",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Legends",
+   "where": "Inside the gates",
+   "body": "One of the club's two 18-hole courses."
+  },
+  {
+   "name": "The Victory",
+   "where": "Inside the gates",
+   "body": "Reopened after a renovation."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with the home.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Gleneagles",
+  "body": [
+   "1,082 single-family homes, villas and condos.",
+   "Ask us which buildings and streets overlook the courses."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "7667 Victory Lane, Delray Beach"
+  ]
+ ],
+ "faq": [
+  [
+   "How many golf courses does Gleneagles have?",
+   "Two 18-hole courses, the Legends and the Victory."
+  ],
+  [
+   "Does Gleneagles have pickleball?",
+   "Yes. A new Tennis & Pickleball Center opened in March 2025, alongside 20 Har-Tru tennis courts."
+  ],
+  [
+   "How many homes are in Gleneagles?",
+   "1,082 homes and condos."
+  ],
+  [
+   "What are the membership fees and dues at Gleneagles?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.gleneagles.cc/tennis",
+  "https://www.gleneagles.cc/files/Eagle%20Apr%202025%20WEB.pdf",
+  "https://www.gleneagles.cc/files/Eagle%20Spring%202026%20WEB.pdf"
+ ],
+ "seoDescription": "Gleneagles Country Club homes for sale in Delray Beach, FL. 1,082 homes, 36 holes and a new Tennis & Pickleball Center. Get fees and dues."
+}
