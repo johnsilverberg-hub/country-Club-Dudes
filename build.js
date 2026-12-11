@@ -1646,6 +1646,8 @@ write('404.html', notFoundPage());
 if (POSTS.length) {
   write('journal/index.html', journalIndex());
   for (const p of POSTS) write(`journal/${p.slug}/index.html`, postPage(p));
+  // A post without its own image goes out with the generic share card and a blank thumbnail.
+  for (const p of POSTS) if (!(p.image && hasImage(p.image))) console.warn(`Journal: "${p.slug}" has no image. Add src/images/journal/${p.slug}.jpg (1440x810) or it shares with the generic card.`);
 }
 const urls = ['/', '/clubs/', ...TOWNS.map((t) => `/towns/${t.slug}/`), '/search/', '/search/no-club/', ...LIVE.map((c) => `/search/${c.slug}/`), ...communities.map((c) => `/communities/${c.slug}/`), ...clubs.map((c) => `/clubs/${c.slug}/`), ...(developments.length ? ['/new-developments/', ...developments.map((d) => `/new-developments/${d.slug}/`)] : []), ...(BEACH.buildings.length ? [BEACH_BASE, ...BEACH.buildings.map((b) => `${BEACH_BASE}${b.slug}/`)] : []), ...(POSTS.length ? ['/journal/', ...POSTS.map((p) => `/journal/${p.slug}/`)] : []), '/privacy/'];
 // lastmod tells Google when to recrawl: articles use their own date (or "updated"), every other page
