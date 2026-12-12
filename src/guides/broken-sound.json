@@ -1,0 +1,95 @@
+{
+ "membership": "Three membership types",
+ "stats": [
+  [
+   "36",
+   "Holes of golf"
+  ],
+  [
+   "2",
+   "Clubhouses"
+  ],
+  [
+   "3",
+   "Membership types"
+  ],
+  [
+   "PGA Tour Champions",
+   "Season opener host"
+  ]
+ ],
+ "intro": {
+  "head": "Two courses and a pro tour stop",
+  "body": [
+   "Broken Sound Club is a private golf and social club in Boca Raton with two 18-hole courses. The Old Course, redesigned by Rees Jones, hosts the PGA Tour Champions season opener.",
+   "There are two clubhouses with restaurants including CIRQ Grille and Bar, Zest, the Bistro, Moonstone Cafe and 1401 East, plus a racquets center with Har-Tru tennis and pickleball and a fitness center."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole courses: the Old Course (redesigned by Rees Jones) and the New Course",
+  "Racquets": "Racquets center with Har-Tru tennis courts and pickleball",
+  "Fitness & spa": "Fitness center",
+  "Dining": "CIRQ Grille and Bar, Zest, the Bistro, Moonstone Cafe and 1401 East across two clubhouses",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Old Course",
+   "where": "Broken Sound",
+   "by": "Redesigned by Rees Jones",
+   "body": "Hosts the PGA Tour Champions season opener."
+  },
+  {
+   "name": "The New Course",
+   "where": "Broken Sound",
+   "body": "Formerly called the Club Course."
+  }
+ ],
+ "memberNotes": [
+  [
+   "There are three membership types.",
+   "Sports, New Course and Old Course."
+  ],
+  [
+   "Old Course has a wait list.",
+   "New residents who want Old Course membership join a waiting-list program. Ask us how long it is right now."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Broken Sound",
+  "body": [
+   "Neighborhoods of condos, villas and single-family homes around the two courses.",
+   "Ask us which neighborhoods sit on the Old Course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "Boca Raton, west of I-95 off Yamato Road"
+  ]
+ ],
+ "faq": [
+  [
+   "What golf courses does Broken Sound have?",
+   "Two 18-hole courses: the Old Course, redesigned by Rees Jones, and the New Course."
+  ],
+  [
+   "What memberships does Broken Sound offer?",
+   "Sports, New Course and Old Course memberships. Old Course has a waiting list for new residents."
+  ],
+  [
+   "What tournament does Broken Sound host?",
+   "The Old Course hosts the PGA Tour Champions season opener."
+  ],
+  [
+   "What are the membership fees and dues at Broken Sound?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.brokensoundclub.org/",
+  "https://www.brokensoundclub.org/about",
+  "https://www.brokensoundclub.org/files/01%2017%202024%20BSC%20Rules%20and%20Regs.pdf"
+ ],
+ "seoDescription": "Broken Sound homes for sale in Boca Raton, FL. Two golf courses, a PGA Tour Champions stop, tennis and pickleball. Get the fees and dues."
+}

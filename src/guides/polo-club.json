@@ -1,0 +1,88 @@
+{
+ "membership": "Comes with the home",
+ "stats": [
+  [
+   "36",
+   "Holes of golf"
+  ],
+  [
+   "1,100",
+   "Acres"
+  ],
+  [
+   "1985",
+   "Club Course opened"
+  ],
+  [
+   "35,000",
+   "Sq ft spa and fitness"
+  ]
+ ],
+ "intro": {
+  "head": "Two courses and a big wellness center in central Boca",
+  "body": [
+   "The Polo Club of Boca Raton is a 1,100-acre gated club community in central Boca with two 18-hole courses, the Club Course and the Equestrian Course.",
+   "The AURA Wellness Center has spa and fitness space with personal trainers, and the racquets complex has Har-Tru tennis and pickleball courts."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole courses, the Club Course and the Equestrian Course",
+  "Racquets": "Tennis and pickleball complex with Har-Tru courts",
+  "Fitness & spa": "AURA Wellness Center with spa and fitness",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Club Course",
+   "where": "The Polo Club",
+   "by": "Karl Litten, redesigned by Timothy Freeland",
+   "body": "Opened in 1985."
+  },
+  {
+   "name": "The Equestrian Course",
+   "where": "The Polo Club"
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with the home.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in The Polo Club",
+  "body": [
+   "Over 1,000 condos, villas and single-family homes in neighborhoods across 1,100 acres.",
+   "Ask us which neighborhoods back up to which course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "5400 Champion Blvd, Boca Raton"
+  ]
+ ],
+ "faq": [
+  [
+   "How many golf courses does The Polo Club have?",
+   "Two 18-hole courses, the Club Course and the Equestrian Course."
+  ],
+  [
+   "Does The Polo Club have pickleball?",
+   "Yes, alongside a large Har-Tru tennis complex."
+  ],
+  [
+   "How big is The Polo Club?",
+   "About 1,100 acres in central Boca Raton."
+  ],
+  [
+   "What are the membership fees and dues at The Polo Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://poloclub.org/club-amenities",
+  "https://bocaratonobserver.com/locations/the-polo-club-of-boca-raton/"
+ ],
+ "seoDescription": "The Polo Club homes for sale in Boca Raton, FL. 1,100 gated acres, two golf courses, the AURA Wellness Center and pickleball. Get fees and dues."
+}

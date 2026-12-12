@@ -1,0 +1,95 @@
+{
+ "membership": "Comes with the home",
+ "stats": [
+  [
+   "54",
+   "Holes on three courses"
+  ],
+  [
+   "1964",
+   "East Course opened"
+  ],
+  [
+   "6",
+   "Dining venues"
+  ],
+  [
+   "33",
+   "Neighborhoods"
+  ]
+ ],
+ "intro": {
+  "head": "Three updated courses at the PGA's first home",
+  "body": [
+   "BallenIsles Country Club in Palm Beach Gardens was the original home of the PGA of America. Its three courses have all been updated in the last decade: the East by Nicklaus Design, the South by Rees Jones and the North by Kipp Schulties.",
+   "About 1,600 homes sit in 33 neighborhoods, from golf villas and coach homes to estate homes. The club has six dining venues, including Circle 100, the BallenIsles Grille, Harry's Lounge and Artisan, plus a large Har-Tru tennis center and pickleball."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Three 18-hole courses (East, South and North), with a Rees Jones short course planned for fall 2026",
+  "Racquets": "Har-Tru tennis center plus permanent pickleball courts",
+  "Dining": "Six venues, including Circle 100, the BallenIsles Grille, Harry's Lounge and Artisan",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The East Course",
+   "where": "BallenIsles",
+   "by": "Dick Wilson and Joe Lee, renovated by Nicklaus Design",
+   "body": "Opened in 1964."
+  },
+  {
+   "name": "The South Course",
+   "where": "BallenIsles",
+   "by": "Updated by Rees Jones"
+  },
+  {
+   "name": "The North Course",
+   "where": "BallenIsles",
+   "by": "Updated by Kipp Schulties"
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with the home.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in BallenIsles",
+  "body": [
+   "About 1,600 homes in 33 neighborhoods: golf villas, condos, patio homes, coach homes and estate homes.",
+   "Ask us which neighborhoods face which course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "100 BallenIsles Circle, Palm Beach Gardens"
+  ]
+ ],
+ "faq": [
+  [
+   "How many golf courses does BallenIsles have?",
+   "Three: the East, updated by Nicklaus Design, the South by Rees Jones and the North by Kipp Schulties. A short course is planned for fall 2026."
+  ],
+  [
+   "Was BallenIsles the home of the PGA?",
+   "Yes. It was the original home of the PGA of America."
+  ],
+  [
+   "How many homes are in BallenIsles?",
+   "About 1,600, in 33 neighborhoods."
+  ],
+  [
+   "What are the membership fees and dues at BallenIsles?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.ballenisles.org/",
+  "https://www.ballenisles.org/amenities",
+  "https://www.ballenisles.org/about-the-club/history"
+ ],
+ "seoDescription": "BallenIsles homes for sale in Palm Beach Gardens, FL. Three updated golf courses, 6 restaurants and 33 neighborhoods. Get the fees and dues."
+}

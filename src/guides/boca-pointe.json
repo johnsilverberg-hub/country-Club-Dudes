@@ -1,0 +1,85 @@
+{
+ "membership": "Golf or sports",
+ "stats": [
+  [
+   "18",
+   "Holes"
+  ],
+  [
+   "13",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "4",
+   "Padel courts"
+  ],
+  [
+   "28,000",
+   "Sq ft sports center"
+  ]
+ ],
+ "intro": {
+  "head": "A Heritage Golf Group club in west Boca",
+  "body": [
+   "The Club at Boca Pointe is a private club in west Boca Raton, owned by Heritage Golf Group since 2021, with an 18-hole course by Robert E. Cupp and Jay Morrish that opened in 1982.",
+   "The racquets side has 13 Har-Tru tennis courts, pickleball and four lighted padel courts, plus a 28,000 sq ft sports center. Around the club are thousands of homes in 29 villages, from mid-rise condos to custom estates."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole course by Robert E. Cupp and Jay Morrish, opened in 1982",
+  "Racquets": "13 Har-Tru tennis courts, pickleball and 4 lighted padel courts",
+  "Fitness & spa": "28,000 sq ft sports center",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Boca Pointe course",
+   "where": "Inside the gates",
+   "by": "Robert E. Cupp and Jay Morrish",
+   "body": "Opened in 1982."
+  }
+ ],
+ "memberNotes": [
+  [
+   "There are two main memberships.",
+   "Golf membership covers everything. Sports membership covers everything except golf."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Boca Pointe",
+  "body": [
+   "Custom homes, coach homes, patio homes and mid-rise condos in 29 villages.",
+   "Ask us which villages are on the course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "West Boca Raton"
+  ]
+ ],
+ "faq": [
+  [
+   "Who owns Boca Pointe?",
+   "Heritage Golf Group, since 2021."
+  ],
+  [
+   "Does Boca Pointe have padel?",
+   "Yes. There are four lighted padel courts, plus 13 Har-Tru tennis courts and pickleball."
+  ],
+  [
+   "What memberships does Boca Pointe offer?",
+   "Golf, which covers everything, and sports, which covers everything except golf."
+  ],
+  [
+   "What are the membership fees and dues at Boca Pointe?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://bocaratonobserver.com/profiles/the-club-at-boca-pointe/",
+  "https://issuu.com/heritagegolf/docs/2024_-_2025_flip_book",
+  "https://www.padelbrowser.com/padel-courts/the-club-at-boca-pointe"
+ ],
+ "seoDescription": "Boca Pointe homes for sale in Boca Raton, FL. A Heritage Golf Group club with 13 Har-Tru courts, padel and pickleball. Get the fees and dues."
+}

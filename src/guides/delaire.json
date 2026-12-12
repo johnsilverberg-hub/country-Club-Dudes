@@ -1,0 +1,89 @@
+{
+ "membership": "Comes with the home",
+ "stats": [
+  [
+   "27",
+   "Holes, three nines"
+  ],
+  [
+   "About 325",
+   "Homes"
+  ],
+  [
+   "8",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "16,000",
+   "Sq ft fitness center"
+  ]
+ ],
+ "intro": {
+  "head": "A boutique club with walk-on golf",
+  "body": [
+   "Delaire Country Club is a private, boutique community of about 325 custom homes in west Delray Beach. Its 27 holes, the Woods, Lakes and Hills nines, are played without tee times.",
+   "Joe Lee laid out the nines in 1979, and Kipp Schulties last redesigned them in 2016. The clubhouse was recently redone, with a 16,000 sq ft fitness and wellness center, dining and a resort-style pool. There are also 8 Har-Tru tennis courts and 4 pickleball courts."
+  ]
+ },
+ "scorecard": {
+  "Golf": "27 holes on three nines (Woods, Lakes and Hills), no tee times",
+  "Racquets": "8 Har-Tru tennis courts and 4 pickleball courts",
+  "Fitness & spa": "16,000 sq ft fitness and wellness center",
+  "Pools": "Resort-style pool",
+  "Dining": "Dining in the renovated clubhouse",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "Woods, Lakes and Hills",
+   "where": "Inside the gates",
+   "by": "Joe Lee, redesigned by Kipp Schulties",
+   "body": "Three nines from 1979, last redesigned in 2016."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with the home.",
+   "Ask us which membership the home you like carries."
+  ],
+  [
+   "Family can play.",
+   "The club is known for an extended-family membership policy. Ask us how it works."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Delaire",
+  "body": [
+   "About 325 custom single-family homes on the three nines.",
+   "Ask us which homes have the best golf views."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "West Delray Beach"
+  ]
+ ],
+ "faq": [
+  [
+   "How many holes of golf does Delaire have?",
+   "27, on three nines: the Woods, the Lakes and the Hills. Play is without tee times."
+  ],
+  [
+   "How many homes are in Delaire?",
+   "About 325 custom homes."
+  ],
+  [
+   "Does Delaire have pickleball?",
+   "Yes. There are 4 pickleball courts and 8 Har-Tru tennis courts."
+  ],
+  [
+   "What are the membership fees and dues at Delaire?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://bocaratonobserver.com/locations/delaire-country-club/"
+ ],
+ "seoDescription": "Delaire Country Club homes for sale in Delray Beach, FL. About 325 homes, 27 holes with no tee times, tennis and pickleball. Get fees and dues."
+}
