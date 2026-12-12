@@ -907,7 +907,7 @@ function feeForm(club, section = CLUBS) {
 
 // Rangefinder: rounded buy-in and annual dues estimates under the hero, so people can see if a club is in
 // their range without filling in a form. Only shows for clubs with a "rangefinder" field in their guide:
-//   "rangefinder": {"short": "Ibis", "buyIn": "$130K–$200K", "dues": "$17K–$28K", "checked": "2026-11-01"}
+//   "rangefinder": {"short": "Ibis" (or "the Polo Club": it follows "join" and "for", so include "the" if the name needs it), "buyIn": "$130K–$200K", "dues": "$17K–$28K", "checked": "2026-11-01"}
 // "checked" is the date the Dudes last confirmed the numbers with the club. After RANGEFINDER_DAYS the bar
 // grays out and asks people to request the fee sheet instead, both when the site is built and in the browser,
 // so it goes stale on time even without a new build. Update the numbers and "checked" to bring it back.
@@ -930,7 +930,7 @@ function rangefinder(club) {
       <div class="rf-num"><p class="rf-lbl">Est. annual dues</p><p class="rf-val"><span class="rf-live">${esc(r.dues || '')}<small>/yr</small></span><span class="rf-nolock">$ — —</span></p></div>
       <div class="rf-note">
         <p class="rf-fine rf-live">Rounded estimates as of ${asOf}, not a quote. Clubs change their fees and dues often, and these numbers leave out extras that may apply, like food minimums, assessments or taxes. For the full, current fee sheet, ask us below. We check with the club to make sure nothing has changed before we send it.</p>
-        <p class="rf-fine rf-nolock">Our ${name} numbers are due for a fresh check. Request the fee sheet below and we'll send the full, current breakdown.</p>
+        <p class="rf-fine rf-nolock">Our numbers for ${name} are due for a fresh check. Request the fee sheet below and we'll send the full, current breakdown.</p>
         <a class="rf-jump" href="#fees">Get the exact fee sheet ↓</a>
       </div>
     </div>
@@ -945,7 +945,7 @@ function feeGate(club, section = CLUBS) {
   <div class="wrap">
     <div class="fee-copy">
       <p class="eyebrow">Membership fees &amp; dues</p>
-${club.rangefinder ? `      <h2>Get the exact ${esc(club.rangefinder.short || club.name)} fees and dues.</h2>
+${club.rangefinder ? `      <h2>Get the exact fees and dues for ${esc(club.rangefinder.short || club.name)}.</h2>
       <p class="intro">Our Rangefinder gives you an idea of what it takes to join ${esc(club.rangefinder.short || club.name)}. The full fee sheet gives you the rest: every membership category and any additional fees, confirmed with the club before we send it.</p>
       <ul class="fee-list">
         <li>Every membership category, side by side</li>
