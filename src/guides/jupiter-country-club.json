@@ -1,0 +1,85 @@
+{
+ "membership": "Comes with the home",
+ "stats": [
+  [
+   "18",
+   "Holes, Greg Norman course"
+  ],
+  [
+   "6",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "5",
+   "Pickleball courts"
+  ],
+  [
+   "2",
+   "Clubhouses"
+  ]
+ ],
+ "intro": {
+  "head": "A Greg Norman course getting a new look",
+  "body": [
+   "Jupiter Country Club is a gated community in Jupiter built by Toll Brothers around an 18-hole Greg Norman Signature course, with single-family homes and carriage homes.",
+   "The course is being reimagined by Agustín Pizá. Off the course there are two clubhouses, 6 Har-Tru tennis courts, 5 pickleball courts, two pools and a 24-hour gym."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Greg Norman Signature course, being reimagined by Agustín Pizá",
+  "Racquets": "6 Har-Tru tennis courts and 5 pickleball courts",
+  "Fitness & spa": "24-hour gym",
+  "Pools": "Two pools",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Jupiter Country Club course",
+   "where": "Inside the gates",
+   "by": "Greg Norman, being reimagined by Agustín Pizá",
+   "body": "Five sets of tees."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with the home.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Jupiter Country Club",
+  "body": [
+   "Single-family homes and carriage homes built by Toll Brothers.",
+   "Ask us which homes face the course and which have been updated."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "Jupiter, west of I-95"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Jupiter Country Club course?",
+   "Greg Norman. The course is now being reimagined by Agustín Pizá."
+  ],
+  [
+   "Does Jupiter Country Club have pickleball?",
+   "Yes. There are 5 pickleball courts and 6 Har-Tru tennis courts."
+  ],
+  [
+   "Who built the homes in Jupiter Country Club?",
+   "Toll Brothers. There are single-family homes and carriage homes."
+  ],
+  [
+   "What are the membership fees and dues at Jupiter Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://cms11-prod.invitedclubs.com/clubs/jupiter-country-club/who-we-are",
+  "https://investors.tollbrothers.com/news-and-events/press-releases/archive/24-05-2005-213431556"
+ ],
+ "seoDescription": "Jupiter Country Club homes for sale in Jupiter, FL. A Greg Norman course, Toll Brothers homes, tennis and pickleball. Get the fees and dues."
+}

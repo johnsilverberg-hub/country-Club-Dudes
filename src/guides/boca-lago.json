@@ -1,0 +1,92 @@
+{
+ "membership": "Optional, non-proprietary",
+ "stats": [
+  [
+   "27",
+   "Holes of golf"
+  ],
+  [
+   "2018",
+   "Course redesign"
+  ],
+  [
+   "16",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "6",
+   "Pickleball courts"
+  ]
+ ],
+ "intro": {
+  "head": "A big racquets club with 27 holes of golf",
+  "body": [
+   "Boca Lago Country Club is a 225-acre private club in west Boca Raton. Its 27 holes, first laid out by Bruce Devlin and Robert von Hagge in 1975, were redesigned by Jan Bel Jan and reopened in 2018.",
+   "The racquets center is one of the biggest around, with 16 Har-Tru courts, 4 hard courts, 6 pickleball courts and 3 padel courts, plus its own pool and cafe."
+  ]
+ },
+ "scorecard": {
+  "Golf": "27 holes redesigned by Jan Bel Jan in 2018, with a full driving range, short-game area and two practice holes",
+  "Racquets": "16 Har-Tru and 4 hard tennis courts, 6 pickleball courts and 3 padel courts, some lighted",
+  "Fitness & spa": "Fitness center",
+  "Pools": "Pool and Jacuzzi at the tennis clubhouse",
+  "Dining": "Three dining rooms, a poolside bar and the Center Court cafe"
+ },
+ "courses": [
+  {
+   "name": "South, East and West nines",
+   "where": "Inside the club",
+   "by": "Devlin and von Hagge, redesigned by Jan Bel Jan",
+   "body": "27 holes, rebuilt in 2018 with new greens, bunkers and tees."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is non-proprietary.",
+   "Full golf and tennis or social memberships are offered."
+  ],
+  [
+   "Seasonal options exist.",
+   "The club also offers summer and seasonal memberships."
+  ]
+ ],
+ "homes": {
+  "head": "Homes around Boca Lago",
+  "body": [
+   "Villas, condos and single-family homes in neighborhoods around the course.",
+   "Ask us which neighborhoods have golf views."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "West Boca Raton"
+  ]
+ ],
+ "faq": [
+  [
+   "How many holes of golf does Boca Lago have?",
+   "27, in three nines. Jan Bel Jan redesigned them, and they reopened in 2018."
+  ],
+  [
+   "Does Boca Lago have pickleball and padel?",
+   "Yes. There are 6 pickleball courts and 3 padel courts, plus 16 Har-Tru and 4 hard tennis courts."
+  ],
+  [
+   "What kinds of membership does Boca Lago offer?",
+   "Full golf memberships, tennis or social memberships, and seasonal and summer options."
+  ],
+  [
+   "What are the membership fees and dues at Boca Lago?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.bocalago.com/",
+  "https://www.bocalago.com/tennis",
+  "https://www.bocalago.com/membership",
+  "https://www.bocalago.com/lifestyle",
+  "https://www.golfcoursearchitecture.net/content/boca-lago-approaches-completion-of-27-hole-renovation"
+ ],
+ "seoDescription": "Boca Lago Country Club homes for sale in Boca Raton, FL. 27 holes, 16 Har-Tru courts, pickleball and padel. Get the current fees and dues."
+}

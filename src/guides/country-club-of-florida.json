@@ -1,0 +1,88 @@
+{
+ "membership": "Member-owned, by invitation",
+ "stats": [
+  [
+   "1957",
+   "Course opened"
+  ],
+  [
+   "18",
+   "Holes"
+  ],
+  [
+   "2006",
+   "Lester George redesign"
+  ],
+  [
+   "Village",
+   "of Golf, gated"
+  ]
+ ],
+ "intro": {
+  "head": "An old-school golf club in the Village of Golf",
+  "body": [
+   "The Country Club of Florida is a private, member-owned 18-hole golf club at the heart of the Village of Golf, a small gated village west of Boynton Beach.",
+   "Robert Bruce Harris designed the course, which opened in 1957 on a former dairy farm. Lester George redesigned it in 2006 and has stayed on as the club's design consultant. The club hosted the 1958 Western Amateur."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Robert Bruce Harris course from 1957, redesigned by Lester George in 2006",
+  "Dining": "Dining room at the clubhouse",
+  "Security & gates": "Inside the gated Village of Golf"
+ },
+ "courses": [
+  {
+   "name": "The Country Club of Florida course",
+   "where": "Village of Golf",
+   "by": "Robert Bruce Harris, redesigned by Lester George",
+   "body": "Opened in 1957. Harris is said to have called it his favorite of his designs."
+  }
+ ],
+ "memberNotes": [
+  [
+   "It's a golf club first.",
+   "Members own the club, and golf is the focus."
+  ],
+  [
+   "Joining is by invitation.",
+   "Ask us how the process works before you choose a home."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in the Village of Golf",
+  "body": [
+   "Estate homes on large, wooded lots, many on or near the course.",
+   "Ask us which homes back up to the fairways."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "Village of Golf, west of Boynton Beach"
+  ]
+ ],
+ "faq": [
+  [
+   "Is the Country Club of Florida private?",
+   "Yes. It's a private, member-owned golf club."
+  ],
+  [
+   "Who designed the Country Club of Florida course?",
+   "Robert Bruce Harris designed it, and it opened in 1957. Lester George redesigned it in 2006."
+  ],
+  [
+   "Where is the Country Club of Florida?",
+   "In the gated Village of Golf, west of Boynton Beach."
+  ],
+  [
+   "What are the membership fees and dues at the Country Club of Florida?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.villageofgolf.org/community/page/country-club-florida",
+  "https://www.villageofgolf.org/community/page/our-history",
+  "https://thegolfwire.com/country-club-florida-upgrades/"
+ ],
+ "seoDescription": "Country Club of Florida homes for sale in the Village of Golf, FL. A member-owned 1957 golf club on large wooded lots. Get the fees and dues."
+}

@@ -1,0 +1,96 @@
+{
+ "membership": "Optional, by invitation",
+ "stats": [
+  [
+   "1959",
+   "Founded"
+  ],
+  [
+   "60+",
+   "Marina slips"
+  ],
+  [
+   "130 ft",
+   "Largest yacht"
+  ],
+  [
+   "18",
+   "Holes, Nicklaus Signature"
+  ]
+ ],
+ "intro": {
+  "head": "East Boca's yacht and golf club",
+  "body": [
+   "Royal Palm Yacht & Country Club has been east Boca Raton's waterfront club since 1959. It's private, by invitation only and run by its members.",
+   "The marina has more than 60 slips for yachts up to 130 feet, with a full-time dockmaster. The golf course is a Jack Nicklaus Signature design on a layout first drawn by Robert Trent Jones Sr., most recently renovated in 2024. It hosted the PGA Tour Champions' TimberTech Championship in 2022."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Jack Nicklaus Signature course, originally by Robert Trent Jones Sr., renovated in 2024",
+  "Racquets": "Tennis and pickleball courts renovated in 2024, plus a sports court, bocce and croquet",
+  "Boating & marina": "60+ slips for yachts up to 130 ft on the Intracoastal, with a full-time dockmaster",
+  "Dining": "Dining at the clubhouse",
+  "Security & gates": "Guard-gated community"
+ },
+ "courses": [
+  {
+   "name": "The Royal Palm course",
+   "where": "Inside the gates",
+   "by": "Robert Trent Jones Sr., redesigned by Jack Nicklaus",
+   "body": "A Nicklaus Signature course, renovated again in 2024. Host of the 2022 TimberTech Championship."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is optional.",
+   "Buying a home here doesn't require joining the club."
+  ],
+  [
+   "It's by invitation.",
+   "The club is private and member-run, and joining takes a sponsor. We can walk you through it."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Royal Palm",
+  "body": [
+   "Estate homes on the Intracoastal, the canals and the golf course, many with private docks.",
+   "Ask us which homes have deep-water dockage and no fixed bridges to the ocean."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "East Boca Raton, on the Intracoastal Waterway"
+  ]
+ ],
+ "faq": [
+  [
+   "Do you have to join the club if you buy in Royal Palm?",
+   "No. Club membership is separate, optional and by invitation."
+  ],
+  [
+   "How big is the Royal Palm marina?",
+   "More than 60 slips, for yachts up to 130 feet, with a full-time dockmaster."
+  ],
+  [
+   "Who designed the Royal Palm golf course?",
+   "Robert Trent Jones Sr. laid out the original course, and it's now a Jack Nicklaus Signature design, renovated in 2024."
+  ],
+  [
+   "Does Royal Palm have tennis and pickleball?",
+   "Yes. The courts were renovated in 2024, and there's also bocce and croquet."
+  ],
+  [
+   "What are the membership fees and dues at Royal Palm Yacht & Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.rpycc.org/",
+  "https://www.rpycc.org/marina",
+  "https://www.rpycc.org/since-1959/amenities-activites",
+  "https://www.rpycc.org/athletics",
+  "https://www.rpycc.org/since-1959/history"
+ ],
+ "seoDescription": "Royal Palm Yacht & Country Club homes for sale in Boca Raton, FL. Waterfront estates, a 60+ slip marina and a Nicklaus course. Get fees and dues."
+}

@@ -1,0 +1,103 @@
+{
+ "membership": "Optional",
+ "stats": [
+  [
+   "5",
+   "Golf courses"
+  ],
+  [
+   "12",
+   "Pickleball courts"
+  ],
+  [
+   "16",
+   "Tennis courts"
+  ],
+  [
+   "Champion",
+   "Home of the Bear Trap"
+  ]
+ ],
+ "intro": {
+  "head": "Home of the Champion course and the Bear Trap",
+  "body": [
+   "PGA National is a large gated golf community in Palm Beach Gardens, built around PGA National Resort. Its Champion course hosts the PGA Tour's Cognizant Classic and its famous Bear Trap holes.",
+   "Homeowners can join the PGA National Members Club, which brings golf, the Sports & Racquet Club and the resort's dining and spa. Homes run from condos to estates across dozens of neighborhoods."
+  ]
+ },
+ "scorecard": {
+  "Golf": "The Champion, the Palmer, the Fazio, the Match and the Staple par 3",
+  "Racquets": "Sports & Racquet Club with 16 tennis courts and 12 pickleball courts",
+  "Fitness & spa": "Resort fitness center and spa",
+  "Dining": "Several restaurants at the resort",
+  "Security & gates": "Gated neighborhoods"
+ },
+ "courses": [
+  {
+   "name": "The Champion",
+   "where": "PGA National Resort",
+   "by": "Tom and George Fazio, redesigned by Jack Nicklaus",
+   "body": "Home of the Cognizant Classic and the Bear Trap."
+  },
+  {
+   "name": "The Palmer",
+   "where": "PGA National Resort",
+   "by": "Renamed for Arnold Palmer after a 2006 renovation"
+  },
+  {
+   "name": "The Match and the Staple",
+   "where": "Members Club",
+   "by": "Andy Staples",
+   "body": "The Match replaced the old Squire course. The Staple is a 7-hole par 3."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is optional.",
+   "Owning a home doesn't require joining the Members Club."
+  ],
+  [
+   "Summer options exist.",
+   "The club has offered summer preview memberships."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in PGA National",
+  "body": [
+   "Condos, villas, townhomes and estate homes across dozens of neighborhoods.",
+   "Ask us which neighborhoods sit on the Champion, Palmer or Fazio courses."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "400 Avenue of the Champions, Palm Beach Gardens"
+  ]
+ ],
+ "faq": [
+  [
+   "Is membership required in PGA National?",
+   "No. Joining the PGA National Members Club is optional."
+  ],
+  [
+   "How many golf courses does PGA National have?",
+   "The Champion, the Palmer and the Fazio at the resort, plus the Match and the Staple par 3 for members."
+  ],
+  [
+   "Does PGA National have pickleball?",
+   "Yes. The Sports & Racquet Club has 12 pickleball courts and 16 tennis courts."
+  ],
+  [
+   "What are the membership fees and dues at PGA National?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.pgaresort.com/golf/",
+  "https://www.pgaresort.com/golf/courses/match",
+  "https://www.pgaresort.com/golf/courses/staple",
+  "https://www.pgaresort.com/golf/courses/palmer",
+  "https://www.pgaresort.com/membership/summer"
+ ],
+ "seoDescription": "PGA National homes for sale in Palm Beach Gardens, FL. The Champion course, an optional Members Club and 12 pickleball courts. Get the fees and dues."
+}
