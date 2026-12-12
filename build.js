@@ -912,12 +912,30 @@ function feeForm(club, section = CLUBS) {
 // grays out and asks people to request the fee sheet instead, both when the site is built and in the browser,
 // so it goes stale on time even without a new build. Update the numbers and "checked" to bring it back.
 const RANGEFINDER_DAYS = 365;
+// Whether a club's Rangefinder numbers are current, and the month they were checked ("Nov 2026").
+function rfState(club) {
+  const r = club.rangefinder;
+  if (!r) return null;
+  const checked = new Date(r.checked + 'T12:00:00Z');
+  const asOf = checked.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  return { asOf, stale: !r.buyIn || !r.dues || Date.now() - checked > RANGEFINDER_DAYS * 864e5 };
+}
+// The club's FAQ, with the fees-and-dues answer rewritten from the Rangefinder while its numbers are current,
+// so the FAQ (and its schema) never says "we don't post them" under a bar that shows estimates.
+// Guides keep the standard "Fees and dues change..." answer, which is used again once the numbers go stale.
+function clubFaq(club) {
+  const faq = club.faq || [];
+  const rs = rfState(club);
+  if (!rs || rs.stale) return faq;
+  const r = club.rangefinder;
+  return faq.map(([q, a]) => (/fees and dues/i.test(q)
+    ? [q, `Our Rangefinder puts it at about ${r.buyIn} to join and ${r.dues} a year in dues, depending on the membership category. Those are rounded estimates as of ${rs.asOf}. Fees change, so fill out the form on this page and we'll send you the full, current fee sheet.`]
+    : [q, a]));
+}
 function rangefinder(club) {
   const r = club.rangefinder;
   if (!r) return '';
-  const checked = new Date(r.checked + 'T12:00:00Z');
-  const asOf = checked.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
-  const stale = !r.buyIn || !r.dues || Date.now() - checked > RANGEFINDER_DAYS * 864e5;
+  const { asOf, stale } = rfState(club);
   const name = esc(r.short || club.name);
   return `<div class="rf-band">
   <div class="wrap">
@@ -1032,7 +1050,7 @@ function membershipSection(club) {
       <p class="eyebrow">Membership</p>
       <h2>What to know before you join</h2>
       <hr class="rule">
-      <p>${club.rangefinder ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
+      <p>${rfState(club) && !rfState(club).stale ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
       <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
     </div>
     <ul class="notes">
@@ -1064,7 +1082,8 @@ ${club.location.map(([k, v]) => `      <div><span class="eyebrow">${esc(k)}</spa
 }
 
 function faqSection(club, cta = ['#fees', 'Get the fees and dues']) {
-  if (!(club.faq || []).length) return '';
+  const faq = clubFaq(club);
+  if (!faq.length) return '';
   return `<section class="band light" style="padding-top:0">
   <div class="wrap split">
     <div class="split-intro">
@@ -1074,7 +1093,7 @@ function faqSection(club, cta = ['#fees', 'Get the fees and dues']) {
       <div class="cta-row"><a class="btn solid sm" href="${cta[0]}">${cta[1]}</a></div>
     </div>
     <div class="faq">
-${club.faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
+${faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
     </div>
   </div>
 </section>
@@ -1082,7 +1101,8 @@ ${club.faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(
 }
 
 function faqJsonld(club) {
-  return (club.faq || []).length ? { '@type': 'FAQPage', mainEntity: club.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : null;
+  const faq = clubFaq(club);
+  return faq.length ? { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : null;
 }
 
 function clubPage(club, section = CLUBS) {
