@@ -1,0 +1,87 @@
+{
+ "membership": "Member-owned club",
+ "stats": [
+  [
+   "18",
+   "Holes, Kipp Schulties redesign"
+  ],
+  [
+   "8",
+   "Pickleball courts"
+  ],
+  [
+   "3,000",
+   "Sq ft Children's Clubhouse"
+  ],
+  [
+   "20",
+   "Neighborhoods"
+  ]
+ ],
+ "intro": {
+  "head": "Boca's family club",
+  "body": [
+   "Woodfield Country Club is a member-owned club in Boca Raton. Kipp Schulties redesigned its 1988 course in 2020, and the 17th hole has an island green.",
+   "Families come for the 3,000-square-foot Children's Clubhouse, four playgrounds and camps. There is a big tennis program, 8 pickleball courts, a fitness center and spa, and a clubhouse with several restaurants, a ballroom and card rooms."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole course redesigned by Kipp Schulties in 2020",
+  "Racquets": "Large tennis program and 8 pickleball courts",
+  "Fitness & spa": "Fitness center and spa",
+  "Dining": "Several restaurants and a ballroom",
+  "Kids & family": "3,000 sq ft Children's Clubhouse, four playgrounds and camps",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Woodfield course",
+   "where": "Through the community",
+   "by": "Kipp Schulties redesign, 2020",
+   "body": "Island green on the 17th."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with living here, with full and standard equity classes.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Woodfield",
+  "body": [
+   "About 20 neighborhoods of townhomes, villas, single-family homes and custom estates.",
+   "Ask us which neighborhoods are closest to the Children's Clubhouse."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Boca Raton, west of I-95"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Woodfield golf course?",
+   "Kipp Schulties redesigned the 1988 course in 2020."
+  ],
+  [
+   "Is Woodfield good for families?",
+   "Yes. It has a 3,000-square-foot Children's Clubhouse, four playgrounds and camps."
+  ],
+  [
+   "Does Woodfield have pickleball?",
+   "Yes, 8 courts, plus a large tennis program."
+  ],
+  [
+   "What are the membership fees and dues at Woodfield Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://ksgolfdesign.com/portfolio/woodfield-country-club/",
+  "https://bocaratonobserver.com/locations/woodfield-country-club/",
+  "https://www.golfpass.com/courses/1893-woodfield-country-club/scorecard-and-layout"
+ ],
+ "seoDescription": "Woodfield Country Club homes in Boca Raton. A Kipp Schulties course, a Children's Clubhouse, tennis and pickleball. Get the fees and dues."
+}

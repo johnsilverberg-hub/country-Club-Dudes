@@ -1,0 +1,83 @@
+{
+ "membership": "Private club",
+ "stats": [
+  [
+   "36",
+   "Holes, two Fazio courses"
+  ],
+  [
+   "8,000",
+   "Sq ft fitness center"
+  ],
+  [
+   "2",
+   "Practice areas"
+  ]
+ ],
+ "intro": {
+  "head": "Golf, tennis and pickleball in the Gardens",
+  "body": [
+   "Eastpointe Country Club is a gated golf and tennis community in Palm Beach Gardens with two 18-hole Fazio courses, East and West.",
+   "The East is the friendlier of the two and the West is more demanding. The club has Har-Tru tennis with camps and lessons, pickleball, an 8,000-square-foot fitness center with trainers and classes, and dining from a formal room to a grill."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole Fazio courses",
+  "Racquets": "Har-Tru tennis and pickleball",
+  "Fitness & spa": "8,000 sq ft fitness center with trainers and classes",
+  "Dining": "Dining room and grill",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "East Course",
+   "where": "Eastpointe",
+   "by": "Fazio",
+   "body": "Friendly for all levels."
+  },
+  {
+   "name": "West Course",
+   "where": "Eastpointe",
+   "by": "Fazio",
+   "body": "The more demanding of the two."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Ask us which membership the home you like carries.",
+   "The tennis club runs camps and lessons."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Eastpointe",
+  "body": [
+   "Single-family homes, villas and condos in gated neighborhoods.",
+   "Ask us which homes are on the water or the course."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Palm Beach Gardens"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Eastpointe courses?",
+   "The Fazios. There are two 18-hole courses, East and West."
+  ],
+  [
+   "Does Eastpointe have pickleball?",
+   "Yes, along with Har-Tru tennis."
+  ],
+  [
+   "What are the membership fees and dues at Eastpointe Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.waterfront-properties.com/pbgeastpointe.php",
+  "https://www.golfpass.com/courses/2378-eastpointe-country-club-west-course/"
+ ],
+ "seoDescription": "Eastpointe Country Club homes in Palm Beach Gardens. Two Fazio courses, tennis, pickleball and an 8,000 sq ft gym. Get the fees and dues."
+}

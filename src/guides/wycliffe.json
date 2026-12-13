@@ -1,0 +1,92 @@
+{
+ "membership": "Private club",
+ "stats": [
+  [
+   "36",
+   "Holes on two courses"
+  ],
+  [
+   "14",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "8",
+   "Pickleball courts"
+  ],
+  [
+   "80,000",
+   "Sq ft clubhouse"
+  ]
+ ],
+ "intro": {
+  "head": "Two freshly redone courses in Wellington",
+  "body": [
+   "Wycliffe Golf & Country Club in Wellington has two 18-hole courses, East and West, both redesigned by Kipp Schulties: the West in 2022 and the East in 2024.",
+   "The 80,000-square-foot clubhouse anchors a busy social calendar, with 14 Har-Tru tennis courts, 8 pickleball courts, a pool, fitness center and spa."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole courses redesigned by Kipp Schulties",
+  "Racquets": "14 Har-Tru tennis courts and 8 pickleball courts",
+  "Fitness & spa": "Fitness center and spa",
+  "Pools": "Pool",
+  "Dining": "Clubhouse dining",
+  "Social & events": "Busy social calendar"
+ },
+ "courses": [
+  {
+   "name": "East Course",
+   "where": "Wycliffe",
+   "by": "Kipp Schulties redesign, 2024",
+   "body": "Par 72, the longer of the two."
+  },
+  {
+   "name": "West Course",
+   "where": "Wycliffe",
+   "by": "Kipp Schulties redesign, 2022",
+   "body": "Par 71."
+  }
+ ],
+ "memberNotes": [
+  [
+   "The two courses were built to feel different, with their own bunker styles, grasses and trees.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Wycliffe",
+  "body": [
+   "Single-family homes and villas in gated Wellington neighborhoods.",
+   "Ask us which homes look over the East or West Course."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Wellington"
+  ]
+ ],
+ "faq": [
+  [
+   "Who redesigned the Wycliffe golf courses?",
+   "Kipp Schulties, the West in 2022 and the East in 2024."
+  ],
+  [
+   "Is Wycliffe in Lake Worth or Wellington?",
+   "Wellington."
+  ],
+  [
+   "Does Wycliffe have pickleball?",
+   "Yes, 8 pickleball courts plus 14 Har-Tru tennis courts."
+  ],
+  [
+   "What are the membership fees and dues at Wycliffe Golf & Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.golfcoursearchitecture.net/content/kipp-schulties-completes-east-course-renovation-at-wycliffe-gcc",
+  "https://ksgolfdesign.com/portfolio/wycliffe-east/"
+ ],
+ "seoDescription": "Wycliffe Golf & Country Club homes in Wellington. Two Kipp Schulties courses, 14 tennis and 8 pickleball courts. Get the fees and dues."
+}
