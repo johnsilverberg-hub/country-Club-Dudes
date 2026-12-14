@@ -1,0 +1,84 @@
+{
+ "membership": "Required with the home",
+ "stats": [
+  [
+   "18",
+   "Holes, Jim Fazio course"
+  ],
+  [
+   "444",
+   "Homes"
+  ],
+  [
+   "0",
+   "Tee times needed"
+  ],
+  [
+   "1980s",
+   "Built"
+  ]
+ ],
+ "intro": {
+  "head": "A boutique club in central Boca",
+  "body": [
+   "Boca Grove Plantation is a members-only golf and country club in central Boca Raton, right across from the Glades Road turnpike exit.",
+   "The course is an 18-hole Jim Fazio design played without tee times. There are Har-Tru tennis courts, an Italian red clay stadium court and pickleball courts."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Jim Fazio course, no tee times",
+  "Racquets": "Har-Tru tennis, a red clay stadium court and pickleball",
+  "Dining": "Clubhouse dining",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Boca Grove course",
+   "where": "Through the community",
+   "by": "Jim Fazio",
+   "body": "No tee times."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with buying a home here.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Boca Grove",
+  "body": [
+   "444 homes, from condos of about 1,500 square feet to estates over 13,000 square feet.",
+   "Neighborhoods include Coventry along the course, Islands in the Grove, Gardens in the Grove and The Chateau."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Central Boca Raton, by the Glades Road turnpike exit"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Boca Grove golf course?",
+   "Jim Fazio. Members play without tee times."
+  ],
+  [
+   "How many homes are in Boca Grove?",
+   "444, from condos to large custom estates."
+  ],
+  [
+   "Does Boca Grove have pickleball?",
+   "Yes, along with Har-Tru tennis courts and a red clay stadium court."
+  ],
+  [
+   "What are the membership fees and dues at Boca Grove?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://bocaratonobserver.com/profiles/boca-grove_1",
+  "https://www.echofineproperties.com/tobys-spotlight-on-boca-grove-plantation/"
+ ],
+ "seoDescription": "Boca Grove homes for sale in Boca Raton. A Jim Fazio course with no tee times, tennis, pickleball and 444 homes. Get the fees and dues."
+}

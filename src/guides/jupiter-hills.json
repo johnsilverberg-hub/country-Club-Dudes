@@ -1,0 +1,89 @@
+{
+ "membership": "By invitation",
+ "stats": [
+  [
+   "36",
+   "Holes on two courses"
+  ],
+  [
+   "212",
+   "Homes"
+  ],
+  [
+   "366",
+   "Acres"
+  ],
+  [
+   "2",
+   "USGA championships hosted"
+  ]
+ ],
+ "intro": {
+  "head": "Hills in Florida",
+  "body": [
+   "Jupiter Hills Club is a private club in Tequesta founded by George Fazio, with Bob Hope among the early investors. It sits beside Jonathan Dickinson State Park near the Loxahatchee River.",
+   "Its two courses roll over real hills and play more like the Carolinas. The Hills Course hosted the 1987 U.S. Amateur and the 2018 U.S. Amateur Four-Ball. Guests play only with a member."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole courses, the Hills and the Village",
+  "Security & gates": "Private, gated club"
+ },
+ "courses": [
+  {
+   "name": "The Hills Course",
+   "where": "The original course",
+   "by": "George Fazio, later work by Tom Fazio",
+   "body": "Host of the 1987 U.S. Amateur and 2018 U.S. Amateur Four-Ball."
+  },
+  {
+   "name": "The Village Course",
+   "where": "Among the homesites",
+   "by": "George Fazio and Tom Fazio",
+   "body": "Completed to 18 holes in the late 1970s and renovated in 2017."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is by invitation.",
+   "Guests play only when hosted by a member."
+  ]
+ ],
+ "homes": {
+  "head": "Homes at Jupiter Hills",
+  "body": [
+   "212 homes on 366 acres.",
+   "Ask us which homes sit on the Village Course."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Tequesta, next to Jonathan Dickinson State Park"
+  ]
+ ],
+ "faq": [
+  [
+   "Who founded Jupiter Hills Club?",
+   "George Fazio, with Bob Hope among the early investors."
+  ],
+  [
+   "What USGA events has Jupiter Hills hosted?",
+   "The 1987 U.S. Amateur and the 2018 U.S. Amateur Four-Ball, both on the Hills Course."
+  ],
+  [
+   "Can the public play Jupiter Hills?",
+   "No. It is private, and guests play only with a member."
+  ],
+  [
+   "What are the membership fees and dues at Jupiter Hills Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.usga.org/content/usga/home-page/championships/2018/u-s--amateur-four-ball/articles/jupiter-hills-club--how-george-fazio-s-dream-came-true.html",
+  "https://linksmagazine.com/classic-course-jupiter-hills/",
+  "https://www.golfdigest.com/story/jupiter-hills-club-hills"
+ ],
+ "seoDescription": "Jupiter Hills Club homes in Tequesta. Two hilly Fazio courses, a USGA host club and just 212 homes on 366 acres. Get the fees and dues."
+}

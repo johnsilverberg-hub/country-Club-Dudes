@@ -1,0 +1,91 @@
+{
+ "membership": "Private club",
+ "stats": [
+  [
+   "36",
+   "Holes on two courses"
+  ],
+  [
+   "16",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "6",
+   "Pickleball courts"
+  ],
+  [
+   "946",
+   "Homes"
+  ]
+ ],
+ "intro": {
+  "head": "Two Joe Lee courses and a big new clubhouse",
+  "body": [
+   "Quail Ridge Country Club is a gated club of 946 homes in Boynton Beach with two Joe Lee courses, North and South. Bobby Weed redesigned the South Course in 2019.",
+   "The 60,000-square-foot clubhouse has five dining rooms and two outdoor dining areas. There are 16 Har-Tru tennis courts, 6 pickleball courts, a spa and fitness center and two grass driving ranges."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole Joe Lee courses, South redesigned by Bobby Weed",
+  "Racquets": "16 Har-Tru tennis courts and 6 pickleball courts",
+  "Fitness & spa": "Spa and fitness center",
+  "Dining": "Five dining rooms and two outdoor areas",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "North Course",
+   "where": "Quail Ridge",
+   "by": "Joe Lee",
+   "body": "A renovation is in the club's master plan."
+  },
+  {
+   "name": "South Course",
+   "where": "Quail Ridge",
+   "by": "Joe Lee, redesigned by Bobby Weed in 2019"
+  }
+ ],
+ "memberNotes": [
+  [
+   "The club has two pro shops and two grass driving ranges.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Quail Ridge",
+  "body": [
+   "946 homes, from condos and villas to single-family homes.",
+   "Ask us which homes face the North or South Course."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Boynton Beach, west of I-95"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Quail Ridge courses?",
+   "Joe Lee. Bobby Weed redesigned the South Course in 2019."
+  ],
+  [
+   "How many tennis and pickleball courts does Quail Ridge have?",
+   "16 Har-Tru tennis courts and 6 pickleball courts."
+  ],
+  [
+   "How many homes are in Quail Ridge?",
+   "946."
+  ],
+  [
+   "What are the membership fees and dues at Quail Ridge Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.golfcoursearchitecture.net/content/PgrID/573/PageID/1/artmid/574/articleid/13342",
+  "https://linksmagazine.com/?p=61569",
+  "https://clubandresortbusiness.com/quail-ridge-cc-approves-new-round-10m-capital-projects/"
+ ],
+ "seoDescription": "Quail Ridge Country Club homes in Boynton Beach. Two Joe Lee courses, 16 tennis and 6 pickleball courts, 946 homes. Get the fees and dues."
+}

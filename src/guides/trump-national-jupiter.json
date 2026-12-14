@@ -1,0 +1,86 @@
+{
+ "membership": "Private club",
+ "stats": [
+  [
+   "18",
+   "Holes, Jack Nicklaus course"
+  ],
+  [
+   "68,000",
+   "Sq ft clubhouse"
+  ],
+  [
+   "15,000",
+   "Sq ft spa and salon"
+  ],
+  [
+   "82",
+   "Homes in Eagle Tree"
+  ]
+ ],
+ "intro": {
+  "head": "A Nicklaus course with a resort-size clubhouse",
+  "body": [
+   "Trump National Golf Club Jupiter is a private club built around an 18-hole Jack Nicklaus course. It opened as the Ritz-Carlton Golf Club and took its current name later.",
+   "The clubhouse is about 68,000 square feet, with a 15,000-square-foot Mediterranean-style spa and salon, a fitness center and motion studio, a resort-style pool and Har-Tru tennis courts."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Jack Nicklaus course",
+  "Racquets": "Har-Tru tennis courts",
+  "Fitness & spa": "Fitness center, motion studio and a 15,000 sq ft spa and salon",
+  "Pools": "Resort-style pool",
+  "Dining": "Clubhouse dining",
+  "Security & gates": "Gated Eagle Tree enclave"
+ },
+ "courses": [
+  {
+   "name": "Trump National Jupiter course",
+   "where": "Next to the clubhouse",
+   "by": "Jack Nicklaus"
+  }
+ ],
+ "memberNotes": [
+  [
+   "The Eagle Tree homes have their own owners' association, separate from the golf club.",
+   "Ask us how club membership works for the home you like."
+  ]
+ ],
+ "homes": {
+  "head": "Homes at Trump National Jupiter",
+  "body": [
+   "Estate homes, villas and Eagle Tree, a gated enclave of 82 homes built between 2002 and 2006.",
+   "Ask us which homes are on the course and which are in Eagle Tree."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Jupiter"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the course at Trump National Jupiter?",
+   "Jack Nicklaus. The club opened as the Ritz-Carlton Golf Club."
+  ],
+  [
+   "What is Eagle Tree?",
+   "A gated enclave of 82 homes beside the club, with its own owners' association."
+  ],
+  [
+   "Does Trump National Jupiter have a spa?",
+   "Yes. The clubhouse has a 15,000-square-foot spa and salon, plus a fitness center and motion studio."
+  ],
+  [
+   "What are the membership fees and dues at Trump National Golf Club Jupiter?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.trumpnationaljupiter.com/welcome",
+  "https://www.trumpnationaljupiter.com/fitness",
+  "https://en.wikipedia.org/wiki/Trump_National_Golf_Club_Jupiter"
+ ],
+ "seoDescription": "Trump National Golf Club Jupiter homes and Eagle Tree. A Jack Nicklaus course, a 68,000 sq ft clubhouse and spa. Get the fees and dues."
+}

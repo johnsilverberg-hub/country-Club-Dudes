@@ -1,0 +1,91 @@
+{
+ "membership": "Private club",
+ "stats": [
+  [
+   "18",
+   "Holes, Nicklaus and Justin Thomas"
+  ],
+  [
+   "9",
+   "Hole par-3 course"
+  ],
+  [
+   "1",
+   "Acre putting course"
+  ],
+  [
+   "300",
+   "Members, about"
+  ]
+ ],
+ "intro": {
+  "head": "Jack Nicklaus and Justin Thomas's first course together",
+  "body": [
+   "Panther National is a newer private club in Palm Beach Gardens with an 18-hole course co-designed by Jack Nicklaus and Justin Thomas, their first together. It opened for play in November 2023.",
+   "Next to the big course is a nine-hole par-3 course and a one-acre putting course. Training has ball-tracing technology, an indoor simulator and a putting room. The club plans a clubhouse and a wellness center with spa, fitness, tennis and a pool."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Nicklaus and Justin Thomas course, a 9-hole par-3 course and a 1-acre putting course",
+  "Fitness & spa": "Wellness center with spa and fitness studios planned",
+  "Racquets": "Tennis complex planned",
+  "Pools": "Resort-style pool planned",
+  "Security & gates": "Gated estate community"
+ },
+ "courses": [
+  {
+   "name": "The Championship Course",
+   "where": "Through the estate homes",
+   "by": "Jack Nicklaus and Justin Thomas",
+   "body": "Opened November 2023."
+  },
+  {
+   "name": "Par-3 course",
+   "where": "Next to the Championship Course",
+   "body": "Nine holes."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is capped at about 300.",
+   "The clubhouse and wellness center are still being finished. Ask us what is open now."
+  ]
+ ],
+ "homes": {
+  "head": "Homes at Panther National",
+  "body": [
+   "About 218 custom estate homes on lots of roughly a third of an acre to an acre, from about 4,500 to over 10,000 square feet.",
+   "Max Strang designed the gatehouses, golf club and eight signature homes."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Western Palm Beach Gardens"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed Panther National?",
+   "Jack Nicklaus and Justin Thomas. It is their first course together."
+  ],
+  [
+   "Is the Panther National clubhouse open?",
+   "It was still being built in the latest reports, with hospitality expected in 2026. Ask us for the current status."
+  ],
+  [
+   "How many homes are at Panther National?",
+   "About 218 custom estate homes."
+  ],
+  [
+   "What are the membership fees and dues at Panther National?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.golfdigest.com/story/new-jack-nicklaus-justin-thomas-designed-golf-club-panther-national-launches-500k-fee",
+  "https://linksmagazine.com/?p=70399",
+  "https://issuu.com/panthernational/docs/panther_national_brochure_sept2025"
+ ],
+ "seoDescription": "Panther National homes in Palm Beach Gardens. A Jack Nicklaus and Justin Thomas course, a par-3 course and estate homes. Get fees and dues."
+}

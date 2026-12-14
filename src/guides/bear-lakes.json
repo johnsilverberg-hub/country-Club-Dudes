@@ -1,0 +1,91 @@
+{
+ "membership": "Private club",
+ "stats": [
+  [
+   "36",
+   "Holes on two courses"
+  ],
+  [
+   "6",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "22,000",
+   "Sq ft clubhouse"
+  ],
+  [
+   "1984",
+   "Founded"
+  ]
+ ],
+ "intro": {
+  "head": "A golfer's club near downtown West Palm",
+  "body": [
+   "Bear Lakes Country Club is a private, golf-first club in West Palm Beach, close to downtown and the airport. It has two Jack Nicklaus courses, the Lakes and the Links.",
+   "Davis Love III's Love Golf Design is reimagining the Links Course in the spirit of Macdonald and Raynor. The renovated 22,000-square-foot clubhouse has three dining spots, and there are 6 Har-Tru tennis courts and a poolside tiki bar."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole courses: the Nicklaus Lakes and the Links, being redone by Love Golf Design",
+  "Racquets": "6 Har-Tru tennis courts",
+  "Pools": "Pool with tiki bar",
+  "Dining": "Three dining spots in a 22,000 sq ft clubhouse"
+ },
+ "courses": [
+  {
+   "name": "The Lakes Course",
+   "where": "In front of the clubhouse",
+   "by": "Jack Nicklaus",
+   "body": "Parkland style, renovated by Nicklaus Design."
+  },
+  {
+   "name": "The Links Course",
+   "where": "Bear Lakes",
+   "by": "Nicklaus Design, reimagined by Love Golf Design",
+   "body": "Rerouted with new greens, bunkers and tees."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Bear Lakes is built for golfers.",
+   "Ask us whether the Links Course has reopened."
+  ]
+ ],
+ "homes": {
+  "head": "Homes near Bear Lakes",
+  "body": [
+   "Condos, villas and single-family homes in the neighborhoods around the club.",
+   "Ask us which homes face the Lakes Course."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "West Palm Beach, near downtown and PBI airport"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Bear Lakes courses?",
+   "Jack Nicklaus. Davis Love III's firm is reimagining the Links Course."
+  ],
+  [
+   "Does Bear Lakes have tennis?",
+   "Yes, 6 Har-Tru courts."
+  ],
+  [
+   "How far is Bear Lakes from Palm Beach International Airport?",
+   "It is a short drive, and close to downtown West Palm Beach."
+  ],
+  [
+   "What are the membership fees and dues at Bear Lakes Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.golfcoursearchitecture.net/content/love-golf-design-inspired-by-macdonald-and-raynor-for-reimagining-of-links-at-bear-lakes",
+  "https://golfbusinessnews.com/news/courses/love-golf-design-renovates-links-course-at-bear-lakes/",
+  "https://www.golfpass.com/travel-advisor/courses/2647-lakes-at-bear-lakes-country-club"
+ ],
+ "seoDescription": "Bear Lakes Country Club in West Palm Beach. Two Nicklaus courses, a Love Golf Design Links redo, tennis and dining. Get the fees and dues."
+}

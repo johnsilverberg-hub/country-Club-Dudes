@@ -1,0 +1,76 @@
+{
+ "membership": "Optional",
+ "stats": [
+  [
+   "18",
+   "Holes, Dick Wilson course"
+  ],
+  [
+   "1957",
+   "Founded"
+  ],
+  [
+   "2013",
+   "Fazio restoration"
+  ]
+ ],
+ "intro": {
+  "head": "A member-owned river club since 1957",
+  "body": [
+   "Tequesta Country Club is a member-owned club on a peninsula along the Loxahatchee River, with an 18-hole Dick Wilson course that opened in 1957.",
+   "Tom Fazio II restored and renovated the course in 2013, redesigning some holes and greens while keeping Wilson's design, and added a short-game practice area. The club also has tennis, a clubhouse with dining and a bar, and a boat ramp."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Dick Wilson course, restored by Tom Fazio II in 2013",
+  "Racquets": "Tennis courts",
+  "Dining": "Restaurant, bar and snack bar",
+  "Boating & marina": "Boat ramp"
+ },
+ "courses": [
+  {
+   "name": "The Tequesta course",
+   "where": "On the Loxahatchee River peninsula",
+   "by": "Dick Wilson, restored by Tom Fazio II",
+   "body": "Short-game practice area added in 2013."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Golf membership is not required to own a home here.",
+   "Ask us about the homeowners' association too."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Tequesta Country Club",
+  "body": [
+   "Single-family homes, many on the golf course or the water.",
+   "Ask us which homes have river or canal access."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Tequesta, along the Loxahatchee River"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Tequesta Country Club course?",
+   "Dick Wilson in 1957. Tom Fazio II restored it in 2013."
+  ],
+  [
+   "Do I have to join the club to live in Tequesta Country Club?",
+   "No. Club membership is optional."
+  ],
+  [
+   "What are the membership fees and dues at Tequesta Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://clubandresortbusiness.com/history-remaking/",
+  "https://golfproperty.com/communities/tequesta-country-club/"
+ ],
+ "seoDescription": "Tequesta Country Club homes on the Loxahatchee River. A 1957 Dick Wilson course restored by Tom Fazio II, optional membership. Get fees."
+}
