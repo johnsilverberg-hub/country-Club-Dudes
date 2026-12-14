@@ -1,0 +1,108 @@
+{
+ "membership": "Equity club",
+ "stats": [
+  [
+   "72",
+   "Holes on four courses"
+  ],
+  [
+   "55",
+   "Villages"
+  ],
+  [
+   "1,400",
+   "Acres"
+  ],
+  [
+   "4-acre",
+   "Short-game area"
+  ]
+ ],
+ "intro": {
+  "head": "Four courses across 55 villages",
+  "body": [
+   "Boca West Country Club is one of the largest private, member-owned clubs in the country: 1,400 acres in west Boca Raton with 55 villages of estate homes, single-family homes, patio homes, townhomes and villas.",
+   "Golf is 72 holes on four courses by Arnold Palmer, Jim Fazio and Pete Dye, with a four-acre short-game area and a driving range. There's also a large Har-Tru tennis complex, pickleball, a European-style spa, a fitness and aquatics center and several restaurants."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Four 18-hole courses: Palmer I, Fazio II, Palmer III and Dye IV, plus a four-acre short-game area",
+  "Racquets": "A large complex of Har-Tru tennis courts plus pickleball",
+  "Fitness & spa": "European-style spa and a fitness and aquatics center",
+  "Dining": "Several restaurants on the club campus",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "Palmer I",
+   "where": "Boca West",
+   "by": "Arnold Palmer",
+   "body": "Opened in 1997."
+  },
+  {
+   "name": "Fazio II",
+   "where": "Boca West",
+   "by": "Jim Fazio",
+   "body": "Opened in 2005."
+  },
+  {
+   "name": "Palmer III",
+   "where": "Boca West",
+   "by": "Arnold Palmer",
+   "body": "Opened in 1999."
+  },
+  {
+   "name": "Dye IV",
+   "where": "Boca West",
+   "by": "Pete Dye",
+   "body": "Opened in 2006."
+  }
+ ],
+ "memberNotes": [
+  [
+   "It's an equity club.",
+   "Members own the club. Ask us how membership transfers with the home."
+  ],
+  [
+   "Every village is different.",
+   "Some villages are mostly full-time residents, others are seasonal. We'll match you to the right one."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Boca West",
+  "body": [
+   "55 villages of estate homes, single-family homes, patio homes, townhomes and villas.",
+   "Ask us which villages sit on which course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "Boca West Drive, west Boca Raton"
+  ]
+ ],
+ "faq": [
+  [
+   "How many golf courses does Boca West have?",
+   "Four 18-hole courses: two by Arnold Palmer, one by Jim Fazio and one by Pete Dye."
+  ],
+  [
+   "How big is Boca West?",
+   "About 1,400 acres, with 55 villages of homes."
+  ],
+  [
+   "Is Boca West an equity club?",
+   "Yes. It's member-owned."
+  ],
+  [
+   "What are the membership fees and dues at Boca West?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.bocawestcc.org/",
+  "https://www.bocawestcc.org/amenities/",
+  "https://www.bocawestcc.org/72-holes-by-palmer-fazio-dye-personify-boca-west-country-club-lifestyle/"
+ ],
+ "seoDescription": "Boca West Country Club homes for sale in Boca Raton, FL. 55 villages, four golf courses by Palmer, Fazio and Dye, and a spa. Get fees and dues."
+}

@@ -1,0 +1,83 @@
+{
+ "membership": "Comes with the home",
+ "stats": [
+  [
+   "45",
+   "Holes of golf"
+  ],
+  [
+   "Marina",
+   "Ocean access"
+  ],
+  [
+   "Har-Tru",
+   "Tennis plus pickleball"
+  ],
+  [
+   "Intracoastal",
+   "Waterfront"
+  ]
+ ],
+ "intro": {
+  "head": "Golf and deep-water living on the Intracoastal",
+  "body": [
+   "Admiral's Cove is a gated golf and yacht community in Jupiter on the Intracoastal Waterway, with 45 holes of golf and its own full-service marina with a fuel dock.",
+   "Homes run from golf villas to custom waterfront estates with private docks. The club also has Har-Tru tennis courts, pickleball and a yacht club."
+  ]
+ },
+ "scorecard": {
+  "Golf": "45 holes",
+  "Racquets": "Har-Tru tennis courts and pickleball",
+  "Boating & marina": "Full-service marina with a fuel dock and direct ocean access",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "45 holes",
+   "where": "Admiral's Cove",
+   "body": "Laid out as two 18-hole courses and a 9."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with the home.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Admiral's Cove",
+  "body": [
+   "Golf villas, custom estates and deep-water homes with private docks.",
+   "Ask us which homes have no fixed bridges to the ocean."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "Jupiter, on the Intracoastal Waterway"
+  ]
+ ],
+ "faq": [
+  [
+   "How many holes of golf does Admiral's Cove have?",
+   "45."
+  ],
+  [
+   "Does Admiral's Cove have a marina?",
+   "Yes, a full-service marina with a fuel dock and direct access to the ocean."
+  ],
+  [
+   "Can I keep my boat behind my house in Admiral's Cove?",
+   "Many waterfront homes have private docks. Ask us about the one you like."
+  ],
+  [
+   "What are the membership fees and dues at Admiral's Cove?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.homes.com/local-guide/jupiter-fl/admiral-s-cove-neighborhood/",
+  "https://www.zfc.com/real-estate/Jupiter/Admirals-Cove"
+ ],
+ "seoDescription": "Admiral's Cove homes for sale in Jupiter, FL. 45 holes of golf, a full-service marina and waterfront estates with docks. Get the fees and dues."
+}

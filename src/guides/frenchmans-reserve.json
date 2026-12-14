@@ -1,0 +1,87 @@
+{
+ "membership": "Required with the home",
+ "stats": [
+  [
+   "18",
+   "Holes, Arnold Palmer Signature"
+  ],
+  [
+   "2002",
+   "Course built"
+  ],
+  [
+   "45,000",
+   "Sq ft clubhouse"
+  ],
+  [
+   "About 400",
+   "Homes"
+  ]
+ ],
+ "intro": {
+  "head": "An Arnold Palmer course in a gated estate community",
+  "body": [
+   "Frenchman's Reserve is a gated golf community in Palm Beach Gardens, built mostly by Toll Brothers in the early 2000s around an Arnold Palmer Signature course designed with Ed Seay.",
+   "The 45,000 sq ft Grande Clubhouse has dining and a library. There's also a fitness center with a cycling studio, a spa and salon, lighted clay tennis courts, pickleball, a pool with a kids' area and the CORE Club childcare space."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Arnold Palmer Signature course, built in 2002 with Ed Seay",
+  "Racquets": "Lighted clay tennis courts and pickleball",
+  "Fitness & spa": "Fitness center with a cycling studio, plus a spa and salon",
+  "Pools": "Pool with a kids' area",
+  "Kids & family": "CORE Club childcare space",
+  "Dining": "Dining in the 45,000 sq ft Grande Clubhouse",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Frenchman's Reserve course",
+   "where": "Inside the gates",
+   "by": "Arnold Palmer and Ed Seay",
+   "body": "An Arnold Palmer Signature course, built in 2002."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with the home.",
+   "Every homeowner joins the club. Ask us which category fits you."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Frenchman's Reserve",
+  "body": [
+   "About 400 homes, mostly single-family homes built by Toll Brothers, plus coach homes and custom estates.",
+   "Ask us which homes back up to the Palmer course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "Palm Beach Gardens, east of I-95"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Frenchman's Reserve golf course?",
+   "Arnold Palmer, with Ed Seay. It's a Palmer Signature course built in 2002."
+  ],
+  [
+   "Is membership mandatory at Frenchman's Reserve?",
+   "Yes. Club membership comes with the home."
+  ],
+  [
+   "Does Frenchman's Reserve have pickleball?",
+   "Yes, along with lighted clay tennis courts."
+  ],
+  [
+   "What are the membership fees and dues at Frenchman's Reserve?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.homes.com/palm-beach-gardens-fl/frenchmans-reserve-neighborhood",
+  "https://jobs.rspa.net/company/1193/frenchmans-reserve-cc/"
+ ],
+ "seoDescription": "Frenchman's Reserve homes for sale in Palm Beach Gardens, FL. An Arnold Palmer course, a 45,000 sq ft clubhouse and a spa. Get fees and dues."
+}

@@ -1,0 +1,97 @@
+{
+ "membership": "Comes with the home",
+ "stats": [
+  [
+   "36",
+   "Holes of golf"
+  ],
+  [
+   "15",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "7",
+   "Indoor pickleball courts"
+  ],
+  [
+   "78,000",
+   "Sq ft clubhouse"
+  ]
+ ],
+ "intro": {
+  "head": "Fazio and Hills courses, plus indoor pickleball",
+  "body": [
+   "The Country Club at Mirasol is a gated club community in Palm Beach Gardens with 36 holes: the Sunrise Course by Tom Fazio and the Sunset Course by Arthur Hills.",
+   "The 78,000 sq ft clubhouse is joined by the Esplanade, with fitness, spa, salon and aquatics. The Racquet Sports Center has 15 Har-Tru courts and a championship center court, and the club opened a new indoor pickleball building with seven courts."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Sunrise Course by Tom Fazio and Sunset Course by Arthur Hills",
+  "Racquets": "15 Har-Tru tennis courts, outdoor pickleball and a 7-court indoor pickleball building",
+  "Fitness & spa": "The Esplanade, with fitness center, spa, salon and aquatics",
+  "Dining": "Dining in a 78,000 sq ft clubhouse",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Sunrise Course",
+   "where": "Mirasol",
+   "by": "Tom Fazio",
+   "body": "A Fazio renovation is planned for 2029."
+  },
+  {
+   "name": "The Sunset Course",
+   "where": "Mirasol",
+   "by": "Arthur Hills with J. Drew Rogers",
+   "body": "A renovation by J. Drew Rogers is planned for 2028."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership comes with the home.",
+   "Ask us which membership the home you like carries."
+  ],
+  [
+   "Both courses have work planned.",
+   "Sunset in 2028 and Sunrise in 2029. Ask us how it affects play."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Mirasol",
+  "body": [
+   "Condos, villas and single-family homes in neighborhoods around the two courses.",
+   "Ask us which homes face the Sunrise or Sunset course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "11600 Mirasol Way, Palm Beach Gardens"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Mirasol golf courses?",
+   "Tom Fazio designed the Sunrise Course and Arthur Hills the Sunset Course."
+  ],
+  [
+   "Does Mirasol have indoor pickleball?",
+   "Yes. The club opened an indoor pickleball building with seven courts, plus outdoor courts."
+  ],
+  [
+   "Are the Mirasol courses being renovated?",
+   "Yes. The Sunset Course is planned for 2028 and the Sunrise Course for 2029."
+  ],
+  [
+   "What are the membership fees and dues at Mirasol?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://mirasolcc.com/",
+  "https://mirasolcc.com/golf/",
+  "https://mirasolcc.com/racquet-sports/",
+  "https://mirasolcc.com/masterplan/"
+ ],
+ "seoDescription": "Mirasol homes for sale in Palm Beach Gardens, FL. Fazio and Arthur Hills golf, 15 Har-Tru courts and indoor pickleball. Get the fees and dues."
+}
