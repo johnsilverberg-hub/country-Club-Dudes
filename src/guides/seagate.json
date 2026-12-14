@@ -1,0 +1,82 @@
+{
+ "membership": "Private club",
+ "stats": [
+  [
+   "18",
+   "Holes, Joe Lee course"
+  ],
+  [
+   "1973",
+   "Course opened"
+  ],
+  [
+   "4",
+   "Clubs: golf, beach, racquet, yacht"
+  ]
+ ],
+ "intro": {
+  "head": "Golf club living with a beach club and a hotel",
+  "body": [
+   "Seagate Country Club is a private golf club in Delray Beach tied to The Seagate Hotel & Spa. Membership can reach past the golf course to the oceanfront Seagate Beach Club and the Seagate Yacht Club.",
+   "The course was laid out by Joe Lee in 1973 as The Hamlet course. It has since been restored, most recently in a renovation led by J. Drew Rogers that finished in 2023. There are Har-Tru tennis courts and pickleball."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Joe Lee course, renovated by J. Drew Rogers in 2023",
+  "Racquets": "Har-Tru tennis and pickleball",
+  "Dining": "Clubhouse dining, plus the hotel's restaurants",
+  "Boating & marina": "Seagate Yacht Club with some memberships",
+  "Social & events": "Oceanfront Seagate Beach Club"
+ },
+ "courses": [
+  {
+   "name": "The Seagate course",
+   "where": "3600 Hamlet Drive, Delray Beach",
+   "by": "Joe Lee, renovated by J. Drew Rogers",
+   "body": "Opened in 1973 as The Hamlet course."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Hotel guests can also use the club, so it can be busier than a members-only club.",
+   "Ask us which membership includes the beach and yacht clubs."
+  ]
+ ],
+ "homes": {
+  "head": "Homes around Seagate",
+  "body": [
+   "Homes and condos in the Hamlet neighborhood around the course, a short drive from Atlantic Avenue and the beach.",
+   "Ask us which homes face the course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "3600 Hamlet Drive, Delray Beach"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Seagate golf course?",
+   "Joe Lee, in 1973. J. Drew Rogers led a renovation that finished in 2023."
+  ],
+  [
+   "Does Seagate membership include the beach club?",
+   "Some memberships include the Seagate Beach Club and the Seagate Yacht Club. Ask us which ones do."
+  ],
+  [
+   "Does Seagate have pickleball?",
+   "Yes, along with Har-Tru tennis courts."
+  ],
+  [
+   "What are the membership fees and dues at Seagate Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.seagatedelray.com/?p=477",
+  "https://bocaratonobserver.com/profiles/the-seagate-country-club/",
+  "https://www.golfpass.com/travel-advisor/articles/golf-resort-review-the-seagate-hotel-delray-beach-florida"
+ ],
+ "seoDescription": "Seagate Country Club in Delray Beach. A Joe Lee course near Atlantic Ave, tennis, pickleball and a beach club. Get the fees and dues."
+}
