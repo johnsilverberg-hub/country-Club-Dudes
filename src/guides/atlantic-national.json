@@ -1,0 +1,75 @@
+{
+ "membership": "Optional",
+ "stats": [
+  [
+   "18",
+   "Holes, Joe Lee course"
+  ],
+  [
+   "427",
+   "Single-family homes"
+  ]
+ ],
+ "intro": {
+  "head": "Gated golf living near Wellington",
+  "body": [
+   "Atlantic National Golf Club is a gated community of 427 single-family homes west of Lake Worth, close to Wellington. It was once called Grand Lacuna.",
+   "The 18-hole course was designed by Joe Lee in the late 1980s. It's open to public play but has a private feel, and residents can choose to become members. There's a grass driving range, two putting greens and a short-game area with a practice bunker."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Joe Lee course with a grass range and short-game area",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "Atlantic National",
+   "where": "6400 Grand Lacuna Blvd",
+   "by": "Joe Lee",
+   "body": "Formerly Grand Lacuna."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Golf membership is optional for homeowners.",
+   "The course also takes public tee times."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Atlantic National",
+  "body": [
+   "427 single-family homes behind the gates.",
+   "Ask us which homes face the course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "6400 Grand Lacuna Blvd, Lake Worth, FL 33467"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Atlantic National golf course?",
+   "Joe Lee, in the late 1980s. The course was once called Grand Lacuna."
+  ],
+  [
+   "Do I have to join the club to live in Atlantic National?",
+   "No. Golf membership is optional, and the course also takes public play."
+  ],
+  [
+   "How many homes are in Atlantic National?",
+   "427 single-family homes."
+  ],
+  [
+   "What are the membership fees and dues at Atlantic National Golf Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.golfdigest.com/courses/fl/atlantic-national-golf-club-atlantic-national",
+  "https://www.golfpass.com/travel-advisor/courses/2161-atlantic-national-golf-club",
+  "https://golfproperty.com/communities/atlantic-national-golf-club/"
+ ],
+ "seoDescription": "Atlantic National Golf Club homes near Wellington. A gated community of 427 homes around a Joe Lee course, optional membership. Get fees."
+}
