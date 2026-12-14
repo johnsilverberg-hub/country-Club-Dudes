@@ -1,0 +1,88 @@
+{
+ "membership": "Member-owned club",
+ "stats": [
+  [
+   "1969",
+   "Pete Dye's first Florida course"
+  ],
+  [
+   "323",
+   "Homes"
+  ],
+  [
+   "18",
+   "Holes"
+  ],
+  [
+   "2024",
+   "Pool deck and bar added"
+  ]
+ ],
+ "intro": {
+  "head": "Pete Dye's first Florida course",
+  "body": [
+   "Delray Dunes Golf & Country Club is a small gated community of 323 homes on large lots west of Boynton Beach. Its 1969 course was Pete Dye's first in Florida.",
+   "Scot Sherman led a restoration of the Dye course, with new irrigation and restored sandy areas and green contours. A 2024 project enhanced the pool deck and added a covered outdoor bar."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Pete Dye course from 1969, restored by Scot Sherman",
+  "Racquets": "2 Har-Tru tennis courts with clinics and lessons",
+  "Fitness & spa": "Fitness center with a studio for Pilates and yoga",
+  "Pools": "Pool with a large deck and covered outdoor bar",
+  "Kids & family": "Playground by the pool",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Delray Dunes course",
+   "where": "Inside the gates",
+   "by": "Pete Dye, restored by Scot Sherman",
+   "body": "Dye's first Florida course, opened in 1969."
+  }
+ ],
+ "memberNotes": [
+  [
+   "It's a small club.",
+   "With 323 homes, members get to know each other."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Delray Dunes",
+  "body": [
+   "323 homes on large lots, many on the course.",
+   "Ask us which homes back up to the Dye fairways."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "12005 Dunes Road, Boynton Beach"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Delray Dunes golf course?",
+   "Pete Dye. It opened in 1969 and was his first Florida course. Scot Sherman restored it."
+  ],
+  [
+   "Is Delray Dunes in Delray Beach?",
+   "No. Despite the name, it's west of Boynton Beach, at 12005 Dunes Road."
+  ],
+  [
+   "Does Delray Dunes have tennis?",
+   "Yes. There are two Har-Tru courts with clinics and lessons."
+  ],
+  [
+   "What are the membership fees and dues at Delray Dunes?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.delraydunes.org/",
+  "https://www.delraydunes.org/fitness-pool-tennis",
+  "https://www.delraydunes.org/amenities",
+  "https://www.golfcoursearchitecture.net/content/scot-sherman-to-begin-dye-restoration-at-delray-dunes"
+ ],
+ "seoDescription": "Delray Dunes homes for sale in Boynton Beach, FL. 323 homes on large lots around Pete Dye's first Florida course. Get the fees and dues."
+}

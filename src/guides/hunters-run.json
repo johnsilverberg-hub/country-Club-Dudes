@@ -1,0 +1,90 @@
+{
+ "membership": "Required for new buyers",
+ "stats": [
+  [
+   "54",
+   "Holes of golf"
+  ],
+  [
+   "990",
+   "Acres, gated"
+  ],
+  [
+   "16",
+   "Pickleball courts"
+  ],
+  [
+   "7",
+   "Dining venues"
+  ]
+ ],
+ "intro": {
+  "head": "Three courses and a big racquets club in Boynton",
+  "body": [
+   "Hunters Run is a gated, 990-acre club community in Boynton Beach with three 18-hole golf courses, about 1,650 homes and 23 neighborhoods, from condos to estate homes.",
+   "There are 16 tennis courts, 16 pickleball courts and seven dining venues. The main clubhouse has a fitness center, spa and salon, plus lodge suites where guests can stay."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Three 18-hole courses with a large practice facility",
+  "Racquets": "16 tennis courts and 16 pickleball courts",
+  "Fitness & spa": "Fitness center, spa and salon in the main clubhouse",
+  "Dining": "Seven dining venues",
+  "Social & events": "Lodge suites for visiting guests",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "Three championship courses",
+   "where": "Inside the gates",
+   "body": "Each 18 holes, redone in recent years by John Sanford, Kipp Schulties and Mark McCumber."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is mandatory.",
+   "Golf, racquet sports and social memberships are offered."
+  ],
+  [
+   "You can switch.",
+   "Members can change membership type once a year."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Hunters Run",
+  "body": [
+   "About 1,650 condos, villas, townhomes and single-family homes in 23 neighborhoods.",
+   "Ask us which neighborhoods have the views and updates you want."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "Boynton Beach, west of I-95"
+  ]
+ ],
+ "faq": [
+  [
+   "How many golf courses does Hunters Run have?",
+   "Three 18-hole courses."
+  ],
+  [
+   "Is membership mandatory at Hunters Run?",
+   "Yes. Golf, racquet sports and social memberships are offered, and members can switch once a year."
+  ],
+  [
+   "Does Hunters Run have pickleball?",
+   "Yes. There are 16 pickleball courts and 16 tennis courts."
+  ],
+  [
+   "What are the membership fees and dues at Hunters Run?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://linksmagazine.com/hunters-run-country-club/",
+  "https://www.55places.com/florida/communities/hunters-run",
+  "https://www.privatecommunities.com/florida/huntersruncountryclub"
+ ],
+ "seoDescription": "Hunters Run homes for sale in Boynton Beach, FL. A gated club with three golf courses, 16 pickleball courts and 7 restaurants. Get fees and dues."
+}

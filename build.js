@@ -745,10 +745,12 @@ ${pageHero('New developments', 'New club communities', "New construction with a 
 
 function clubsIndex() {
   return layout({
-    title: 'Country Club Guides | Country Club Dudes',
-    description: 'Every Palm Beach County country club we cover, with homes for sale and membership details.',
+    title: 'Palm Beach County Country Clubs | Country Club Dudes',
+    description: `Guides to ${clubs.length} Palm Beach County country clubs, from Boca Raton to Jupiter: golf, racquets, membership and homes for sale.`,
+    jsonld: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Palm Beach County country clubs',
+      itemListElement: clubs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${SITE}/clubs/${c.slug}/` })) }),
     body: `
-${pageHero('Club guides', 'Every club we cover', `${clubs.length} Palm Beach County clubs, grouped by town. Pick one to see homes for sale and what membership costs.`)}
+${pageHero('Club guides', 'Palm Beach County country clubs', `${clubs.length} private clubs from Boca Raton to Jupiter, grouped by town. Each guide covers the golf, racquets, dining, how membership works and what's for sale inside the gates.`)}
 <section class="band light">
   <div class="wrap">
 ${byTown(clubs).map(([town, list]) => `    <div class="town-group"><h2>${townHref(town) ? `<a href="${townHref(town)}">${esc(town)}</a>` : esc(town)}</h2>
@@ -1017,7 +1019,7 @@ function coursesSection(club) {
   <div class="wrap">
     <div class="sec-head"><div><p class="eyebrow">The golf</p><h2 style="margin-top:12px">${club.courses.length === 1 ? 'The course' : `${club.courses.length} courses`}</h2></div>${club.coursesNote ? `<p>${esc(club.coursesNote)}</p>` : ''}</div>
     <div class="card-grid">
-${club.courses.map((c) => `      <article class="course-card"><span class="eyebrow">${esc(c.where)}</span><h3>${esc(c.name)}</h3><p class="by">${esc(c.by)}</p><p>${esc(c.body)}</p></article>`).join('\n')}
+${club.courses.map((c) => `      <article class="course-card"><span class="eyebrow">${esc(c.where)}</span><h3>${esc(c.name)}</h3>${c.by ? `<p class="by">${esc(c.by)}</p>` : ''}${c.body ? `<p>${esc(c.body)}</p>` : ''}</article>`).join('\n')}
     </div>
   </div>
 </section>
@@ -1351,16 +1353,20 @@ function breadcrumbs(items) {
 
 // One town: its clubs, its communities without a club, and a live search of every home for sale there.
 function townPage(t) {
+  // Optional town guide: src/guides/towns/<town slug>.json with intro {head, body[]}, faq [[q, a]] and seoDescription.
+  const gf = path.join(GUIDES_DIR, 'towns', `${t.slug}.json`);
+  const guide = fs.existsSync(gf) ? JSON.parse(fs.readFileSync(gf, 'utf8')) : null;
   const cityId = ((SEARCH.heroSearch || {}).cityIds || {})[t.name];
   const all = cityId ? idxUrl([['city[]', cityId]]) : '';
   const n = t.clubs.length;
   const intro = `${n ? `${n} country club${n === 1 ? '' : 's'}` : ''}${n && t.communities.length ? ' and ' : ''}${t.communities.length ? `${t.communities.length} communit${t.communities.length === 1 ? 'y' : 'ies'} without a club` : ''} in ${t.name}, with live listings and what membership costs.`;
   return layout({
     title: fitTitle(`${t.name} Country Club Homes for Sale | Country Club Dudes`, `${t.name} Country Club Homes for Sale`),
-    description: `${t.name}, FL country club homes for sale: ${intro.charAt(0).toLowerCase() + intro.slice(1)}`,
+    description: (guide && guide.seoDescription) || `${t.name}, FL country club homes for sale: ${intro.charAt(0).toLowerCase() + intro.slice(1)}`,
     jsonld: JSON.stringify([JSON.parse(breadcrumbs([['Clubs', '/clubs/'], [t.name, `/towns/${t.slug}/`]])),
       { '@context': 'https://schema.org', '@type': 'ItemList', name: `${t.name} country clubs`,
-        itemListElement: t.clubs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${SITE}/clubs/${c.slug}/` })) }]),
+        itemListElement: t.clubs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${SITE}/clubs/${c.slug}/` })) },
+      ...(guide && (guide.faq || []).length ? [{ '@context': 'https://schema.org', ...faqJsonld(guide) }] : [])]),
     body: `
 ${pageHero(`${esc(t.name)}, Florida`, `${esc(t.name)} country club homes`, esc(intro.charAt(0).toUpperCase() + intro.slice(1)))}
 <section class="band light">
@@ -1375,6 +1381,13 @@ ${all ? `    <div class="cta-row" style="margin-bottom:32px"><a class="btn solid
 ` : ''}    <p><a class="text-link" href="/clubs/">See clubs in every town →</a></p>
   </div>
 </section>
+${guide && guide.intro ? `<section class="band sand">
+  <div class="wrap split">
+    <div class="split-intro"><p class="eyebrow">${esc(t.name)} guide</p><h2>${esc(guide.intro.head)}</h2><hr class="rule"></div>
+    <div>${guide.intro.body.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+  </div>
+</section>
+` : ''}${guide ? faqSection({ name: `${t.name} country club`, faq: guide.faq }, ['#match', 'Help me pick a club']) : ''}
 ${matchSection(null)}`,
   });
 }
