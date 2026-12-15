@@ -1,0 +1,82 @@
+{
+ "membership": "Optional",
+ "stats": [
+  [
+   "18",
+   "Holes, Joe Lee course"
+  ],
+  [
+   "1969",
+   "Course opened"
+  ],
+  [
+   "2016",
+   "Kipp Schulties renovation"
+  ]
+ ],
+ "intro": {
+  "head": "Golf and river homes just north of Jupiter",
+  "body": [
+   "Turtle Creek Club is a gated golf community in Tequesta, just over the Martin County line from Jupiter. Homes sit on the golf course and on the Loxahatchee River.",
+   "The course is a Joe Lee design from 1969. Kipp Schulties lengthened and renovated it in 2016. The clubhouse has dining and a resort-style pool."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Joe Lee course, renovated by Kipp Schulties in 2016",
+  "Pools": "Resort-style pool",
+  "Dining": "Clubhouse dining",
+  "Boating & marina": "River homes on the Loxahatchee",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Turtle Creek course",
+   "where": "Through the community",
+   "by": "Joe Lee, renovated by Kipp Schulties",
+   "body": "Lengthened in 2016."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is optional for homeowners.",
+   "Members don't have to live in the community."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Turtle Creek",
+  "body": [
+   "Single-family homes, plus some condos and patio homes.",
+   "Ask us which homes are on the river and which are on the course."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Tequesta, on the Loxahatchee River"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Turtle Creek golf course?",
+   "Joe Lee in 1969. Kipp Schulties renovated and lengthened it in 2016."
+  ],
+  [
+   "Do I have to join the club to live in Turtle Creek?",
+   "No. Membership is optional."
+  ],
+  [
+   "Does Turtle Creek have waterfront homes?",
+   "Yes, some homes are on the Loxahatchee River."
+  ],
+  [
+   "What are the membership fees and dues at Turtle Creek Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://golfproperty.com/golf-course/turtle-creek-club/",
+  "https://meyerlucas.com/neighborhoods/turtle-creek",
+  "https://www.zfc.com/real-estate/Jupiter/Turtle-Creek-Club"
+ ],
+ "seoDescription": "Turtle Creek Club homes in Tequesta. A Joe Lee course renovated by Kipp Schulties, river and golf homes, optional membership. Get fees."
+}

@@ -1,0 +1,70 @@
+{
+ "membership": "By invitation",
+ "stats": [
+  [
+   "18",
+   "Holes, William Diddel course"
+  ]
+ ],
+ "intro": {
+  "head": "One of Florida's most private clubs",
+  "body": [
+   "Jupiter Island Club is an old-line, invitation-only club on Jupiter Island in Martin County, just north of Jupiter. The island has estate homes between the Atlantic and the Intracoastal.",
+   "The golf course was designed by William Diddel. The club also has tennis and ocean-side facilities."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole William Diddel course",
+  "Racquets": "Tennis courts",
+  "Security & gates": "Private island town"
+ },
+ "courses": [
+  {
+   "name": "The Jupiter Island Club course",
+   "where": "Jupiter Island",
+   "by": "William Diddel"
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is by invitation.",
+   "Buying a home on the island doesn't come with membership."
+  ]
+ ],
+ "homes": {
+  "head": "Homes on Jupiter Island",
+  "body": [
+   "Estate homes on large lots, many on the ocean or the Intracoastal.",
+   "Ask us which homes come up for sale, since many trade privately."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Jupiter Island, Martin County, just north of Jupiter"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Jupiter Island Club golf course?",
+   "William Diddel."
+  ],
+  [
+   "Can anyone join Jupiter Island Club?",
+   "No. Membership is by invitation."
+  ],
+  [
+   "Is Jupiter Island in Palm Beach County?",
+   "No. It's in Martin County, just north of Jupiter."
+  ],
+  [
+   "What are the membership fees and dues at Jupiter Island Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.golflink.com/golf-courses/fl/hobe-sound/jupiter-island-club",
+  "https://archive.lib.msu.edu/tic/flgre/article/1984spr50.pdf"
+ ],
+ "seoDescription": "Jupiter Island Club and Jupiter Island estate homes. An invitation-only club with a William Diddel course between ocean and Intracoastal."
+}
