@@ -1,0 +1,85 @@
+{
+ "membership": "Optional",
+ "stats": [
+  [
+   "18",
+   "Holes, par-64 Fazio course"
+  ],
+  [
+   "311",
+   "Condos and townhomes"
+  ],
+  [
+   "3",
+   "Har-Tru tennis courts"
+  ],
+  [
+   "4",
+   "Pickleball courts"
+  ]
+ ],
+ "intro": {
+  "head": "An easy-walking course on the river",
+  "body": [
+   "Riverbend Country Club is a gated community of about 100 acres between the Loxahatchee River and Jonathan Dickinson State Park, just north of Jupiter.",
+   "The 18-hole par-64 course by George and Tom Fazio is short and easy to walk. There's a driving range, a teaching pro, 3 Har-Tru tennis courts, 4 pickleball courts and a kayak club."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole par-64 Fazio course with a driving range",
+  "Racquets": "3 Har-Tru tennis courts and 4 pickleball courts",
+  "Boating & marina": "Kayak club on the Loxahatchee River",
+  "Security & gates": "Guard-gated, 24 hours"
+ },
+ "courses": [
+  {
+   "name": "The Riverbend course",
+   "where": "Through the community",
+   "by": "George and Tom Fazio",
+   "body": "Par 64, about 4,400 yards."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Equity membership is optional.",
+   "A good fit for golfers who want a shorter, quicker round."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Riverbend",
+  "body": [
+   "About 311 golf condos and townhomes in 70 buildings, plus a few single-family homes.",
+   "Ask us which units look out on the course."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Tequesta, between the Loxahatchee River and Jonathan Dickinson State Park"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Riverbend golf course?",
+   "George and Tom Fazio. It's a par-64 course of about 4,400 yards."
+  ],
+  [
+   "What kind of homes are in Riverbend?",
+   "Mostly golf condos and townhomes, plus a few single-family homes."
+  ],
+  [
+   "Does Riverbend have pickleball?",
+   "Yes, 4 pickleball courts and 3 Har-Tru tennis courts."
+  ],
+  [
+   "What are the membership fees and dues at Riverbend Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.echofineproperties.com/communities/tequesta-communities/riverbend-country-club/",
+  "https://golfproperty.com/communities/riverbend-country-club/",
+  "https://www.homesbymarco.com/golf-courses/riverbend-golf-club-in-tequesta-fl"
+ ],
+ "seoDescription": "Riverbend Country Club condos and homes in Tequesta. A par-64 Fazio course, tennis, pickleball and a kayak club on the river. Get fees."
+}
