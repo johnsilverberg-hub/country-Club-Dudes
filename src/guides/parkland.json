@@ -1,0 +1,87 @@
+{
+ "membership": "Golf optional",
+ "stats": [
+  [
+   "18",
+   "Holes, Greg Norman course"
+  ],
+  [
+   "2",
+   "Splash pads"
+  ],
+  [
+   "1",
+   "Toll Brothers community"
+  ]
+ ],
+ "intro": {
+  "head": "A Greg Norman course just south of Boca",
+  "body": [
+   "Parkland Golf & Country Club is a gated Toll Brothers community in Parkland, in north Broward County, a short drive from west Boca Raton.",
+   "It's built around an 18-hole Greg Norman course with a practice facility. The clubhouse has the Ninety-One dining room and a banquet room, and there's a tennis and pickleball complex, a fitness center, a pool and kids' areas with two splash pads."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Greg Norman course and practice facility",
+  "Racquets": "Tennis and pickleball complex with leagues and coaching",
+  "Fitness & spa": "Fitness center and sauna",
+  "Pools": "Pool with cabanas",
+  "Dining": "Ninety-One dining room and a banquet room",
+  "Kids & family": "Two splash pads and play areas",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "The Parkland course",
+   "where": "Through the community",
+   "by": "Greg Norman"
+  }
+ ],
+ "memberNotes": [
+  [
+   "Golf membership is optional. Homeowners get the social side of the club.",
+   "Ask us which membership the home you like carries."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Parkland Golf & Country Club",
+  "body": [
+   "Toll Brothers single-family homes and villas, mostly in a Tuscan Mediterranean style.",
+   "Ask us which homes face the course."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Parkland, north Broward County, near west Boca Raton"
+  ]
+ ],
+ "faq": [
+  [
+   "Who designed the Parkland Golf & Country Club course?",
+   "Greg Norman."
+  ],
+  [
+   "Is golf membership required at Parkland Golf & Country Club?",
+   "No. Golf membership is optional."
+  ],
+  [
+   "Who built Parkland Golf & Country Club?",
+   "Toll Brothers."
+  ],
+  [
+   "Is Parkland in Palm Beach County?",
+   "No. Parkland is in Broward County, just south of Boca Raton."
+  ],
+  [
+   "What are the membership fees and dues at Parkland Golf & Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://issuu.com/tollbrothers/docs/amenities_ee12d4202c2b5f",
+  "https://golfproperty.com/communities/parkland-golf-and-country-club/",
+  "https://www.zfc.com/real-estate/Parkland/Parkland-Golf-And-Country-Club"
+ ],
+ "seoDescription": "Parkland Golf & Country Club homes for sale. A Greg Norman course, Toll Brothers homes, tennis, pickleball and splash pads. Get fees and dues."
+}

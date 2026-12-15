@@ -177,7 +177,7 @@ const PHONES = { shawn: ['(201) 446-0393', '+12014460393'], john: ['(973) 479-98
 
 // Towns listed south to north along the county. A town not listed here sorts after these, A to Z.
 const TOWN_ORDER = [
-  'Boca Raton', 'Highland Beach', 'Delray Beach', 'Gulf Stream', 'Boynton Beach', 'Ocean Ridge',
+  'Parkland', 'Boca Raton', 'Highland Beach', 'Delray Beach', 'Gulf Stream', 'Boynton Beach', 'Ocean Ridge',
   'Lantana', 'Manalapan', 'Lake Worth', 'Lake Worth Beach', 'Atlantis', 'Greenacres', 'Wellington',
   'Royal Palm Beach', 'Loxahatchee', 'Westlake', 'West Palm Beach', 'Palm Beach', 'Riviera Beach',
   'Lake Park', 'North Palm Beach', 'Palm Beach Gardens', 'Juno Beach', 'Jupiter', 'Jupiter Island', 'Tequesta',
@@ -914,12 +914,30 @@ function feeForm(club, section = CLUBS) {
 // grays out and asks people to request the fee sheet instead, both when the site is built and in the browser,
 // so it goes stale on time even without a new build. Update the numbers and "checked" to bring it back.
 const RANGEFINDER_DAYS = 365;
+// Whether a club's Rangefinder numbers are current, and the month they were checked ("Nov 2026").
+function rfState(club) {
+  const r = club.rangefinder;
+  if (!r) return null;
+  const checked = new Date(r.checked + 'T12:00:00Z');
+  const asOf = checked.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  return { asOf, stale: !r.buyIn || !r.dues || Date.now() - checked > RANGEFINDER_DAYS * 864e5 };
+}
+// The club's FAQ, with the fees-and-dues answer rewritten from the Rangefinder while its numbers are current,
+// so the FAQ (and its schema) never says "we don't post them" under a bar that shows estimates.
+// Guides keep the standard "Fees and dues change..." answer, which is used again once the numbers go stale.
+function clubFaq(club) {
+  const faq = club.faq || [];
+  const rs = rfState(club);
+  if (!rs || rs.stale) return faq;
+  const r = club.rangefinder;
+  return faq.map(([q, a]) => (/fees and dues/i.test(q)
+    ? [q, `Our Rangefinder puts it at about ${r.buyIn} to join and ${r.dues} a year in dues, depending on the membership category. Those are rounded estimates as of ${rs.asOf}. Fees change, so fill out the form on this page and we'll send you the full, current fee sheet.`]
+    : [q, a]));
+}
 function rangefinder(club) {
   const r = club.rangefinder;
   if (!r) return '';
-  const checked = new Date(r.checked + 'T12:00:00Z');
-  const asOf = checked.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
-  const stale = !r.buyIn || !r.dues || Date.now() - checked > RANGEFINDER_DAYS * 864e5;
+  const { asOf, stale } = rfState(club);
   const name = esc(r.short || club.name);
   return `<div class="rf-band">
   <div class="wrap">
@@ -999,7 +1017,7 @@ ${statsStrip(club)}${i || ins ? `    <div class="split club-intro">
         <hr class="rule">
       </div>
       <div class="intro-body">
-${i ? i.body.map((p) => `        <p>${esc(p)}</p>`).join('\n') : ''}
+${i ? linkNames(i.body, club.slug).map((p) => `        <p>${p}</p>`).join('\n') : ''}
 ${ins ? `        <aside class="insider">
           <p class="eyebrow">The insider take</p>
           <h3>${esc(ins.head)}</h3>
@@ -1026,6 +1044,11 @@ ${club.courses.map((c) => `      <article class="course-card"><span class="eyebr
 `;
 }
 
+function membershipReads() {
+  const reads = ['mandatory-vs-optional-club-membership', 'equity-vs-non-equity-country-clubs'].map((sl) => POSTS.find((p) => p.slug === sl)).filter(Boolean);
+  return reads.length ? `      <p class="small">Good to know: ${reads.map((p) => `<a href="/journal/${p.slug}/">${esc(p.title)}</a>`).join(' · ')}</p>\n` : '';
+}
+
 function membershipSection(club) {
   if (!(club.memberNotes || []).length) return '';
   return `<section class="band light">
@@ -1034,9 +1057,9 @@ function membershipSection(club) {
       <p class="eyebrow">Membership</p>
       <h2>What to know before you join</h2>
       <hr class="rule">
-      <p>${club.rangefinder ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
+      <p>${rfState(club) && !rfState(club).stale ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
       <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
-    </div>
+${membershipReads()}    </div>
     <ul class="notes">
 ${club.memberNotes.map(([b, t]) => `      <li><strong>${esc(b)}</strong> ${esc(t)}</li>`).join('\n')}
     </ul>
@@ -1066,7 +1089,8 @@ ${club.location.map(([k, v]) => `      <div><span class="eyebrow">${esc(k)}</spa
 }
 
 function faqSection(club, cta = ['#fees', 'Get the fees and dues']) {
-  if (!(club.faq || []).length) return '';
+  const faq = clubFaq(club);
+  if (!faq.length) return '';
   return `<section class="band light" style="padding-top:0">
   <div class="wrap split">
     <div class="split-intro">
@@ -1076,7 +1100,7 @@ function faqSection(club, cta = ['#fees', 'Get the fees and dues']) {
       <div class="cta-row"><a class="btn solid sm" href="${cta[0]}">${cta[1]}</a></div>
     </div>
     <div class="faq">
-${club.faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
+${faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
     </div>
   </div>
 </section>
@@ -1084,7 +1108,46 @@ ${club.faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(
 }
 
 function faqJsonld(club) {
-  return (club.faq || []).length ? { '@type': 'FAQPage', mainEntity: club.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : null;
+  const faq = clubFaq(club);
+  return faq.length ? { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : null;
+}
+
+// Internal links: turns the first mention of each club or community name in a guide paragraph into a
+// link to its page (never to the page it's on). Takes plain text, returns escaped HTML.
+// Short names too ("Seagate" for "Seagate Country Club"), unless the short name is a town ("Jupiter").
+const shortName = (n) => n.replace(/( Golf & Country Club| Golf and Country Club| Yacht & Country Club| Beach & Country Club| Country Club| Golf Club| & Club| Club)$/, '').replace(/^The /, '');
+const LINKABLE = () => {
+  const towns = new Set([...clubs, ...communities].map((c) => c.town));
+  const rows = [...clubs.map((c) => [c, `${CLUBS.base}${c.slug}/`]), ...communities.map((c) => [c, `${COMMS.base}${c.slug}/`])]
+    .flatMap(([c, href]) => [...new Set([c.name, shortName(c.name)])].map((n) => [n, href, c.slug]));
+  return rows.filter(([n]) => n.length > 4 && !towns.has(n)).sort((a, b) => b[0].length - a[0].length);
+};
+function linkNames(paras, selfSlug, seen = new Set()) {
+  return paras.map((text) => {
+    let h = esc(text);
+    const slots = [];
+    for (const [name, href, s] of LINKABLE()) {
+      if (s === selfSlug || seen.has(s)) continue;
+      const i = h.indexOf(esc(name));
+      if (i === -1) continue;
+      seen.add(s);
+      slots.push(`<a href="${href}">${esc(name)}</a>`);
+      h = h.slice(0, i) + `\u0000${slots.length - 1}\u0000` + h.slice(i + esc(name).length);
+    }
+    return h.replace(/\u0000(\d+)\u0000/g, (_, k) => slots[+k]);
+  });
+}
+// Journal posts that name any of these club slugs in their "clubs" front matter.
+const postsFor = (slugs) => POSTS.filter((p) => p.clubs.some((s) => slugs.includes(s)));
+function journalBand(list, head) {
+  if (!list.length) return '';
+  return `
+<section class="band sand">
+  <div class="wrap">
+    <div class="sec-head"><h2>${esc(head)}</h2><p><a class="text-link" href="/journal/">See the Journal →</a></p></div>
+    ${postCards(list.slice(0, 3))}
+  </div>
+</section>`;
 }
 
 function clubPage(club, section = CLUBS) {
@@ -1128,10 +1191,10 @@ ${matchSection(club)}
 ${nearby.length ? `
 <section class="band light">
   <div class="wrap">
-    <div class="sec-head"><h2>More clubs in ${esc(club.town)}</h2><p><a class="text-link" href="/clubs/">See all clubs →</a></p></div>
+    <div class="sec-head"><h2>More clubs in ${esc(club.town)}</h2><p><a class="text-link" href="${section === CLUBS && townHref(club.town) ? townHref(club.town) : '/clubs/'}">${section === CLUBS && townHref(club.town) ? `See all ${nearby.length + 1} in ${esc(club.town)} →` : 'See all clubs →'}</a></p></div>
     ${clubCards(nearby.slice(0, 3), section.base, { blurb: false })}
   </div>
-</section>` : ''}`,
+</section>` : ''}${section === CLUBS ? journalBand(postsFor([club.slug]), `More on ${club.name}`) : ''}`,
   });
 }
 
@@ -1384,10 +1447,10 @@ ${all ? `    <div class="cta-row" style="margin-bottom:32px"><a class="btn solid
 ${guide && guide.intro ? `<section class="band sand">
   <div class="wrap split">
     <div class="split-intro"><p class="eyebrow">${esc(t.name)} guide</p><h2>${esc(guide.intro.head)}</h2><hr class="rule"></div>
-    <div>${guide.intro.body.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+    <div>${linkNames(guide.intro.body).map((p) => `<p>${p}</p>`).join('')}</div>
   </div>
 </section>
-` : ''}${guide ? faqSection({ name: `${t.name} country club`, faq: guide.faq }, ['#match', 'Help me pick a club']) : ''}
+` : ''}${guide ? faqSection({ name: `${t.name} country club`, faq: guide.faq }, ['#match', 'Help me pick a club']) : ''}${journalBand(postsFor(t.clubs.map((c) => c.slug)), `From the Journal: ${t.name} clubs`)}
 ${matchSection(null)}`,
   });
 }
