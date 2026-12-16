@@ -4,7 +4,7 @@ description: Some Palm Beach County club communities require membership with the
 date: 2026-11-24
 author: The Country Club Dudes
 topic: Membership & costs
-clubs: polo-club, pga-national, mirasol
+clubs: polo-club, royal-palm, pga-national, mirasol
 ---
 
 In Palm Beach County club communities, the first membership question isn't the price. It's whether you have to join at all. Some communities require club membership with the home, some bundle it into what you pay as an owner, and others leave it up to you.
@@ -25,7 +25,7 @@ Some communities mix the two. At Mirasol in Palm Beach Gardens, for example, sel
 
 In an optional-membership community, you can buy the home without joining the club, and join later if you want to ([Daily Business Review](https://www.law.com/dailybusinessreview/2020/04/10/tough-decisions-for-hoas-facing-a-failing-golf-course/)). Membership may depend on availability, and some clubs keep a waitlist ([Million Luxury](https://www.millionluxury.com/news/mandatory-vs-optional-club-memberships-south-florida-luxury-buyers-guide)).
 
-The Polo Club in Boca Raton is one example of an optional-membership community ([ListSellFL](https://listsellfl.com/blog/polo-club-boca-raton/)). PGA National in Palm Beach Gardens is resort-operated, with golf and non-golf membership tiers ([Roger Plevin](https://rogerplevin.com/blog/choosing-the-right-palm-beach-gardens-golf-community)).
+Royal Palm Yacht & Country Club in Boca Raton is one example: buying a home there doesn't make you a member, and membership is by invitation ([Sites/East Boca Raton Real Estate](https://sites.google.com/site/eastbocaratonrealestate/home/country-club-communities)). The Polo Club, by contrast, requires membership to buy a home ([PR Newswire](https://prnewswire.com/news-releases/the-polo-club-of-boca-raton-introduces-unprecedented-new-10-year-golf--tennis-membership-option-300280913.html)). For the full Boca list, see [Boca Raton country clubs with mandatory membership](/journal/boca-raton-country-clubs-mandatory-membership/). PGA National in Palm Beach Gardens is resort-operated, with golf and non-golf membership tiers ([Roger Plevin](https://rogerplevin.com/blog/choosing-the-right-palm-beach-gardens-golf-community)).
 
 ## How do the three models compare?
 
@@ -81,7 +81,8 @@ Membership terms change, so confirm the details with each club before you buy. S
 - [PrivateCommunities.com: What is a bundled golf community?](https://www.privatecommunities.com/blog/what-is-a-bundled-golf-community.htm)
 - [Roger Plevin: Choosing the right Palm Beach Gardens golf community](https://rogerplevin.com/blog/choosing-the-right-palm-beach-gardens-golf-community)
 - [Daily Business Review: Tough decisions for HOAs facing a failing golf course](https://www.law.com/dailybusinessreview/2020/04/10/tough-decisions-for-hoas-facing-a-failing-golf-course/)
-- [ListSellFL: Polo Club Boca Raton](https://listsellfl.com/blog/polo-club-boca-raton/)
+- [PR Newswire: The Polo Club of Boca Raton membership](https://prnewswire.com/news-releases/the-polo-club-of-boca-raton-introduces-unprecedented-new-10-year-golf--tennis-membership-option-300280913.html)
+- [East Boca Raton Real Estate: country club communities](https://sites.google.com/site/eastbocaratonrealestate/home/country-club-communities)
 - [Golf Life Navigators: Bundled golf communities, the basics](https://golflifenavigators.com/?p=7040)
 - [Golf Life Navigators: The lowdown on bundled golf communities](https://golflifenavigators.com/the-lowdown-on-bundled-golf-communities/)
 - [ActiveRain: buying into a South Florida golf community, 2026](https://activerain.com/blogsview/5947394/buying-into-a-south-florida-golf-community-2026-fees--memberships--and-what-to-verify)

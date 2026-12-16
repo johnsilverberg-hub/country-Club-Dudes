@@ -1,6 +1,6 @@
 ---
-title: How 55+ communities work in Palm Beach County
-description: What makes a Palm Beach County community "55+" under federal and Florida law: the 80% rule, published policies, age verification, and what to ask before you buy.
+title: How to qualify for a 55+ community in Palm Beach County
+description: How old you have to be for a 55+ community in Florida, who qualifies under the 80% rule, how ages are checked, and what to ask before you buy in Palm Beach County.
 date: 2026-11-24
 author: The Country Club Dudes
 topic: 55+
@@ -56,6 +56,14 @@ Some do and some don't. In Palm Beach County you'll find age-restricted communit
 5. Is there a club, and is membership mandatory with the home?
 
 ## FAQ
+
+### How old do you have to be to live in a 55+ community in Florida?
+
+At least one person in the home must be 55 or older. The law counts homes, not people: at least 80 percent of the occupied homes need one resident who is 55+ ([HUD](https://hud.gov/program_offices/fair_housing_equal_opp/fair_housing_act_housing_older_persons)). A spouse or partner under 55 can usually live with you, but each community's published rules decide that, so read them first.
+
+### How do I qualify to buy in a 55+ community in Florida?
+
+Expect to show proof of age for the 55+ resident, such as a driver's license or passport, and to sign the association's age certification. Communities must verify ages and re-check them at least every two years ([eCFR, 24 CFR 100.307](https://www.ecfr.gov/current/title-24/subtitle-B/chapter-I/part-100/subpart-E/section-100.307)). Many associations also run their own buyer approval, so ask how long it takes.
 
 ### Can I buy in a 55+ community if I'm under 55?
 
