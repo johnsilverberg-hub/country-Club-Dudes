@@ -49,7 +49,7 @@ function idxUrl(pairs) {
   pairs.forEach(([k, v]) => u.searchParams.append(k, v));
   return u.toString();
 }
-// An entry is a list of names, or { "city": ..., "names": [...] }. Every search is limited to the
+// An entry is a list of names, or { "city": ..., "names": [...], "dev": [...] }. Every search is limited to the
 // town the club or community is in (its "town" field), so a common name like "STONEBRIDGE" doesn't pull
 // homes from other towns. "city" overrides that: a town, a list of towns (any of them), or [] for no
 // town filter. City IDs come from heroSearch.cityIds.
@@ -57,14 +57,18 @@ const cityIds = () => (SEARCH.heroSearch || {}).cityIds || {};
 const communityUrl = (slug, town) => {
   const e = SUBS[slug];
   const names = Array.isArray(e) ? e : (e && e.names) || [];
-  if (!names.length) return '';
+  // "dev" (MLS Development Name) wins over subdivision names: agents tag a club's listings with it far
+  // more reliably than the plat names (Boca West: 27 active by development name vs 1 by subdivision).
+  const dev = (e && !Array.isArray(e) && e.dev) || [];
+  if (!names.length && !dev.length) return '';
   const towns = e && !Array.isArray(e) && e.city !== undefined ? [].concat(e.city) : [town].filter(Boolean);
   const ids = towns.map((t) => {
     const id = cityIds()[t];
     if (!id) console.warn(`IDX: no city ID for "${t}" (${slug}); add it to heroSearch.cityIds in src/search.json.`);
     return id;
   }).filter(Boolean);
-  return idxUrl([...ids.map((id) => ['city[]', id]), ...names.map((v) => ['a_subdivision[]', v])]);
+  const fields = dev.length ? dev.map((v) => ['a_customPropertyDevelopmentName[]', v]) : names.map((v) => ['a_subdivision[]', v]);
+  return idxUrl([...ids.map((id) => ['city[]', id]), ...fields]);
 };
 const allHomesUrl = () => idxUrl(Object.values(cityIds()).map((id) => ['city[]', id]));
 // Communities without a club: same fields as a club (name, slug, town, blurb, tags, idx, photo).

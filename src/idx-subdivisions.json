@@ -1,5 +1,5 @@
 {
- "_howto": "MLS subdivision names (exact, as BeachesMLS spells them) used to build each club or community page's live IDX search link. Every search is also limited to the club's town. Use {\"city\": ..., \"names\": [...]} to search a different town, a list of towns, or [] for no town filter.",
+ "_howto": "MLS subdivision names (exact, as BeachesMLS spells them) used to build each club or community page's live IDX search link. Every search is also limited to the club's town. Use {\"city\": ..., \"names\": [...]} to search a different town, a list of towns, or [] for no town filter. Add \"dev\": [...] to search by the MLS Development Name field instead (exact names, as agents type them; it catches every home in a club that is tagged with it, condos included). When \"dev\" is set, \"names\" is kept for reference but not used, because IDX requires every field to match.",
  "old-palm": [
   "OLD PALM 2",
   "OLD PALM 3",
@@ -61,32 +61,44 @@
   "Stonebridge Country Club",
   "Stonebridge Gardens"
  ],
- "woodfield": [
-  "BRIARCLIFF AT WOODFIELD COUNTRY CLUB",
-  "CLUBSIDE AT WOODFIELD COUNTRY CLUB",
-  "KENSINGTON AT WOODFIELD COUNTRY CLUB",
-  "MAYFAIR AT WOODFIELD COUNTRY CLUB",
-  "THE HAMPTONS at WOODFIELD COUNTRY CLUB",
-  "The Hamptons in Woodfield Country Club",
-  "WOODFIELD COUNTRY CLUB - CARLTON ESTATES",
-  "WOODFIELD PD PHASE 1",
-  "WOODFIELD PD PHASE 2",
-  "WOODFIELD PD PHASE 3",
-  "WOODFIELD PD PHASE 4",
-  "Woodfield Country Club"
- ],
+ "woodfield": {
+  "names": [
+   "BRIARCLIFF AT WOODFIELD COUNTRY CLUB",
+   "CLUBSIDE AT WOODFIELD COUNTRY CLUB",
+   "KENSINGTON AT WOODFIELD COUNTRY CLUB",
+   "MAYFAIR AT WOODFIELD COUNTRY CLUB",
+   "THE HAMPTONS at WOODFIELD COUNTRY CLUB",
+   "The Hamptons in Woodfield Country Club",
+   "WOODFIELD COUNTRY CLUB - CARLTON ESTATES",
+   "WOODFIELD PD PHASE 1",
+   "WOODFIELD PD PHASE 2",
+   "WOODFIELD PD PHASE 3",
+   "WOODFIELD PD PHASE 4",
+   "Woodfield Country Club"
+  ],
+  "dev": [
+   "Woodfield",
+   "Woodfield Country Club"
+  ]
+ },
  "royal-palm": [
   "ROYAL PALM YACHT & COUNTRY CLUB",
   "Royal Palm Yacht & Country Club"
  ],
- "frenchmans-creek": [
-  "FRENCHMANS CREEK",
-  "FRENCHMANS CREEK PAR B",
-  "FRENCHMANS CREEK PAR C-2",
-  "FRENCHMANS CREEK PAR E-5",
-  "FRENCHMANS CREEK PAR G-4",
-  "Frenchmans Creek"
- ],
+ "frenchmans-creek": {
+  "names": [
+   "FRENCHMANS CREEK",
+   "FRENCHMANS CREEK PAR B",
+   "FRENCHMANS CREEK PAR C-2",
+   "FRENCHMANS CREEK PAR E-5",
+   "FRENCHMANS CREEK PAR G-4",
+   "Frenchmans Creek"
+  ],
+  "dev": [
+   "FRENCHMAN'S CREEK",
+   "FRENCHMANS CREEK"
+  ]
+ },
  "st-andrews": [
   "ST ANDREWS COUNTRY CLUB",
   "ST ANDREWS COUNTRY CLUB 10",
@@ -119,34 +131,54 @@
   "BOCA GREENS 7",
   "BOCA GREENS 8"
  ],
- "boca-west": [
-  "BOCA WEST COUNTRY CLUB",
-  "CEDARWOOD OF BOCA WEST",
-  "FAIRWAY OAKS AT BOCA WEST"
- ],
- "broken-sound": [
-  "BROKEN SOUND PAR 13-B",
-  "WILLOW GREENS AT BROKEN SOUND"
- ],
- "polo-club": [
-  "CATALINA / POLO CLUB",
-  "COQUINA / POLO CLUB",
-  "CYPRESS ISLE AT POLO CLUB CONDO",
-  "HOLLOWS / POLO CLUB",
-  "KNIGHTSBRIDGE / POLO CLUB",
-  "LAURELS / POLO CLUB",
-  "MANCHESTER / POLO CLUB",
-  "POLO CLUB / LAURELS",
-  "POLO CLUB / VILLE DE CAPRI",
-  "POLO CLUB ESTATES",
-  "POLO CLUB ESTATES 3",
-  "ST ANDREWS AT POLO CLUB C",
-  "ST ANDREWS AT POLO CLUB CONDO",
-  "STEEPLECHASE / POLO CLUB",
-  "VILLE DE CAPRI  / POLO CLUB",
-  "VILLE DE CAPRI / POLO CLUB",
-  "WINDSOR PARKE / POLO CLUB"
- ],
+ "boca-west": {
+  "names": [
+   "BOCA WEST COUNTRY CLUB",
+   "CEDARWOOD OF BOCA WEST",
+   "FAIRWAY OAKS AT BOCA WEST"
+  ],
+  "dev": [
+   "BOCA WEST",
+   "Boca West Country Club",
+   "Boca West County Club"
+  ]
+ },
+ "broken-sound": {
+  "names": [
+   "BROKEN SOUND PAR 13-B",
+   "WILLOW GREENS AT BROKEN SOUND"
+  ],
+  "dev": [
+   "BANYANS/ BROKEN SOUND",
+   "BROKEN SOUND",
+   "Broken Sound Club",
+   "Broken Sound Country Club"
+  ]
+ },
+ "polo-club": {
+  "names": [
+   "CATALINA / POLO CLUB",
+   "COQUINA / POLO CLUB",
+   "CYPRESS ISLE AT POLO CLUB CONDO",
+   "HOLLOWS / POLO CLUB",
+   "KNIGHTSBRIDGE / POLO CLUB",
+   "LAURELS / POLO CLUB",
+   "MANCHESTER / POLO CLUB",
+   "POLO CLUB / LAURELS",
+   "POLO CLUB / VILLE DE CAPRI",
+   "POLO CLUB ESTATES",
+   "POLO CLUB ESTATES 3",
+   "ST ANDREWS AT POLO CLUB C",
+   "ST ANDREWS AT POLO CLUB CONDO",
+   "STEEPLECHASE / POLO CLUB",
+   "VILLE DE CAPRI  / POLO CLUB",
+   "VILLE DE CAPRI / POLO CLUB",
+   "WINDSOR PARKE / POLO CLUB"
+  ],
+  "dev": [
+   "POLO CLUB"
+  ]
+ },
  "boca-lago": [
   "BOCA LAGO",
   "BOCA LAGO VISTAS",
@@ -170,13 +202,20 @@
  "delaire": [
   "Delaire Country Club"
  ],
- "addison-reserve": [
-  "ADDISON RESERVE",
-  "ADDISON RESERVE PARS 1 AND 2",
-  "ADDISON RESERVE PARS 7 AND 8",
-  "Addison Reserve",
-  "Addison Reserve Country Club - Bella Verde"
- ],
+ "addison-reserve": {
+  "names": [
+   "ADDISON RESERVE",
+   "ADDISON RESERVE PARS 1 AND 2",
+   "ADDISON RESERVE PARS 7 AND 8",
+   "Addison Reserve",
+   "Addison Reserve Country Club - Bella Verde"
+  ],
+  "dev": [
+   "ADDISON RESERVE",
+   "ADDISON RESERVE COUNTRY CLUB",
+   "Addison Reserve Country Club - Bella Verde"
+  ]
+ },
  "gleneagles": [
   "GLENEAGLES 2",
   "GLENEAGLES 6",
@@ -249,21 +288,35 @@
   "Stratford at Aberdeen",
   "The Moorings at Aberdeen East"
  ],
- "indian-spring": [
-  "BRIARWOOD AT INDIAN SPRINGS",
-  "BRIARWOOD AT INDIAN SPRINGS CONDO",
-  "GREENSPOINTE   INDIAN SPRING",
-  "INDIAN SPRING",
-  "INDIAN SPRING 1",
-  "INDIAN SPRING 7",
-  "INDIAN SPRING 9",
-  "INDIAN SPRING HAMPTON FAIRWAYS",
-  "INDIAN SPRINGS",
-  "Indian Spring",
-  "Indian Spring - The Mews",
-  "Indian Springs",
-  "VILLAS OF MONTEREY AT INDIAN SPRING"
- ],
+ "indian-spring": {
+  "names": [
+   "BRIARWOOD AT INDIAN SPRINGS",
+   "BRIARWOOD AT INDIAN SPRINGS CONDO",
+   "GREENSPOINTE   INDIAN SPRING",
+   "INDIAN SPRING",
+   "INDIAN SPRING 1",
+   "INDIAN SPRING 7",
+   "INDIAN SPRING 9",
+   "INDIAN SPRING HAMPTON FAIRWAYS",
+   "INDIAN SPRINGS",
+   "Indian Spring",
+   "Indian Spring - The Mews",
+   "Indian Springs",
+   "VILLAS OF MONTEREY AT INDIAN SPRING"
+  ],
+  "dev": [
+   "Applegate at Indian Spring",
+   "Aspen Glen at Indian Spring",
+   "Briarwood at Indian Springs",
+   "Indian Spring",
+   "INDIAN SPRING FAIRWAY PARK",
+   "Indian Spring Green Lake",
+   "Indian Spring The Estates",
+   "INDIAN SPRING/BRIAR",
+   "Indian Springs",
+   "Indian Springs - Green Lake"
+  ]
+ },
  "hunters-run": [
   "EASTGATE AT HUNTERS RUN CONDO",
   "EASTGATE II AT HUNTERS RUN CONDO",
@@ -281,13 +334,22 @@
   "BEAR LAKES ESTATES NORTH",
   "Villas of Bear Lakes  Estates North"
  ],
- "the-bears-club": [
-  "BEARS CLUB",
-  "BEARS CLUB ADDN PUD",
-  "BEARS CLUB GOLF VILLAS CONDO",
-  "BEARS CLUB PUD",
-  "Bears Club Repl PUD"
- ],
+ "the-bears-club": {
+  "names": [
+   "BEARS CLUB",
+   "BEARS CLUB ADDN PUD",
+   "BEARS CLUB GOLF VILLAS CONDO",
+   "BEARS CLUB PUD",
+   "Bears Club Repl PUD"
+  ],
+  "dev": [
+   "Bear's Club",
+   "BEARS CLUB",
+   "Bears Club Repl PUD",
+   "The Bear's Club",
+   "The Bears Club"
+  ]
+ },
  "eastpointe": [
   "EASTPOINTE",
   "EASTPOINTE COUNTRY CLUB",
@@ -371,14 +433,20 @@
   "Waterbend at Jonathans Landing",
   "Windward At Jonathans Landing"
  ],
- "ballenisles": [
-  "BALLENISLES",
-  "BALLENISLES POD 16B",
-  "BALLENISLES POD 24",
-  "BallenIsles",
-  "Ballenisles",
-  "SABAL POINTE AT BALLENISLES"
- ],
+ "ballenisles": {
+  "names": [
+   "BALLENISLES",
+   "BALLENISLES POD 16B",
+   "BALLENISLES POD 24",
+   "BallenIsles",
+   "Ballenisles",
+   "SABAL POINTE AT BALLENISLES"
+  ],
+  "dev": [
+   "Ballenisles",
+   "BallenIsles Country Club"
+  ]
+ },
  "mirasol": [
   "MIRABELLA AT MIRASOL",
   "MIRABELLA AT MIRASOL A",
@@ -428,28 +496,55 @@
   "GOLF VILLAGE AT ADMIRALS COVE PAR B",
   "SPYGLASS AT ADMIRALS COVE CONDO"
  ],
- "pga-national": [
-  "BRISTOL CLUB AT PGA NATIONAL",
-  "Club Cottages at PGA National",
-  "Cypress Point at PGA National",
-  "Fairway Villas at PGA National",
-  "Legends at PGA National",
-  "Marlwood Estates at PGA National",
-  "Masters at Eagleton at PGA National",
-  "PGA NATIONAL GOLF CLUB ESTATES 1",
-  "PGA NATIONAL GOLF CLUB ESTATES 2",
-  "PGA National",
-  "PGA National - Barclay Club",
-  "Patio Homes of PGA National",
-  "Pga National Golf Club Estates 2",
-  "Preston at PGA National",
-  "Prestwick Chase at PGA National",
-  "Resort Villas/PGA National",
-  "The Island at PGA National",
-  "Townhomes of Marlwood at PGA National",
-  "Villa D Este at PGA National",
-  "Windermere at PGA National"
- ],
+ "pga-national": {
+  "names": [
+   "BRISTOL CLUB AT PGA NATIONAL",
+   "Club Cottages at PGA National",
+   "Cypress Point at PGA National",
+   "Fairway Villas at PGA National",
+   "Legends at PGA National",
+   "Marlwood Estates at PGA National",
+   "Masters at Eagleton at PGA National",
+   "PGA NATIONAL GOLF CLUB ESTATES 1",
+   "PGA NATIONAL GOLF CLUB ESTATES 2",
+   "PGA National",
+   "PGA National - Barclay Club",
+   "Patio Homes of PGA National",
+   "Pga National Golf Club Estates 2",
+   "Preston at PGA National",
+   "Prestwick Chase at PGA National",
+   "Resort Villas/PGA National",
+   "The Island at PGA National",
+   "Townhomes of Marlwood at PGA National",
+   "Villa D Este at PGA National",
+   "Windermere at PGA National"
+  ],
+  "dev": [
+   "Barclay Club at PGA National",
+   "Barclay Club At Pga Natl Rep",
+   "Bristol Club PGA NATIONAL",
+   "Burwick at PGA National",
+   "Cypress Point at PGA National",
+   "Glenwood - PGA National",
+   "Glenwood at PGA National",
+   "Marlwood Estates at PGA NATIONAL",
+   "PGA",
+   "PGA . National community",
+   "PGA Club Cottages",
+   "PGA NATIONAL",
+   "PGA National - Barclay Club",
+   "PGA National - Diamond Head",
+   "PGA NATIONAL GOLF CLUB ESTATES",
+   "Pga National Golf Club Estates 2",
+   "PGA National POA",
+   "PGA National Resort",
+   "PGA NATIONAL-MONTEREY POINTE",
+   "PGA National/Resort Villas",
+   "PGA Resort",
+   "PGA Resort - Thurston Estates",
+   "PGA Resort / PGA National"
+  ]
+ },
  "abacoa": [
   "ABACOA TOWN CENTER 3",
   "Abacoa NewHaven",
@@ -470,14 +565,25 @@
   "WINDSOR PARK AT ABACOA PL",
   "WINDSOR PARK AT ABACOA PL NO 3"
  ],
- "tequesta": [
-  "TEQUESTA COUNTRY CLUB",
-  "Tequesta Country Club"
- ],
- "panther-national": [
-  "PANTHER NATIONAL AT AVENIR",
-  "PANTHER NATIONAL AT AVENIR POD"
- ],
+ "tequesta": {
+  "names": [
+   "TEQUESTA COUNTRY CLUB",
+   "Tequesta Country Club"
+  ],
+  "dev": [
+   "Tequesta Country Club"
+  ]
+ },
+ "panther-national": {
+  "names": [
+   "PANTHER NATIONAL AT AVENIR",
+   "PANTHER NATIONAL AT AVENIR POD"
+  ],
+  "dev": [
+   "Panther National",
+   "PANTHER NATIONAL AT AVENIR"
+  ]
+ },
  "jupiter-hills": [
   "JUPITER HILLS VILLAGE",
   "Jupiter Hills Village Ph 02"
@@ -490,28 +596,45 @@
   "Quail Ridge",
   "Quail Ridge - Sandpiper"
  ],
- "delray-dunes": [
-  "DELRAY DUNES",
-  "DELRAY DUNES 2ND SEC",
-  "DELRAY DUNES BAHIA VILLA CONDO DELRAY DUNES 2ND SE",
-  "DELRAY DUNES BONSAI VILLA CONDO",
-  "DELRAY DUNES FIRST SEC",
-  "DELRAY DUNES HOLLY VILLAS CONDO",
-  "DELRAY DUNES PARCEL 8",
-  "DELRAY DUNES SLASH PINE VILLAS CONDO"
- ],
- "seagate": [
-  "Hamlet at Seagate",
-  "SEAGATE GOLF AT THE HAMLET",
-  "SEAGATE GOLF CLUB",
-  "SEAGATE GOLF CLUB AT THE HAMLET",
-  "Seagate Country Club",
-  "Seagate Country Club at The Hamlet",
-  "Seagate Golf Club",
-  "Seagate Golf Club at The Hamlet",
-  "Seagate Golf at The Hamlet",
-  "Seagate at The Hamlet"
- ],
+ "delray-dunes": {
+  "names": [
+   "DELRAY DUNES",
+   "DELRAY DUNES 2ND SEC",
+   "DELRAY DUNES BAHIA VILLA CONDO DELRAY DUNES 2ND SE",
+   "DELRAY DUNES BONSAI VILLA CONDO",
+   "DELRAY DUNES FIRST SEC",
+   "DELRAY DUNES HOLLY VILLAS CONDO",
+   "DELRAY DUNES PARCEL 8",
+   "DELRAY DUNES SLASH PINE VILLAS CONDO"
+  ],
+  "dev": [
+   "DELRAY DUNES",
+   "Delray Dunes Golf & Country Club",
+   "Delray Dunes Golf and Country Club"
+  ]
+ },
+ "seagate": {
+  "names": [
+   "Hamlet at Seagate",
+   "SEAGATE GOLF AT THE HAMLET",
+   "SEAGATE GOLF CLUB",
+   "SEAGATE GOLF CLUB AT THE HAMLET",
+   "Seagate Country Club",
+   "Seagate Country Club at The Hamlet",
+   "Seagate Golf Club",
+   "Seagate Golf Club at The Hamlet",
+   "Seagate Golf at The Hamlet",
+   "Seagate at The Hamlet"
+  ],
+  "dev": [
+   "Seagate Country Club",
+   "Seagate Country Club at The Hamlet",
+   "Seagate Country Club/Hamlet",
+   "Seagate Golf at The Hamlet",
+   "SEAGATE GOLF CLUB",
+   "Seagate Golf Club at The Hamlet"
+  ]
+ },
  "bellaggio": [
   "BELLAGGIO",
   "BELLAGGIO TOWNE PARK 1",
@@ -820,18 +943,27 @@
   "GRANDE ORCHID",
   "GRAND ORCHID"
  ],
- "trump-national-jupiter": [
-  "RITZ CARLTON GOLF CLUB & SPA",
-  "RITZ CARLTON GOLF CLUB & SPA POD B",
-  "TRUMP NATIONAL JUPITER",
-  "Trump National Jupiter",
-  "EAGLE TREE AT TRUMP NATIONAL JUPITER",
-  "Eagle Tree at Trump National Jupiter"
- ],
+ "trump-national-jupiter": {
+  "names": [
+   "RITZ CARLTON GOLF CLUB & SPA",
+   "RITZ CARLTON GOLF CLUB & SPA POD B",
+   "TRUMP NATIONAL JUPITER",
+   "Trump National Jupiter",
+   "EAGLE TREE AT TRUMP NATIONAL JUPITER",
+   "Eagle Tree at Trump National Jupiter"
+  ],
+  "dev": [
+   "Trump National Golf Club",
+   "Trump National Jupiter"
+  ]
+ },
  "jupiter-country-club": {
   "city": "Jupiter",
   "names": [
    "JUPITER COUNTRY CLUB",
+   "Jupiter Country Club"
+  ],
+  "dev": [
    "Jupiter Country Club"
   ]
  },
@@ -845,9 +977,97 @@
    "Country Club of Florida"
   ]
  },
- "breakers-west": [
-  "BREAKERS WEST",
-  "Breakers West",
-  "BREAKERS WEST DEVELOPMENT"
- ]
+ "breakers-west": {
+  "names": [
+   "BREAKERS WEST",
+   "Breakers West",
+   "BREAKERS WEST DEVELOPMENT"
+  ],
+  "dev": [
+   "Breakers West",
+   "Breakers West / Flagler Manor",
+   "BREAKERS WEST THE LAKES",
+   "Breakers West, Colony Subdivision"
+  ]
+ },
+ "turtle-creek": {
+  "dev": [
+   "Turtle Creek",
+   "Turtle Creek East Owners' Association"
+  ]
+ },
+ "westchester": {
+  "dev": [
+   "Country Greens at Westchester",
+   "Enclave at Westchester",
+   "Lakes of Westchester"
+  ]
+ },
+ "atlantis": {
+  "dev": [
+   "Atlantis",
+   "ATLANTIS SHERBROOKE VILLAS CONDO",
+   "CITY OF ATLANTIS",
+   "CITY OFATLANTIS",
+   "PALMS AT ATLANTIS"
+  ]
+ },
+ "preserve-at-ironhorse": {
+  "dev": [
+   "Ironhorse"
+  ]
+ },
+ "dutchmans-pipe": {
+  "dev": [
+   "Banyan Cay",
+   "Banyan Cay Resort Community"
+  ]
+ },
+ "palm-beach-polo": {
+  "dev": [
+   "Palm Beach Polo",
+   "PALM BEACH POLO & CC",
+   "Palm Beach Polo & Country Club",
+   "Palm Beach Polo & Country Club /Chukker Cove",
+   "Palm Beach Polo & Golf CC",
+   "PALM BEACH POLO AND COUNTRY CLUB",
+   "PALM BEACH POLO CLUB",
+   "Palm Beach Polo Equestrian Club",
+   "Palm Beach Polo Golf & Country Club",
+   "Palm Beach Polo Golf and Country Club"
+  ]
+ },
+ "lost-tree": {
+  "dev": [
+   "LOST TREE VILLAGE"
+  ]
+ },
+ "old-marsh": {
+  "dev": [
+   "Old Marsh",
+   "Old Marsh Golf Club"
+  ]
+ },
+ "loxahatchee-club": {
+  "dev": [
+   "Loxahatchee Club",
+   "THE LOXAHATCHEE CLUB"
+  ]
+ },
+ "atlantic-national": {
+  "dev": [
+   "Atlantic National @ Lacuna",
+   "Atlantic National Golf Club at Lacuna",
+   "Atlantic National/Lacuna"
+  ]
+ },
+ "parkland": {
+  "dev": [
+   "Parkland Golf",
+   "PARKLAND GOLF & CC",
+   "PARKLAND GOLF & COUN",
+   "Parkland Golf and CC",
+   "Parkland Golf and Country Club"
+  ]
+ }
 }
