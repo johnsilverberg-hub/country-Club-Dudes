@@ -29,11 +29,11 @@ Clubhouses, courses and racquet centers get rebuilt every so often. Ask what's b
 
 ## 5. Is membership required with the home?
 
-Some communities require membership with every home, others make it optional, and some do both depending on the neighborhood. This changes your cost and who your neighbors at the club are. See [mandatory vs. optional club membership](/journal/mandatory-vs-optional-club-membership/).
+Some communities require membership with every home, others make it optional, and some do both depending on the neighborhood. This changes your cost, and whether you can buy now and decide on membership later. See [mandatory vs. optional club membership](/journal/mandatory-vs-optional-club-membership/).
 
-## 6. Will I fit in?
+## 6. Does the club's calendar fit how I want to use it?
 
-Every club has its own feel. Some are mostly seasonal residents, others are full-time families. Some are very social, others are golf first. Visit for lunch, walk the fitness center, and ask the membership director who joined last year.
+Every club runs on its own schedule. Some put golf first, others build the week around social events, racquets or dining. Ask for a copy of the event calendar, find out what's open in summer, and visit for lunch to see the facilities in use.
 
 ## 7. Can I get a dinner reservation?
 
