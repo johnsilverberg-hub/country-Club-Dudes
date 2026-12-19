@@ -1616,7 +1616,7 @@ ${toc.length >= 3 ? `      <nav class="toc" aria-label="In this article"><p clas
 ${mentioned.length ? `<section class="band sand">
   <div class="wrap">
     <div class="sec-head"><div><p class="eyebrow">In this article</p><h2 style="margin-top:12px">Clubs and communities mentioned</h2></div></div>
-    ${clubCards(mentioned)}
+    ${[[mentioned.filter((c) => clubs.includes(c)), CLUBS.base], [mentioned.filter((c) => !clubs.includes(c)), COMMS.base]].filter(([l]) => l.length).map(([l, b]) => clubCards(l, b)).join('\n')}
   </div>
 </section>` : ''}
 ${related.length ? `<section class="band light">
