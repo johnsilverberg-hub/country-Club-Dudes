@@ -924,7 +924,8 @@ function rfState(club) {
   if (!r) return null;
   const checked = new Date(r.checked + 'T12:00:00Z');
   const asOf = checked.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
-  return { asOf, stale: !r.buyIn || !r.dues || Date.now() - checked > RANGEFINDER_DAYS * 864e5 };
+  // "dues" may be left out when the club's sheet gives only the buy-in: the bar then says "Ask us" for dues.
+  return { asOf, stale: !r.buyIn || Date.now() - checked > RANGEFINDER_DAYS * 864e5 };
 }
 // The club's FAQ, with the fees-and-dues answer rewritten from the Rangefinder while its numbers are current,
 // so the FAQ (and its schema) never says "we don't post them" under a bar that shows estimates.
@@ -935,7 +936,9 @@ function clubFaq(club) {
   if (!rs || rs.stale) return faq;
   const r = club.rangefinder;
   return faq.map(([q, a]) => (/fees and dues/i.test(q)
-    ? [q, `Our Rangefinder puts it at about ${r.buyIn} to join and ${r.dues} a year in dues, depending on the membership category. Those are rounded estimates as of ${rs.asOf}. Fees change, so fill out the form on this page and we'll send you the full, current fee sheet.`]
+    ? [q, r.dues
+      ? `Our Rangefinder puts it at about ${r.buyIn} to join and ${r.dues} a year in dues, depending on the membership category. Those are rounded estimates as of ${rs.asOf}. Fees change, so fill out the form on this page and we'll send you the full, current fee sheet.`
+      : `Our Rangefinder puts it at about ${r.buyIn} to join, depending on the membership category, as of ${rs.asOf}. Annual dues depend on the category too. Fees change, so fill out the form on this page and we'll send you the full, current fee sheet.`]
     : [q, a]));
 }
 function rangefinder(club) {
@@ -951,7 +954,7 @@ function rangefinder(club) {
         <div><p class="rf-name">Rangefinder</p><p class="rf-tag">What it costs to join ${name}</p></div>
       </div>
       <div class="rf-num"><p class="rf-lbl">Est. buy-in</p><p class="rf-val"><span class="rf-live">${esc(r.buyIn || '')}</span><span class="rf-nolock">$ — —</span></p></div>
-      <div class="rf-num"><p class="rf-lbl">Est. annual dues</p><p class="rf-val"><span class="rf-live">${esc(r.dues || '')}<small>/yr</small></span><span class="rf-nolock">$ — —</span></p></div>
+      <div class="rf-num"><p class="rf-lbl">Est. annual dues</p><p class="rf-val"><span class="rf-live">${r.dues ? `${esc(r.dues)}<small>/yr</small>` : 'Ask us'}</span><span class="rf-nolock">$ — —</span></p></div>
       <div class="rf-note">
         <p class="rf-fine rf-live">Rounded estimates as of ${asOf}, not a quote. Clubs change their fees and dues often, and these numbers leave out extras that may apply, like food minimums, assessments or taxes. For the full, current fee sheet, ask us below. We check with the club to make sure nothing has changed before we send it.</p>
         <p class="rf-fine rf-nolock">Our numbers for ${name} are due for a fresh check. Request the fee sheet below and we'll send the full, current breakdown.</p>
