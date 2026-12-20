@@ -1,0 +1,39 @@
+{
+ "stats": [
+  ["1999", "Course opened"],
+  ["~470", "Single-family homes"],
+  ["18", "Holes, par 72"],
+  ["Jan 1", "2027 fee increase"]
+ ],
+ "intro": {
+  "head": "Palmer golf in west Delray Beach",
+  "body": [
+   "Mizner Country Club is a private club community of about 470 single-family homes in west Delray Beach (ZIP 33446). Its 18-hole, par-72 course was designed by Arnold Palmer and Ed Seay in 1999 and later redesigned by Kipp Schulties.",
+   "Off the course there are Har-Tru clay tennis courts, pickleball, a pool, and the Lifestyle Centre with dining, a sports bar, a spa and a fitness center."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18 holes, par 72. Arnold Palmer and Ed Seay design (1999), redesigned by Kipp Schulties",
+  "Racquets": "Har-Tru clay tennis courts and pickleball",
+  "Fitness & spa": "Spa and fitness center in the Lifestyle Centre",
+  "Dining": "Restaurant and sports bar in the Lifestyle Centre"
+ },
+ "faq": [
+  ["Who designed the Mizner Country Club golf course?", "Arnold Palmer and Ed Seay designed it in 1999, and Kipp Schulties later redesigned it."],
+  ["Are Mizner's joining fees going up?", "Yes. The Full Golf and Sports joining fees go up on January 1, 2027. A buyer of a home that comes with the matching membership may keep the current fee by getting under contract by December 31, 2026 and closing by March 31, 2027, subject to the club's approval. Ask us which homes qualify."],
+  ["What are the membership fees and dues at Mizner Country Club?", "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."]
+ ],
+ "rangefinder": {
+  "short": "Mizner",
+  "buyIn": "$250K–$350K",
+  "dues": "$49K",
+  "checked": "2026-12-20",
+  "source": "Mizner Country Club 2027 joining fees (Sports $250K, Full Golf $350K from Jan 1, 2027) and annual charges $49,596, checked by John Dec 20, 2026"
+ },
+ "sources": [
+  "https://bocaratonobserver.com/locations/mizner-country-club/",
+  "https://golfproperty.com/golf-course/mizner-country-club/",
+  "https://www.bexrealty.com/Florida/Delray-Beach/Mizner-Country-Club/"
+ ],
+ "seoDescription": "Mizner Country Club homes for sale in Delray Beach. An Arnold Palmer course redesigned by Kipp Schulties, clay tennis, pickleball and a spa. Get the fees."
+}
