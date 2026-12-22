@@ -73,6 +73,14 @@
    "Toll Brothers. There are single-family homes and carriage homes."
   ],
   [
+   "Is there a golf waitlist at Jupiter Country Club?",
+   "Yes, for Full Golf and Associate Golf. You pay part of the joining fee to join the waitlist and more after a year to stay on it. While you wait you hold a Club membership with limited golf. Ask us how long the list is right now."
+  ],
+  [
+   "Does Jupiter Country Club charge assessments?",
+   "The club says members aren't assessed for improvements. Tax and cart fees are extra on top of dues."
+  ],
+  [
    "What are the membership fees and dues at Jupiter Country Club?",
    "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
   ]
@@ -81,5 +89,12 @@
   "https://cms11-prod.invitedclubs.com/clubs/jupiter-country-club/who-we-are",
   "https://investors.tollbrothers.com/news-and-events/press-releases/archive/24-05-2005-213431556"
  ],
+ "rangefinder": {
+  "short": "Jupiter Country Club",
+  "buyIn": "$25K–$150K",
+  "dues": "$7K–$23K",
+  "checked": "2026-12-22",
+  "source": "Jupiter Country Club 2027 fee sheet (homes closing on or after Jan 1, 2027): Club $25K / $7,560, Associate Golf $75K / $16,200, Full Golf $150K / $22,500. Checked by John Dec 22, 2026"
+ },
  "seoDescription": "Jupiter Country Club homes for sale in Jupiter, FL. A Greg Norman course, Toll Brothers homes, tennis and pickleball. Get the fees and dues."
 }
