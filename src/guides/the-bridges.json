@@ -1,0 +1,49 @@
+{
+ "stats": [
+  ["591", "Single-family homes"],
+  ["17,000", "Sq ft clubhouse"],
+  ["GL Homes", "Builder"],
+  ["No", "Golf membership"]
+ ],
+ "intro": {
+  "head": "A GL Homes clubhouse community with no golf",
+  "body": [
+   "The Bridges is a gated GL Homes community of 591 single-family homes in west Delray Beach (ZIP 33446). There is no golf course and no club membership to buy. Everything centers on a clubhouse of about 17,000 square feet.",
+   "Inside the clubhouse are a grand lounge, a social hall, a catering kitchen, a card room, a game lounge, a toddler room and a 24-hour fitness center. Outside are a resort-style pool and spa with cabanas and a covered bar, the on-site restaurant GG's at the Bridges, a racquet center with clay tennis courts, pickleball and a pro shop, indoor and outdoor basketball, a splash park, a playground and walking trails."
+  ]
+ },
+ "scorecard": {
+  "Racquets": "Lighted clay tennis courts and pickleball, with a pro shop, clinics and lessons",
+  "Fitness": "24-hour fitness center, plus indoor and outdoor basketball courts",
+  "Pools": "Resort-style pool and spa with cabanas and a covered patio bar",
+  "Dining": "GG's at the Bridges, the on-site restaurant",
+  "Social & events": "Grand lounge, social hall with catering kitchen, card room and game lounge",
+  "Kids": "Toddler room, splash park, wading pool and a gated playground",
+  "Security & gates": "Gated"
+ },
+ "homes": {
+  "head": "Homes in The Bridges",
+  "body": [
+   "591 single-family homes built by GL Homes.",
+   "There is no club membership or initiation fee. The HOA covers the clubhouse and its amenities. Ask us for the current HOA fee."
+  ]
+ },
+ "location": [
+  ["Address", "Gateway Bridge Drive area, west Delray Beach, FL 33446"],
+  ["Town", "Delray Beach (unincorporated Palm Beach County)"]
+ ],
+ "faq": [
+  ["Does The Bridges have golf?", "No. The Bridges has no golf course and no club membership. If you want golf, ask us about nearby clubs in west Boca Raton and Delray Beach."],
+  ["Who built The Bridges?", "GL Homes."],
+  ["How many homes are in The Bridges?", "591 single-family homes."],
+  ["Is The Bridges a 55+ community?", "No. It has no age requirement."],
+  ["Does The Bridges have tennis and pickleball?", "Yes. The racquet center has lighted clay tennis courts and pickleball, a pro shop, clinics and lessons."],
+  ["Is The Bridges gated?", "Yes."]
+ ],
+ "sources": [
+  "https://www.zfc.com/real-estate/Delray-Beach/The-Bridges/",
+  "https://premierestateproperties.com/neighborhoods/the-bridges/",
+  "https://www.homes.com/local-guide/delray-beach-fl/the-bridges-neighborhood/"
+ ],
+ "seoDescription": "The Bridges homes for sale in Delray Beach. A gated GL Homes community of 591 homes with a 17,000 sq ft clubhouse, clay tennis and pickleball. No golf."
+}
