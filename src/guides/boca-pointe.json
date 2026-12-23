@@ -72,6 +72,14 @@
    "Golf, which covers everything, and sports, which covers everything except golf."
   ],
   [
+   "Is membership mandatory at Boca Pointe?",
+   "No. Membership is optional and non-equity, and the club has no assessments. Categories include annual and seasonal golf, sports and social, executive levels, and a one-year Discovery membership."
+  ],
+  [
+   "Is Boca Pointe planning any renovations?",
+   "Yes. A major renovation is planned for 2027. Ask us for the latest on timing."
+  ],
+  [
    "What are the membership fees and dues at Boca Pointe?",
    "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
   ]
@@ -81,5 +89,12 @@
   "https://issuu.com/heritagegolf/docs/2024_-_2025_flip_book",
   "https://www.padelbrowser.com/padel-courts/the-club-at-boca-pointe"
  ],
+ "rangefinder": {
+  "short": "Boca Pointe",
+  "buyIn": "$5K–$35K",
+  "dues": "$6K–$23K",
+  "checked": "2026-11-11",
+  "source": "Boca Pointe Country Club 2026–27 membership fees (Country Club Dudes post, Nov 11, 2026), confirmed by John Dec 20, 2026"
+ },
  "seoDescription": "Boca Pointe homes for sale in Boca Raton, FL. A Heritage Golf Group club with 13 Har-Tru courts, padel and pickleball. Get the fees and dues."
 }
