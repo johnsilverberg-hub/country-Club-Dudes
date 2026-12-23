@@ -81,6 +81,10 @@
    "Yes. It's a private, gated golf community in west Boca Raton."
   ],
   [
+   "What costs come on top of the initiation fee at Stonebridge?",
+   "Several. There is a small equity bond, a one-time property owners association contribution and an annual POA charge, plus tax on dues and extra charges such as a trail fee, a renovation charge, a no-tipping charge and a food minimum. Ask us for the full fee sheet so you see the whole cost."
+  ],
+  [
    "What are the membership fees and dues at Stonebridge?",
    "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
   ]
@@ -90,5 +94,12 @@
   "https://golfproperty.com/golf-course/stonebridge-country-club/",
   "https://bocaratonobserver.com/locations/stonebridge-country-club"
  ],
+ "rangefinder": {
+  "short": "Stonebridge",
+  "buyIn": "$150K+",
+  "dues": "$24K–$29K",
+  "checked": "2026-12-22",
+  "source": "Stonebridge 2026-27 property owner fee sheet: $150K initiation (golf or social), dues $24,216 social to $28,853 golf plus tax; equity bond, POA and other charges extra. Checked by John Dec 22, 2026"
+ },
  "seoDescription": "Stonebridge Country Club homes for sale in Boca Raton, FL. 398 homes, a Kipp Schulties golf course and 6 lighted Har-Tru courts. Get fees and dues."
 }
