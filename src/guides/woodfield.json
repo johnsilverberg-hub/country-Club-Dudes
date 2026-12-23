@@ -19,10 +19,10 @@
   ]
  ],
  "intro": {
-  "head": "Boca's family club",
+  "head": "Kipp Schulties golf and a kids' clubhouse",
   "body": [
    "Woodfield Country Club is a member-owned club in Boca Raton. Kipp Schulties redesigned its 1988 course in 2020, and the 17th hole has an island green.",
-   "Families come for the 3,000-square-foot Children's Clubhouse, four playgrounds and camps. There is a big tennis program, 8 pickleball courts, a fitness center and spa, and a clubhouse with several restaurants, a ballroom and card rooms."
+   "The club has a 3,000-square-foot Children's Clubhouse, four playgrounds and camps. There is a big tennis program, 8 pickleball courts, a fitness center and spa, and a clubhouse with several restaurants, a ballroom and card rooms."
   ]
  },
  "scorecard": {
@@ -30,7 +30,7 @@
   "Racquets": "Large tennis program and 8 pickleball courts",
   "Fitness & spa": "Fitness center and spa",
   "Dining": "Several restaurants and a ballroom",
-  "Kids & family": "3,000 sq ft Children's Clubhouse, four playgrounds and camps",
+  "Kids' programs": "3,000 sq ft Children's Clubhouse, four playgrounds and camps",
   "Security & gates": "Gated community"
  },
  "courses": [
@@ -66,12 +66,16 @@
    "Kipp Schulties redesigned the 1988 course in 2020."
   ],
   [
-   "Is Woodfield good for families?",
+   "Does Woodfield have programs for kids?",
    "Yes. It has a 3,000-square-foot Children's Clubhouse, four playgrounds and camps."
   ],
   [
    "Does Woodfield have pickleball?",
    "Yes, 8 courts, plus a large tennis program."
+  ],
+  [
+   "Is there a golf waitlist at Woodfield?",
+   "Full golf membership is sold out for 2026-27, so new members wait for a spot. Buying a qualifying home that comes with golf transferability lets you skip the waitlist. Ask us which homes for sale have it."
   ],
   [
    "What are the membership fees and dues at Woodfield Country Club?",
@@ -83,5 +87,11 @@
   "https://bocaratonobserver.com/locations/woodfield-country-club/",
   "https://www.golfpass.com/courses/1893-woodfield-country-club/scorecard-and-layout"
  ],
+ "rangefinder": {
+  "short": "Woodfield",
+  "buyIn": "$215K–$300K",
+  "checked": "2026-12-19",
+  "source": "Woodfield Country Club 2026–27 membership fees (Standard Equity $215K, Full Equity $300K), checked by John Dec 19, 2026"
+ },
  "seoDescription": "Woodfield Country Club homes in Boca Raton. A Kipp Schulties course, a Children's Clubhouse, tennis and pickleball. Get the fees and dues."
 }
