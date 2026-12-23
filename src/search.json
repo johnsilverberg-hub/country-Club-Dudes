@@ -73,7 +73,7 @@
   ],
   "heroSearch": {
     "_howto": "Hero search bar and every Live listings button on the site. action is the IDX Broker results page. fixed is added to every IDX link (pt=sfr is residential, which includes condos). cityIds maps each town to its IDX city ID, so typing a town filters by it; a 5-digit ZIP filters by ZIP. params maps the price and beds fields to IDX field names. tabs can point the With a club / Without a club tabs at IDX saved-link URLs; left empty they open our own club and community pages. Club and community buttons use the MLS subdivision names in src/idx-subdivisions.json.",
-    "action": "https://countryclubedudes.idxbroker.com/idx/results/listings",
+    "action": "https://homes.countryclubdudes.com/idx/results/listings",
     "params": {
       "maxPrice": "hp",
       "minBeds": "bd"
