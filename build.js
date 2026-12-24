@@ -1588,7 +1588,7 @@ function postPage(p) {
   const mentioned = p.clubs.map((slug) => clubs.find((c) => c.slug === slug) || communities.find((c) => c.slug === slug)).filter(Boolean);
   const url = `${SITE}/journal/${p.slug}/`;
   const jsonld = JSON.stringify([
-    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, datePublished: p.date, dateModified: p.date,
+    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, datePublished: p.date, dateModified: p.updated || p.date,
       author: { '@type': p.author === 'The Country Club Dudes' ? 'Organization' : 'Person', name: p.author },
       publisher: { '@type': 'Organization', name: 'Country Club Dudes', logo: { '@type': 'ImageObject', url: `${SITE}/images/ccd-logo-stacked-dark.png` } },
       image: `${SITE}/images/${p.image && hasImage(p.image) ? p.image : 'share/ccd-share.jpg'}`, mainEntityOfPage: url },

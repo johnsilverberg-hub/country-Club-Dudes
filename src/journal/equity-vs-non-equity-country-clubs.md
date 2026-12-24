@@ -4,7 +4,8 @@ description: How equity and non-equity club memberships differ in Palm Beach Cou
 date: 2026-11-24
 author: The Country Club Dudes
 topic: Membership & costs
-clubs: woodfield, polo-club, pga-national
+clubs: woodfield, polo-club, pga-national, old-palm, stonebridge, boca-pointe, old-marsh
+updated: 2026-12-24
 ---
 
 When you buy into a Palm Beach County country club community, one of the first things to find out is whether the club runs on an equity or non-equity membership model. It decides who owns the club, who votes on big decisions, and whether any of your initiation fee comes back to you when you sell.
@@ -31,6 +32,18 @@ In a non-equity club, you're buying access, not ownership. The club is owned by 
 | Dues after you resign | Some clubs bill dues until your spot is filled | Usually end when you leave |
 
 The last row matters more than most buyers expect. At some equity clubs, a resigning member keeps paying dues until a new member takes the spot ([Real-ativity](https://www.real-ativity.com/?p=734)). Ask whether that applies, and how long the wait has been.
+
+## Equity and non-equity examples in Palm Beach County
+
+Here's how a few clubs on our list describe their own model. These come from each club's website or its current membership documents, and each one is worth confirming with the membership office before you buy.
+
+- **Old Palm Golf Club** in Palm Beach Gardens calls itself a gated equity golf community. See our [Old Palm guide](/clubs/old-palm/).
+- **Stonebridge Country Club** in Boca Raton ties membership to the home, as Equity Golf or Equity Social. Its 2026-27 owner fee sheet lists an equity bond, separate from the initiation fee, that is 80% refundable. See our [Stonebridge guide](/clubs/stonebridge/).
+- **Woodfield Country Club** in Boca Raton sells Full Equity and Standard Equity memberships. See our [Woodfield guide](/clubs/woodfield/).
+- **Boca Pointe Country Club** in Boca Raton offers optional, non-equity membership with no assessments. See our [Boca Pointe guide](/clubs/boca-pointe/).
+- **Old Marsh Golf Club** in Palm Beach Gardens is a non-equity, invitation-only club. See our [Old Marsh guide](/clubs/old-marsh/).
+
+Notice that "equity" doesn't tell you everything. At Stonebridge, the refundable part is a bond, not the whole initiation fee. That's why the next question matters.
 
 ## Is "equity" always refundable?
 
