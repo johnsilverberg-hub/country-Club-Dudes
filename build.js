@@ -750,11 +750,11 @@ ${pageHero('New developments', 'New club communities', "New construction with a 
 function clubsIndex() {
   return layout({
     title: 'Palm Beach County Country Clubs | Country Club Dudes',
-    description: `Guides to ${clubs.length} Palm Beach County country clubs, from Boca Raton to Jupiter: golf, racquets, membership and homes for sale.`,
+    description: `Guides to ${clubs.length} private country clubs in Palm Beach County and next door, from Parkland to Jupiter Island: golf, racquets, membership and homes for sale.`,
     jsonld: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Palm Beach County country clubs',
       itemListElement: clubs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${SITE}/clubs/${c.slug}/` })) }),
     body: `
-${pageHero('Club guides', 'Palm Beach County country clubs', `${clubs.length} private clubs from Boca Raton to Jupiter, grouped by town. Each guide covers the golf, racquets, dining, how membership works and what's for sale inside the gates.`)}
+${pageHero('Club guides', 'Palm Beach County country clubs', `${clubs.length} private clubs across Palm Beach County, plus a few just over the line in Parkland, Tequesta and Jupiter Island, grouped by town. Each guide covers the golf, racquets, dining, how membership works and what's for sale inside the gates.`)}
 <section class="band light">
   <div class="wrap">
 ${byTown(clubs).map(([town, list]) => `    <div class="town-group"><h2>${townHref(town) ? `<a href="${townHref(town)}">${esc(town)}</a>` : esc(town)}</h2>
@@ -767,7 +767,7 @@ ${byTown(clubs).map(([town, list]) => `    <div class="town-group"><h2>${townHre
 
 // Club scorecard rows. Fill in per club with an optional "scorecard" object in clubs.json,
 // e.g. "scorecard": {"Golf": "Two 18-hole courses", "Dining": "..."}
-const AMENITIES = ['Golf', 'Racquets', 'Fitness & spa', 'Pools', 'Dining', 'Boating & marina', 'Kids & family', 'Social & events', 'Security & gates'];
+const AMENITIES = ['Golf', 'Racquets', 'Fitness & spa', 'Pools', 'Dining', 'Boating & marina', "Kids' programs", 'Social & events', 'Security & gates'];
 
 // Listings for one club or community. Three sources, in order:
 //  1. src/listings/<slug>.json, written at build time from the IDX Broker API (see DESIGN-HANDOFF.md).
