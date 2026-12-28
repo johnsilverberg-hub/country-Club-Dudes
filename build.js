@@ -159,8 +159,7 @@ const heroClass = (file) => (file && hasImage(file) ? '' : ' no-photo');
 // are used), together.jpg (both of them, sideways: home page), thanks.jpg (handshake or wave:
 // thank-you pages), clubs/<club slug>.jpg (both of them at that club: its page).
 const FACES = {
-  // shawn.jpg is not used: it doesn't match Shawn in John's own photos (Dec 28 2026). Waiting on John.
-  shawn: ['dudes/shawn-face.jpg'].find(hasImage),
+  shawn: ['dudes/shawn-face.jpg', 'shawn.jpg'].find(hasImage),
   john: ['dudes/john-face.jpg', 'john.jpg'].find(hasImage),
 };
 const NAMES = { shawn: 'Shawn Miller', john: 'John Silverberg' };
@@ -724,7 +723,7 @@ ${reels.map((c) => { const cover = ['jpg', 'png', 'webp'].map((x) => `reels/${c.
       <p>Buying into a club is two decisions: the house and the membership. We help you get both right, starting with the club.</p>
     </div>
     <div class="dudes">
-${[['Shawn Miller', 'shawn', 'dudes/shawn-face.jpg', 'Shawn, candid on course'], ['John Silverberg', 'john', 'john.jpg', 'John, candid at the clubhouse']].map(([name, key, file, label]) => `      <article class="dude">
+${[['Shawn Miller', 'shawn', 'shawn.jpg', 'Shawn, candid on course'], ['John Silverberg', 'john', 'john.jpg', 'John, candid at the clubhouse']].map(([name, key, file, label]) => `      <article class="dude">
         ${photo(file, name, label, 'dude-photo')}
         <div class="dude-copy">
           <h3>${name}</h3>
