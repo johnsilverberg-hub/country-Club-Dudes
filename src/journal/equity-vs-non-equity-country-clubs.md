@@ -41,7 +41,7 @@ Here's how a few clubs on our list describe their own model. These come from eac
 - **Stonebridge Country Club** in Boca Raton ties membership to the home, as Equity Golf or Equity Social. Its 2026-27 owner fee sheet lists an equity bond, separate from the initiation fee, that is 80% refundable. See our [Stonebridge guide](/clubs/stonebridge/).
 - **Woodfield Country Club** in Boca Raton sells Full Equity and Standard Equity memberships. See our [Woodfield guide](/clubs/woodfield/).
 - **Boca Pointe Country Club** in Boca Raton offers optional, non-equity membership with no assessments. See our [Boca Pointe guide](/clubs/boca-pointe/).
-- **Old Marsh Golf Club** in Palm Beach Gardens is a non-equity, invitation-only club. See our [Old Marsh guide](/clubs/old-marsh/).
+- **Old Marsh Golf Club** in Palm Beach Gardens is invitation-only, with a limited number of equity memberships. See our [Old Marsh guide](/clubs/old-marsh/).
 
 Notice that "equity" doesn't tell you everything. At Stonebridge, the refundable part is a bond, not the whole initiation fee. That's why the next question matters.
 
