@@ -159,7 +159,7 @@ const heroClass = (file) => (file && hasImage(file) ? '' : ' no-photo');
 // are used), together.jpg (both of them, sideways: home page), thanks.jpg (handshake or wave:
 // thank-you pages), clubs/<club slug>.jpg (both of them at that club: its page).
 const FACES = {
-  // shawn.jpg is not used: John says the man in it isn't Shawn (Dec 28 2026).
+  // shawn.jpg is not used: it doesn't match Shawn in John's own photos (Dec 28 2026). Waiting on John.
   shawn: ['dudes/shawn-face.jpg'].find(hasImage),
   john: ['dudes/john-face.jpg', 'john.jpg'].find(hasImage),
 };
