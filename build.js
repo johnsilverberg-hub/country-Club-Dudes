@@ -157,7 +157,8 @@ const heroClass = (file) => (file && hasImage(file) ? '' : ' no-photo');
 // Photos of John and Shawn. Real, unedited photos only. Drop files in src/images/dudes/ and they
 // show up on their own: john-face.jpg / shawn-face.jpg (upright, chest up; else john.jpg / shawn.jpg
 // are used), together.jpg (both of them, sideways: home page), thanks.jpg (handshake or wave:
-// thank-you pages), clubs/<club slug>.jpg (both of them at that club: its page).
+// thank-you pages), match.jpg (both, upright: Club Match section), journal.jpg (both, square:
+// article Club Match box), clubs/<club slug>.jpg (both of them at that club: its page).
 const FACES = {
   shawn: ['dudes/shawn-face.jpg', 'shawn.jpg'].find(hasImage),
   john: ['dudes/john-face.jpg', 'john.jpg'].find(hasImage),
@@ -554,6 +555,7 @@ function matchSection(club) {
   <div class="wrap">
     <div>
       ${head}
+      ${dudesFigure('dudes/match.jpg', 'John Silverberg and Shawn Miller on the golf course', '', 'dudes-figure dudes-match')}
       ${dudesLine()}
     </div>
     ${matchForm(club)}
@@ -1638,7 +1640,7 @@ ${p.image && hasImage(p.image) ? `<div class="post-cover wrap"><img src="/images
   <div class="wrap post-layout">
     <article class="prose">
 ${toc.length >= 3 ? `      <nav class="toc" aria-label="In this article"><p class="eyebrow">In this article</p><ul>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ul></nav>\n` : ''}${html}
-      <aside class="post-cta"><p class="eyebrow">Club Match</p><h3>Want this for the clubs you're considering?</h3><p>Tell us how you play and what you want to spend. We'll send two or three clubs that fit, with real dues and what's for sale today.</p><a class="btn gold" href="#match">Get my Club Match</a></aside>
+      <aside class="post-cta">${dudesFigure('dudes/journal.jpg', 'John Silverberg and Shawn Miller', '', 'dudes-figure dudes-post')}<p class="eyebrow">Club Match</p><h3>Want this for the clubs you're considering?</h3><p>Tell us how you play and what you want to spend. We'll send two or three clubs that fit, with real dues and what's for sale today.</p><a class="btn gold" href="#match">Get my Club Match</a></aside>
     </article>
   </div>
 </section>
