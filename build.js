@@ -163,6 +163,9 @@ const FACES = {
   john: ['dudes/john-face.jpg', 'john.jpg'].find(hasImage),
 };
 const NAMES = { shawn: 'Shawn Miller', john: 'John Silverberg' };
+// Optional caption per club photo (src/images/dudes/captions.json, {"club-slug": "John at {club} ..."}).
+// Use it when the photo isn't of both of them.
+const DUDE_CAPTIONS = fs.existsSync(path.join(SRC, 'images', 'dudes', 'captions.json')) ? JSON.parse(fs.readFileSync(path.join(SRC, 'images', 'dudes', 'captions.json'), 'utf8')) : {};
 function faces(size = 'md') {
   const keys = ['shawn', 'john'].filter((k) => FACES[k]);
   return keys.length ? `<span class="faces faces-${size}">${keys.map((k) => `<img src="/images/${FACES[k]}" alt="${NAMES[k]}" loading="lazy" width="96" height="96">`).join('')}</span>` : '';
@@ -1210,7 +1213,7 @@ ${tagRow(club)}
   </div>
 </section>
 
-${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, `John Silverberg and Shawn Miller at ${club.name}`, `John and Shawn at ${esc(club.name)}. We tour every club we sell.`)}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
+${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, (DUDE_CAPTIONS[club.slug] || `John Silverberg and Shawn Miller at ${club.name}`).replace('{club}', club.name), esc((DUDE_CAPTIONS[club.slug] || 'John and Shawn at {club}. We tour every club we sell.').replace('{club}', club.name)))}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
 <section class="band sand">
   <div class="wrap">
 ${homesIntro(club)}    ${listings}
