@@ -569,4 +569,5 @@ footer .faces{margin:4px 0 10px}
 .dudes-figure img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover}
 .dudes-figure figcaption{padding:12px 4px 0;font-size:15px;opacity:.8}
 .toured .dudes-figure{margin:0}
-.dudes-together img{object-position:50% 20%}
+.dudes-together{max-width:820px}
+.dudes-together img{max-height:none}
