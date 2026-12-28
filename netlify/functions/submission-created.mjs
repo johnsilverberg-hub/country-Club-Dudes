@@ -18,7 +18,11 @@ export function buildEvent(payload) {
   const request = (d.request || 'Club Match').trim();
   const page = d.referrer || payload.site_url || 'countryclubdudes.com';
 
+  // Clubs only one of the Dudes sells post to their own form, "<name>-leads" (see LEAD_OWNER in build.js).
+  const owner = { 'shawn-leads': 'Shawn' }[payload.form_name] || '';
+
   const details = [
+    owner && `${owner} sells this club: send this lead to ${owner}.`,
     `Request: ${request}`,
     club && `Club page: ${club}`,
     d.focus && `What matters most: ${[].concat(d.focus).join(', ')}`,
@@ -32,14 +36,15 @@ export function buildEvent(payload) {
 
   const tags = ['CCD Website', request];
   if (club) tags.push(`Club: ${club}`);
+  if (owner) tags.push(`Lead for ${owner}`);
 
   return {
     source: 'countryclubdudes.com',
     system: 'CCD Website',
     type: 'General Inquiry',
-    message: request === 'Membership fees and dues schedule' && club
+    message: (owner ? `For ${owner}: ` : '') + (request === 'Membership fees and dues schedule' && club
       ? `Requested the current membership fees and dues schedule for ${club}.`
-      : `Submitted the ${request} form${club ? ` on the ${club} page` : ''}.`,
+      : `Submitted the ${request} form${club ? ` on the ${club} page` : ''}.`),
     description: details.join('\n'),
     person: {
       ...(firstName ? { firstName } : {}),
