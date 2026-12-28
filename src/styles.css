@@ -553,3 +553,24 @@ footer .brand{margin-bottom:16px;color:var(--cream)}
   .rf-note{padding:14px 16px}
 }
 .rf-band + .fee-gate{padding-top:clamp(48px,6vw,72px)}
+
+/* Photos of John and Shawn (src/images/dudes/) */
+.faces{display:inline-flex;flex:none;vertical-align:middle}
+.faces img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid var(--gold);background:var(--cream)}
+.faces img+img{margin-left:-12px}
+.faces-sm img{width:34px;height:34px}
+.faces-lg img{width:72px;height:72px}
+.faces-lg img+img{margin-left:-16px}
+.dudes-line{display:flex;align-items:center;gap:14px;margin-top:20px}
+.dudes-line .contact-line{margin:0}
+.post-byline .faces{margin-right:10px}
+footer .faces{margin:4px 0 10px}
+.dudes-figure{margin:0 0 32px;border-radius:var(--radius);overflow:hidden}
+.dudes-figure img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover}
+.dudes-figure figcaption{padding:12px 4px 0;font-size:15px;opacity:.8}
+.toured .dudes-figure{margin:0}
+.dudes-together{max-width:820px}
+.dudes-together img{max-height:none}
+.dudes-match{max-width:340px;margin:24px 0 0}
+.dudes-post{max-width:220px;margin:0 0 16px}
+.page-hero .dudes-figure{max-width:640px;margin-top:28px}

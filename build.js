@@ -154,6 +154,31 @@ function photo(file, alt, label, cls = 'ph') {
 }
 const heroClass = (file) => (file && hasImage(file) ? '' : ' no-photo');
 
+// Photos of John and Shawn. Real, unedited photos only. Drop files in src/images/dudes/ and they
+// show up on their own: john-face.jpg / shawn-face.jpg (upright, chest up; else john.jpg / shawn.jpg
+// are used), together.jpg (both of them, sideways: home page), thanks.jpg (handshake or wave:
+// thank-you pages), match.jpg (both, upright: Club Match section), journal.jpg (both, square:
+// article Club Match box), clubs/<club slug>.jpg (both of them at that club: its page).
+const FACES = {
+  shawn: ['dudes/shawn-face.jpg', 'shawn.jpg'].find(hasImage),
+  john: ['dudes/john-face.jpg', 'john.jpg'].find(hasImage),
+};
+const NAMES = { shawn: 'Shawn Miller', john: 'John Silverberg' };
+// Optional caption per club photo (src/images/dudes/captions.json, {"club-slug": "John at {club} ..."}).
+// Use it when the photo isn't of both of them.
+const DUDE_CAPTIONS = fs.existsSync(path.join(SRC, 'images', 'dudes', 'captions.json')) ? JSON.parse(fs.readFileSync(path.join(SRC, 'images', 'dudes', 'captions.json'), 'utf8')) : {};
+function faces(size = 'md') {
+  const keys = ['shawn', 'john'].filter((k) => FACES[k]);
+  return keys.length ? `<span class="faces faces-${size}">${keys.map((k) => `<img src="/images/${FACES[k]}" alt="${NAMES[k]}" loading="lazy" width="96" height="96">`).join('')}</span>` : '';
+}
+// "Rather talk?" line under the forms, with both faces so people see who they're talking to.
+function dudesLine() {
+  return `<div class="dudes-line">${faces()}<p class="contact-line">Rather talk? Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.</p></div>`;
+}
+function dudesFigure(file, alt, caption, cls = 'dudes-figure') {
+  return file && hasImage(file) ? `<figure class="${cls}"><img src="/images/${esc(file)}" alt="${esc(alt)}" loading="lazy">${caption ? `<figcaption>${caption}</figcaption>` : ''}</figure>` : '';
+}
+
 // Instagram feed for "Inside the gates". Sign up at behold.so, connect @countryclubdudes,
 // create a JSON feed, and paste its feed ID here. Leave empty to show the linked reel tiles only.
 const BEHOLD_FEED_ID = '';
@@ -264,6 +289,7 @@ ${body}
     </div>
     <div>
       <h4>Talk to a Dude</h4>
+      ${faces('sm')}
       <a href="tel:${PHONES.shawn[1]}">Shawn Miller, ${PHONES.shawn[0]}</a>
       <a href="tel:${PHONES.john[1]}">John Silverberg, ${PHONES.john[0]}</a>
       <a href="https://www.instagram.com/countryclubdudes/" target="_blank" rel="noopener">Instagram @countryclubdudes</a>
@@ -529,7 +555,8 @@ function matchSection(club) {
   <div class="wrap">
     <div>
       ${head}
-      <p class="contact-line">Rather talk? Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.</p>
+      ${dudesFigure('dudes/match.jpg', 'John Silverberg and Shawn Miller on the golf course', '', 'dudes-figure dudes-match')}
+      ${dudesLine()}
     </div>
     ${matchForm(club)}
   </div>
@@ -692,6 +719,7 @@ ${reels.map((c) => { const cover = ['jpg', 'png', 'webp'].map((x) => `reels/${c.
       <h2>Meet the Dudes</h2>
       <p>Two guys who play the courses, eat in the grill rooms and ask the membership director the awkward questions so you don't have to.</p>
     </div>
+    ${dudesFigure('dudes/together.jpg', 'John Silverberg and Shawn Miller, the Country Club Dudes', '', 'dudes-figure dudes-together')}
     <div class="about-intro" id="about">
       <p>We're the Country Club Dudes. We sell homes in Palm Beach County's country club communities, and we film what it's actually like to live in them.</p>
       <p>Buying into a club is two decisions: the house and the membership. We help you get both right, starting with the club.</p>
@@ -985,7 +1013,7 @@ ${club.rangefinder ? `      <h2>Get the exact fees and dues for ${esc(club.range
         <li>Dues schedule</li>
         <li>How ${esc(club.name)} compares with other clubs in ${esc(club.town)}</li>
       </ul>`}
-      <p class="contact-line">Rather talk? Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.</p>
+      ${dudesLine()}
     </div>
     ${feeForm(club, section)}
   </div>
@@ -1187,7 +1215,7 @@ ${tagRow(club)}
   </div>
 </section>
 
-${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
+${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, (DUDE_CAPTIONS[club.slug] || `John Silverberg and Shawn Miller at ${club.name}`).replace('{club}', club.name), esc((DUDE_CAPTIONS[club.slug] || 'John and Shawn at {club}.').replace('{club}', club.name)))}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
 <section class="band sand">
   <div class="wrap">
 ${homesIntro(club)}    ${listings}
@@ -1604,7 +1632,7 @@ function postPage(p) {
     <p class="crumbs"><a href="/journal/">Journal</a> / ${esc(p.topic)}</p>
     <h1>${esc(p.title)}</h1>
     ${p.description ? `<p class="lede">${esc(p.description)}</p>` : ''}
-    <p class="post-byline">${esc(p.author)} · ${fmtDate(p.date)} · ${p.minutes} min read</p>
+    <p class="post-byline">${p.author === 'The Country Club Dudes' ? `${faces('sm')}By John Silverberg &amp; Shawn Miller` : esc(p.author)} · ${fmtDate(p.date)} · ${p.minutes} min read</p>
   </div>
 </section>
 ${p.image && hasImage(p.image) ? `<div class="post-cover wrap"><img src="/images/${esc(p.image)}" alt="${esc(p.title)}" width="1440" height="810" fetchpriority="high"></div>` : ''}
@@ -1612,7 +1640,7 @@ ${p.image && hasImage(p.image) ? `<div class="post-cover wrap"><img src="/images
   <div class="wrap post-layout">
     <article class="prose">
 ${toc.length >= 3 ? `      <nav class="toc" aria-label="In this article"><p class="eyebrow">In this article</p><ul>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ul></nav>\n` : ''}${html}
-      <aside class="post-cta"><p class="eyebrow">Club Match</p><h3>Want this for the clubs you're considering?</h3><p>Tell us how you play and what you want to spend. We'll send two or three clubs that fit, with real dues and what's for sale today.</p><a class="btn gold" href="#match">Get my Club Match</a></aside>
+      <aside class="post-cta">${dudesFigure('dudes/journal.jpg', 'John Silverberg and Shawn Miller', '', 'dudes-figure dudes-post')}<p class="eyebrow">Club Match</p><h3>Want this for the clubs you're considering?</h3><p>Tell us how you play and what you want to spend. We'll send two or three clubs that fit, with real dues and what's for sale today.</p><a class="btn gold" href="#match">Get my Club Match</a></aside>
     </article>
   </div>
 </section>
@@ -1710,6 +1738,8 @@ function thanksPage() {
     <p class="eyebrow">Club Match received</p>
     <h1>Got it. We'll be in touch soon.</h1>
     <p class="lede">John or Shawn will reach out with your short list, usually the same day.</p>
+    <div class="dudes-line">${faces('lg')}<p class="contact-line">Can't wait? Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.</p></div>
+    ${dudesFigure('dudes/thanks.jpg', 'John Silverberg and Shawn Miller', '')}
     <div class="cta-row"><a class="btn gold" href="/clubs/">Keep browsing clubs</a></div>
   </div>
 </section>`,
@@ -1730,6 +1760,8 @@ function feeThanksPage(club, section = CLUBS) {
     <p class="eyebrow">Fees &amp; dues request received</p>
     <h1>Got it. We'll be in touch soon.</h1>
     <p class="lede">John or Shawn will send you the current ${esc(club.name)} membership fees and dues schedule, usually the same day.</p>
+    <div class="dudes-line">${faces('lg')}<p class="contact-line">Can't wait? Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.</p></div>
+    ${dudesFigure('dudes/thanks.jpg', 'John Silverberg and Shawn Miller', '')}
     <div class="cta-row"><a class="btn gold" href="${section.base}${club.slug}/">Keep browsing ${esc(club.name)}</a></div>
     <p class="hero-alt" style="margin-top:18px"><a class="text-link" href="${section.base}">${all}</a></p>
   </div>
