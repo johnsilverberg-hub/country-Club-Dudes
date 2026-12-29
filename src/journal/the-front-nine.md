@@ -16,11 +16,11 @@ Some clubs require membership at closing. Others make it optional. It changes bo
 
 ## 2. Equity or non-equity?
 
-Equity means you own a share of the club. That affects refunds when you leave, how memberships transfer, and who votes on assessments.
+Equity means the members own and run the club: they elect the board and vote on budgets and assessments. It doesn't mean you get money back. At most clubs, the initiation fee and dues are gone once you pay them.
 
 ## 3. What is the initiation or capital contribution, and is any of it refundable?
 
-This is often a six-figure line item that sits completely outside the purchase price. Ask what it is for the year you'd join, what portion (if any) comes back to you, and when.
+This is often a six-figure line item that sits completely outside the purchase price. Ask what it is for the year you'd join, and plan on it not coming back to you when you sell.
 
 ## 4. What do the annual dues cover?
 
