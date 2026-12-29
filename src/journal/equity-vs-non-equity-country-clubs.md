@@ -16,7 +16,7 @@ Here's how the two models work, and the questions that tell you which one you're
 
 In an equity club, the members own the club together, and they run it. Members usually elect the board and vote on things like the budget, capital projects and assessments ([Real-ativity](https://www.real-ativity.com/?p=734)). Most private clubs in Palm Beach County are equity clubs.
 
-What "equity" doesn't mean anymore is an investment you cash out. Years ago, some clubs gave back part of what members paid when they sold. Today, at most clubs, the initiation fee and the dues are gone once you pay them. You're buying a say in how the club is run, not a share you get money back for.
+What "equity" doesn't mean anymore is an investment you cash out. Years ago, some clubs gave back part of what members paid when they sold. Today, at most clubs, the initiation fee and the dues are gone once you pay them. You're buying a say in how the club is run, not a share you get money back for. Some clubs do return a small equity bond or fee when you leave, but that's a minor, separate item.
 
 ## What is a non-equity country club?
 
@@ -63,7 +63,7 @@ Many Palm Beach County club communities also tie membership to the home. Whether
 
 1. Is the club equity or non-equity, and who owns it?
 2. What is the initiation or equity amount for the membership level I want, and for which year?
-3. Is any part of what I pay returned when I sell? (Expect the answer to be no.)
+3. Is any part of what I pay returned when I sell, such as a small equity bond? (For the initiation fee and dues, expect no.)
 4. Do I owe dues after I resign, and until when?
 5. Do members vote on assessments and capital projects?
 
