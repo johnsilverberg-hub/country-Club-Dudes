@@ -18,11 +18,11 @@ export function buildEvent(payload) {
   const request = (d.request || 'Club Match').trim();
   const page = d.referrer || payload.site_url || 'countryclubdudes.com';
 
-  // Clubs only one of the Dudes sells post to their own form, "<name>-leads" (see LEAD_OWNER in build.js).
-  const owner = { 'shawn-leads': 'Shawn' }[payload.form_name] || '';
+  // Clubs where one of the Dudes is the lead contact send "lead_for" (see LEAD_OWNER in build.js).
+  const owner = (d.lead_for || '').trim();
 
   const details = [
-    owner && `${owner} sells this club: send this lead to ${owner}.`,
+    owner && `${owner} is the lead contact for this club (John helps).`,
     `Request: ${request}`,
     club && `Club page: ${club}`,
     d.focus && `What matters most: ${[].concat(d.focus).join(', ')}`,
@@ -63,6 +63,9 @@ export default async (req) => {
     console.warn('FUB_API_KEY is not set; lead not sent to Follow Up Boss.');
     return;
   }
+  // "<name>-leads" forms are copies of a club-match lead, sent only for that person's email alert.
+  // The club-match original already went to Follow Up Boss, so don't send it twice.
+  if (/-leads$/.test(payload.form_name || '')) return;
   const d = (payload && payload.data) || {};
   if (!d.email && !d.phone) {
     console.warn(`Skipped ${payload.form_name} submission with no email or phone.`);

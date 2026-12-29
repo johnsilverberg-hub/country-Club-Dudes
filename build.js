@@ -167,8 +167,8 @@ const NAMES = { shawn: 'Shawn Miller', john: 'John Silverberg' };
 // Optional caption per club photo (src/images/dudes/captions.json, {"club-slug": "John at {club} ..."}).
 // Use it when the photo isn't of both of them.
 const DUDE_CAPTIONS = fs.existsSync(path.join(SRC, 'images', 'dudes', 'captions.json')) ? JSON.parse(fs.readFileSync(path.join(SRC, 'images', 'dudes', 'captions.json'), 'utf8')) : {};
-function faces(size = 'md', only = null) {
-  const keys = (only ? [only] : ['shawn', 'john']).filter((k) => FACES[k]);
+function faces(size = 'md', first = null) {
+  const keys = (first === 'john' ? ['john', 'shawn'] : ['shawn', 'john']).filter((k) => FACES[k]);
   return keys.length ? `<span class="faces faces-${size}">${keys.map((k) => `<img src="/images/${FACES[k]}" alt="${NAMES[k]}" loading="lazy" width="96" height="96">`).join('')}</span>` : '';
 }
 // "Rather talk?" line under the forms, with both faces so people see who they're talking to.
@@ -204,19 +204,29 @@ function heroMedia() {
 
 const PHONES = { shawn: ['(201) 446-0393', '+12014460393'], john: ['(973) 479-9839', '+19734799839'] };
 
-// Clubs that only one of the Dudes sells. On these pages the forms, thank-you page and "call or text"
-// lines name only that person, and the forms post to their own Netlify form ("<key>-leads", e.g.
-// "shawn-leads") so its email notification goes to them alone. Follow Up Boss gets the lead tagged
-// "Lead for Shawn" (see netlify/functions/submission-created.mjs). Every other club goes to both.
+// Clubs where one of the Dudes is the lead contact (the other helps). On these pages that person is named
+// first in the "call or text" lines and messages. Their forms still post to "club-match", so the usual
+// email alerts never stop, and the browser also sends a copy to "<key>-leads" (e.g. "shawn-leads") so
+// that person can get an email alert of their own. Follow Up Boss gets one lead, tagged "Lead for Shawn"
+// (see netlify/functions/submission-created.mjs). Every other club is unchanged.
 const LEAD_OWNER = { 'hunters-run': 'shawn' };
 const FIRST = { shawn: 'Shawn', john: 'John' };
 const ownerOf = (club) => (club && LEAD_OWNER[club.slug]) || null;
-const leadFormName = (club) => (ownerOf(club) ? `${ownerOf(club)}-leads` : 'club-match');
-const whoReaches = (club) => (ownerOf(club) ? FIRST[ownerOf(club)] : 'John or Shawn');
-function callLine(club, lead) {
+const otherOf = (o) => (o === 'shawn' ? 'john' : 'shawn');
+const whoReaches = (club) => (ownerOf(club) ? `${FIRST[ownerOf(club)]} or ${FIRST[otherOf(ownerOf(club))]}` : 'John or Shawn');
+// Hidden extras for a lead-owner club's forms: who the lead is for, and the form that gets the copy.
+const ownerFields = (club) => (ownerOf(club) ? `
+      <input type="hidden" name="lead_for" value="${FIRST[ownerOf(club)]}">` : '');
+const copyAttr = (club) => (ownerOf(club) ? ` data-copy="${ownerOf(club)}-leads"` : '');
+// Netlify only accepts posts to forms it saw at deploy time, so each copy form is declared once, hidden.
+function copyForm(club) {
   const o = ownerOf(club);
-  if (o) return `${lead} Call or text ${FIRST[o]} at <a class="text-link" href="tel:${PHONES[o][1]}">${PHONES[o][0]}</a>.`;
-  return `${lead} Call or text Shawn at <a class="text-link" href="tel:${PHONES.shawn[1]}">${PHONES.shawn[0]}</a> or John at <a class="text-link" href="tel:${PHONES.john[1]}">${PHONES.john[0]}</a>.`;
+  if (!o) return '';
+  return `<form name="${o}-leads" data-netlify="true" netlify-honeypot="company" hidden><input name="company"><input name="club"><input name="request"><input name="lead_for"><input name="focus"><input name="area"><input name="budget"><input name="membership"><input name="name"><input name="phone"><input name="email"><input name="consent"></form>`;
+}
+function callLine(club, lead) {
+  const o = ownerOf(club) || 'shawn', x = otherOf(o);
+  return `${lead} Call or text ${FIRST[o]} at <a class="text-link" href="tel:${PHONES[o][1]}">${PHONES[o][0]}</a> or ${FIRST[x]} at <a class="text-link" href="tel:${PHONES[x][1]}">${PHONES[x][0]}</a>.`;
 }
 
 // Towns listed south to north along the county. A town not listed here sorts after these, A to Z.
@@ -453,6 +463,12 @@ ${BEACH.buildings.length ? `      <a href="${BEACH_BASE}">Beach condos</a>\n` : 
         fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() })
           .then(function (r) {
             if (!r.ok) throw new Error('send failed');
+            // Clubs with a lead contact: also send a copy to their own form, for their email alert.
+            var copy = form.getAttribute('data-copy');
+            if (copy) {
+              var fd = new FormData(form); fd.set('form-name', copy);
+              fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(fd).toString() }).catch(function () {});
+            }
             var box = document.createElement('div');
             box.className = 'form-done';
             box.setAttribute('role', 'status');
@@ -502,10 +518,9 @@ function matchForm(club) {
   const done = club
     ? `${whoReaches(club)} will reach out about ${esc(club.name)} with current listings and membership costs, usually the same day.`
     : 'John or Shawn will reach out with your short list, usually the same day.';
-  const form = leadFormName(club);
   const action = ownerOf(club) ? `${CLUBS.base}${club.slug}/thanks/` : '/thanks/';
-  return `<form name="${form}" method="POST" action="${action}" data-netlify="true" netlify-honeypot="company" data-done="${done}">
-      <input type="hidden" name="form-name" value="${form}">
+  return `<form name="club-match" method="POST" action="${action}" data-netlify="true" netlify-honeypot="company" data-done="${done}"${copyAttr(club)}>
+      <input type="hidden" name="form-name" value="club-match">${ownerFields(club)}
       <input type="hidden" name="club" value="${club ? esc(club.name) : ''}">
       <input type="hidden" name="request" value="Club Match">
       <p class="hidden-field"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
@@ -572,7 +587,7 @@ function matchSection(club) {
   <div class="wrap">
     <div>
       ${head}
-      ${ownerOf(club) ? '' : dudesFigure('dudes/match.jpg', 'John Silverberg and Shawn Miller on the golf course', '', 'dudes-figure dudes-match')}
+      ${dudesFigure('dudes/match.jpg', 'John Silverberg and Shawn Miller on the golf course', '', 'dudes-figure dudes-match')}
       ${dudesLine(club)}
     </div>
     ${matchForm(club)}
@@ -940,9 +955,8 @@ const CONSENT = 'By checking this box, I agree that Country Club Dudes and Premi
 function feeForm(club, section = CLUBS) {
   const id = `fees-${club.slug}`;
   const done = `${whoReaches(club)} will send you the current ${esc(club.name)} membership fees and dues schedule, usually the same day.`;
-  const form = leadFormName(club);
-  return `<form name="${form}" method="POST" action="${section.base}${club.slug}/thanks/" data-netlify="true" netlify-honeypot="company" class="fee-form" data-done="${done}">
-      <input type="hidden" name="form-name" value="${form}">
+  return `${copyForm(club)}<form name="club-match" method="POST" action="${section.base}${club.slug}/thanks/" data-netlify="true" netlify-honeypot="company" class="fee-form" data-done="${done}"${copyAttr(club)}>
+      <input type="hidden" name="form-name" value="club-match">${ownerFields(club)}
       <input type="hidden" name="club" value="${esc(club.name)}">
       <input type="hidden" name="request" value="Membership fees and dues schedule">
       <p class="hidden-field"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
@@ -1779,7 +1793,7 @@ function feeThanksPage(club, section = CLUBS) {
     <h1>Got it. We'll be in touch soon.</h1>
     <p class="lede">${ownerOf(club) ? `${whoReaches(club)} will reach out about ${esc(club.name)}, usually the same day.` : `John or Shawn will send you the current ${esc(club.name)} membership fees and dues schedule, usually the same day.`}</p>
     <div class="dudes-line">${faces('lg', ownerOf(club))}<p class="contact-line">${callLine(club, "Can't wait?")}</p></div>
-    ${ownerOf(club) ? '' : dudesFigure('dudes/thanks.jpg', 'John Silverberg and Shawn Miller', '')}
+    ${dudesFigure('dudes/thanks.jpg', 'John Silverberg and Shawn Miller', '')}
     <div class="cta-row"><a class="btn gold" href="${section.base}${club.slug}/">Keep browsing ${esc(club.name)}</a></div>
     <p class="hero-alt" style="margin-top:18px"><a class="text-link" href="${section.base}">${all}</a></p>
   </div>
