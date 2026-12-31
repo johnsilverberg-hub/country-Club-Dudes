@@ -1,5 +1,7 @@
 {
- "membership": "Private club",
+ "membershipLabel": "Club membership",
+ "membership": "Tied to homeownership",
+ "glanceNote": "In Wellington, Wycliffe Golf & Country Club ties club membership to homeownership ([wycliffecc.com/join-our-club](https://www.wycliffecc.com/join-our-club)). Golf access depends on the membership tier.",
  "stats": [
   [
    "36",
@@ -50,7 +52,7 @@
  "memberNotes": [
   [
    "The two courses were built to feel different, with their own bunker styles, grasses and trees.",
-   "Ask us which membership the home you like carries."
+   "Before you make an offer, give the club the property address and ask which membership tier you’re eligible for."
   ]
  ],
  "homes": {
@@ -67,6 +69,18 @@
   ]
  ],
  "faq": [
+  [
+   "Does the seller’s Wycliffe membership transfer with the home?",
+   "Don’t assume the seller’s Wycliffe membership or golf privileges transfer when you buy. Ask the club to confirm in writing what, if anything, transfers and whether you need to apply for a new membership."
+  ],
+  [
+   "Which Wycliffe membership tiers include golf?",
+   "Wycliffe’s [membership chart](https://www.wycliffecc.com/documents/20124/0/WYCLIFFE+MEMBERSHIP+BENEFITS.jpg.png/735b7f9b-5bd6-9bd6-36cb-36b7bcec3866?t=1735233876052) shows access to both courses for Platinum and Gold. The chart lists unrestricted, priority tee times for Platinum only and does not list course access for Silver."
+  ],
+  [
+   "What should I confirm before making an offer on a Wycliffe resale?",
+   "Give the club the property address. Ask for written confirmation of the tier you’re eligible for, the golf privileges and any limits, the resale terms, and the current joining fees, dues and any charges due at closing."
+  ],
   [
    "Who redesigned the Wycliffe golf courses?",
    "Kipp Schulties, the West in 2022 and the East in 2024."
