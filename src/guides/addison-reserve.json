@@ -1,5 +1,5 @@
 {
- "membership": "Comes with the home",
+ "membership": "Buyer application and club approval required",
  "stats": [
   [
    "27",
@@ -48,8 +48,8 @@
  ],
  "memberNotes": [
   [
-   "Membership comes with the home.",
-   "Ask us which membership the home you like carries."
+   "Buying a home doesn't make you a member.",
+   "The club sends you a membership application after it receives your finalized purchase contract and contact details. If the club approves you, you activate your membership after closing."
   ]
  ],
  "homes": {
@@ -79,8 +79,16 @@
    "Yes. There are 8 lighted pickleball courts, 2 lighted padel courts and 9 lighted Har-Tru tennis courts."
   ],
   [
+   "Does club membership transfer automatically when you buy at Addison Reserve?",
+   "No. At Addison Reserve Country Club, buyers must apply after the club receives the finalized purchase contract and buyer contact details. The Membership Committee reviews your application and background check and may ask for an interview. If the committee recommends you, the Board of Governors makes the final decision."
+  ],
+  [
+   "What's the difference between Full Golf and Partial Golf at Addison Reserve?",
+   "At Addison Reserve Country Club, Full Golf Membership gives you year-round access to the club's golf facilities. Partial Golf Membership lets you play up to six times from November 1 through April 30, with unlimited play from May 1 through October 31. Both include access to tennis, swimming, fitness and social facilities.\n\nBefore you make an offer, get written confirmation from the club of which membership category is available for that specific resale."
+  ],
+  [
    "What are the membership fees and dues at Addison Reserve?",
-   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+   "Fill out the Country Club Dudes [fees and dues form](#fees) and we'll send you the current Addison Reserve schedule."
   ]
  ],
  "sources": [
@@ -88,5 +96,6 @@
   "https://read.nxtbook.com/ggrw/fsga_traveler/fsga_traveler_fall_2025/addison_reserve.html",
   "https://reesjonesinc.com/?p=3625"
  ],
- "seoDescription": "Addison Reserve homes for sale in Delray Beach, FL. 717 homes, 27 holes renovated by Rees Jones, pickleball and padel. Get the fees and dues."
+ "seoDescription": "Addison Reserve homes for sale in Delray Beach, FL. 717 homes, 27 holes renovated by Rees Jones, pickleball and padel. Get the fees and dues.",
+ "glanceNote": "Before you make an offer, ask the club to confirm in writing whether Full Golf or Partial Golf is available for that address."
 }

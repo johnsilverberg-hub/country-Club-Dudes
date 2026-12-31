@@ -1,5 +1,5 @@
 {
- "membership": "Comes with the home",
+ "membership": "Resident Opportunity (required)",
  "stats": [
   [
    "27",
@@ -43,12 +43,12 @@
  ],
  "memberNotes": [
   [
-   "Membership comes with the home.",
-   "Ask us which membership the home you like carries."
+   "Resident Opportunity is required.",
+   "All Delaire property owners must participate, and the membership includes golf access."
   ],
   [
-   "Family can play.",
-   "The club is known for an extended-family membership policy. Ask us how it works."
+   "Check who can play.",
+   "Family access is subject to club rules. Before you make an offer, ask the club to confirm in writing how to enroll and which family members can use the facilities."
   ]
  ],
  "homes": {
@@ -80,6 +80,10 @@
   [
    "Do you need a tee time at Delaire?",
    "No. Golf is walk-on, so members play without tee times."
+  ],
+  [
+   "Does the seller's golf membership transfer when you buy a home in Delaire?",
+   "Don't assume the seller's membership transfers automatically. Delaire Country Club requires all property owners to participate in its Resident Opportunity, which includes golf access. Before you make an offer, ask the club to confirm in writing how to enroll and which family members can use the facilities."
   ],
   [
    "What are the membership fees and dues at Delaire?",
