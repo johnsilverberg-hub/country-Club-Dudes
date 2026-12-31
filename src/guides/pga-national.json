@@ -1,5 +1,7 @@
 {
+ "membershipLabel": "Club membership",
  "membership": "Optional",
+ "glanceNote": "Before you buy, ask the [PGA National Members Club](https://www.pgamembersclub.com/membership) which memberships are open and whether any membership advertised with the home can transfer.",
  "stats": [
   [
    "5",
@@ -22,7 +24,7 @@
   "head": "Home of the Champion course and the Bear Trap",
   "body": [
    "PGA National is a large gated golf community in Palm Beach Gardens, built around PGA National Resort. Its Champion course hosts the PGA Tour's Cognizant Classic and its famous Bear Trap holes.",
-   "Homeowners can join the PGA National Members Club, which brings golf, the Sports & Racquet Club and the resort's dining and spa. Homes run from condos to estates across dozens of neighborhoods."
+   "Buying a home at PGA National doesn't automatically include Golf membership. The PGA National Members Club offers memberships to residents and non-residents. Homes run from condos to estates across dozens of neighborhoods."
   ]
  },
  "scorecard": {
@@ -53,8 +55,8 @@
  ],
  "memberNotes": [
   [
-   "Membership is optional.",
-   "Owning a home doesn't require joining the Members Club."
+   "Golf vs. Sports.",
+   "Golf membership includes access to all PGA National golf courses. Sports membership includes tennis, croquet and fitness, with limited golf access."
   ],
   [
    "Summer options exist.",
