@@ -1,5 +1,7 @@
 {
- "membership": "Private club",
+ "membershipLabel": "Required for new homeowners",
+ "membership": "Resident Social Membership",
+ "glanceNote": "Golf upgrades are optional. Full Golf Membership includes unlimited play on both courses.",
  "stats": [
   [
    "36",
@@ -44,7 +46,7 @@
  ],
  "memberNotes": [
   [
-   "Ask us which membership the home you like carries.",
+   "Ask the club if the seller's golf membership can transfer.",
    "The tennis club runs camps and lessons."
   ]
  ],
