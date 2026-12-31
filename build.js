@@ -1571,7 +1571,7 @@ const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(
 
 function beachCards(list) {
   return `<div class="card-grid">
-${list.map((b) => `      <a class="club-card" href="${BEACH_BASE}${b.slug}/"><span class="eyebrow">${esc(b.town)}${(b.address || []).length ? ` · ${esc(b.address[0])}` : ''}</span><h3>${esc(b.name)}</h3><p>${esc(b.blurb)}</p><span class="go">See the building →</span></a>`).join('\n')}
+${list.map((b) => `      <a class="club-card" href="${BEACH_BASE}${b.slug}/"><span class="eyebrow">${esc(b.town)}</span><h3>${esc(b.name)}</h3>${(b.address || []).length ? `<span class="listing-addr card-addr">${esc(b.address[0])}</span>` : ''}<p>${esc(b.blurb)}</p><span class="go">See the building →</span></a>`).join('\n')}
     </div>`;
 }
 

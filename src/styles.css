@@ -205,6 +205,7 @@ nav.main .sub a.sub-all{font-weight:500}
 .club-card{display:flex;flex-direction:column;gap:12px;padding:28px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;transition:border-color .15s,transform .15s}
 .club-card:hover{border-color:var(--green);transform:translateY(-2px)}
 .club-card h3{font-size:24px}
+.club-card .card-addr{margin-top:-6px}
 .club-card p{font-size:15px;color:var(--muted)}
 .club-card .go{margin-top:auto;padding-top:8px;font-weight:500;font-size:15px}
 .town-group+.town-group{margin-top:64px}
