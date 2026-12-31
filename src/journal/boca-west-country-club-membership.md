@@ -1,6 +1,6 @@
 ---
 title: How Boca West Country Club membership works
-description: Boca West membership explained: why it's mandatory with the home, how social, golf and tennis levels work, how approval works and how to get the current fee sheet.
+description: Boca West membership explained: why it's mandatory with the home, how the Social, Racquet Sports and Golf levels work, how approval works and how to get the current fee sheet.
 date: 2026-12-17
 author: The Country Club Dudes
 topic: Membership & costs
@@ -19,12 +19,11 @@ Boca West is member-owned. It's an equity club, so members, not a developer, own
 
 ## What membership levels does Boca West offer?
 
-Every owner starts with social membership. From there you can add golf, tennis, or both ([Boca West FAQ via Echo Fine Properties](https://www.echofineproperties.com/wp-content/uploads/2017/06/BW-Commonly-Asked-Questions.pdf)).
+Every owner starts with Social membership. From there you can add Racquet Sports or Golf, and Golf includes Racquet Sports ([club rules, January 2025](https://www.bocawestcc.org/member/static/wp-content/uploads/2025/04/BWCC-Rules-Regs-final-January-2025.pdf)).
 
 - **Social** is the base level, required for every owner.
-- **Tennis** adds racquet privileges on the club's Har-Tru courts.
-- **Golf** adds the four 18-hole courses by Arnold Palmer, Jim Fazio and Pete Dye.
-- **Full** covers golf and tennis together.
+- **Racquet Sports** adds tennis and pickleball without court fees.
+- **Golf** adds the four 18-hole courses by Arnold Palmer, Jim Fazio and Pete Dye, with priority tee times and no greens fees, and includes Racquet Sports.
 
 You can upgrade at any time. Downgrades usually only take effect at the start of the club's membership year, which runs October 1 to September 30 ([Boca West FAQ via Echo Fine Properties](https://www.echofineproperties.com/wp-content/uploads/2017/06/BW-Commonly-Asked-Questions.pdf)).
 
@@ -38,7 +37,7 @@ Plan for three kinds of costs. These are the categories only. The amounts change
 
 - **A one-time joining fee** paid at closing. At Boca West, almost all of it is non-refundable.
 - **A one-time capital contribution** to the Boca West Master Association, also at closing.
-- **Yearly dues** for your membership level, prorated from closing. Golf and tennis cost more than social. Expect HOA fees for your village on top of that.
+- **Yearly dues** for your membership level, prorated from closing. Golf and Racquet Sports cost more than Social. Expect HOA fees for your village on top of that.
 
 Boca West's fee year starts October 1, so numbers you saw last summer may already be out of date.
 
