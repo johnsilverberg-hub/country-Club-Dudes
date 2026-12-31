@@ -1179,6 +1179,9 @@ ${club.location.map(([k, v]) => `      <div><span class="eyebrow">${esc(k)}</spa
 `;
 }
 
+// FAQ answers may hold [text](url) links and blank-line paragraph breaks. Plain answers stay plain text.
+const faqRich = (a) => /\]\(|\n\n/.test(a);
+const faqHtml = (a) => a.split(/\n\n+/).map((p) => `<p>${esc(p).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`)}</p>`).join('');
 function faqSection(club, cta = ['#fees', 'Get the fees and dues']) {
   const faq = clubFaq(club);
   if (!faq.length) return '';
@@ -1191,7 +1194,7 @@ function faqSection(club, cta = ['#fees', 'Get the fees and dues']) {
       <div class="cta-row"><a class="btn solid sm" href="${cta[0]}">${cta[1]}</a></div>
     </div>
     <div class="faq">
-${faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
+${faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary>${faqRich(a) ? faqHtml(a) : `<p>${esc(a)}</p>`}</details>`).join('\n')}
     </div>
   </div>
 </section>
@@ -1200,7 +1203,7 @@ ${faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</
 
 function faqJsonld(club) {
   const faq = clubFaq(club);
-  return faq.length ? { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : null;
+  return faq.length ? { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: faqRich(a) ? faqHtml(a) : a } })) } : null;
 }
 
 // Internal links: turns the first mention of each club or community name in a guide paragraph into a
