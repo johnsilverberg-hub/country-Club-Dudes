@@ -1,5 +1,7 @@
 {
- "membership": "Equity club",
+ "membershipLabel": "Required base membership",
+ "membership": "Social",
+ "glanceNote": "Boca West Country Club requires homeowners to hold at least a Social membership. The club's dues schedule lists two optional add-ons: Racquet Sports for tennis and pickleball, and Golf, which also includes Racquet Sports.",
  "stats": [
   [
    "72",
@@ -61,7 +63,7 @@
  "memberNotes": [
   [
    "It's an equity club.",
-   "Members own the club. Ask us how membership transfers with the home."
+   "Members own the club. Buying a home means applying for your own membership, not taking over the seller's. For more on applying, see our [Boca West membership guide](/journal/boca-west-country-club-membership/)."
   ],
   [
    "Every village is different.",
@@ -97,6 +99,14 @@
   [
    "Is Boca West an equity club?",
    "Yes. It's member-owned."
+  ],
+  [
+   "Does the seller's membership transfer to the buyer at Boca West?",
+   "No. At Boca West Country Club, buyers apply for their own membership before closing and need club approval. Before you make an offer, ask the club to confirm the application steps, golf access, joining fees, annual dues and any per-round charges in writing."
+  ],
+  [
+   "Can you play golf at Boca West without the Golf add-on?",
+   "Yes. At Boca West Country Club, Social and Racquet Sports members can play by paying greens fees plus applicable cart or trail fees. Under the [club's golf rules](https://www.bocawestcc.org/member/static/wp-content/uploads/2025/04/BWCC-Rules-Regs-final-January-2025.pdf), they can play only after 11:30 a.m. from October 15 through May 15. The Golf add-on gives you tee-time priority and waives greens fees, but cart or trail fees still apply."
   ],
   [
    "What's new at Boca West?",
