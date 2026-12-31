@@ -1,5 +1,5 @@
 {
- "membership": "Member-owned club",
+ "membership": "Required in Woodfield Boca Raton",
  "stats": [
   [
    "18",
@@ -41,10 +41,20 @@
    "body": "Island green on the 17th."
   }
  ],
+ "memberIntro": "Fees and dues change. Use the form to get the current breakdown from us.",
+ "feeGate": {
+  "head": "Get the exact fees and dues for Woodfield.",
+  "intro": "Fill out the form and we'll send you the current fees and dues for each membership category, confirmed with the club.",
+  "list": [
+   "Every membership category, side by side",
+   "Any additional fees to ask about",
+   "Confirmed with the club, not copied from last year"
+  ]
+ },
  "memberNotes": [
   [
-   "Membership comes with living here, with full and standard equity classes.",
-   "Ask us which membership the home you like carries."
+   "Club membership is required when you buy in Woodfield Boca Raton.",
+   "Full Equity includes full golf, tennis and social privileges. Standard Equity includes full tennis and social privileges, plus limited golf each year."
   ]
  ],
  "homes": {
@@ -75,11 +85,11 @@
   ],
   [
    "Is there a golf waitlist at Woodfield?",
-   "Yes, and it's long. Golf memberships aren't available right now, and the waiting list runs about 5 to 10 years. Buying a home doesn't let you skip it. Ask us for the latest before you buy if golf matters to you."
+   "Yes. Full Equity golf membership at Woodfield Country Club is sold out, and there is a waitlist. Don't count on a seller's Transferability to let you skip it. Before you make an offer, ask Woodfield's Membership Office to confirm in writing how long the wait for golf is. Don't rely on the listing alone."
   ],
   [
    "What are the membership fees and dues at Woodfield Country Club?",
-   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+   "Fees and dues vary by membership category. Fill out our [fees and dues form](#fees) and we'll send you the current breakdown."
   ]
  ],
  "sources": [
@@ -87,11 +97,5 @@
   "https://bocaratonobserver.com/locations/woodfield-country-club/",
   "https://www.golfpass.com/courses/1893-woodfield-country-club/scorecard-and-layout"
  ],
- "rangefinder": {
-  "short": "Woodfield",
-  "buyIn": "$215K–$300K",
-  "checked": "2026-12-19",
-  "source": "Woodfield Country Club 2026–27 membership fees, checked by John Dec 19, 2026"
- },
  "seoDescription": "Woodfield Country Club homes in Boca Raton. A Kipp Schulties course, a Children's Clubhouse, tennis and pickleball. Get the fees and dues."
 }
