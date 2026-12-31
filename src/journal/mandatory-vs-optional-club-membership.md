@@ -55,7 +55,7 @@ Both Palm Beach Gardens clubs require membership, but they handle resales differ
 
 | Check | Mirasol | Frenchman's Reserve |
 | --- | --- | --- |
-| What you buy | You buy the seller's membership at closing. See [Mirasol's resale paperwork](https://www.mirasolmembers.com/files/Estoppel%20Explanation%202024.pdf). | You pay an equity contribution to join. The seller can [transfer membership only to the club](https://www.frenchmansreservecc.com/public/membership/membership-faqs). |
+| What you buy | You buy the seller's membership at closing. See [Mirasol's resale paperwork](https://www.mirasolmembers.com/files/Estoppel%20Explanation%202024.pdf). | You pay an equity contribution to join. The seller can transfer membership only to the club. |
 | Approval | Mirasol Club & Association must approve you before you take title. | Ask the [Membership Office](https://www.frenchmansreservecc.com/public/membership/becoming-a-member) who approves buyers under the current Membership Plan. |
 | Home's tier | Confirm [Golf, Sports or Social](https://mirasolcc.com/membership/). Golf is available only with a home that already carries Golf. | Confirm Full Golf Equity or Social/Sport Equity. Social/Sport is available only with a home that already carries it. |
 
