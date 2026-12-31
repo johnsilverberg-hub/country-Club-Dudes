@@ -1,4 +1,5 @@
 {
+ "membershipLabel": "Club membership",
  "membership": "Required for new buyers",
  "stats": [
   [
@@ -46,8 +47,8 @@
    "Golf, racquet sports and social memberships are offered."
   ],
   [
-   "You can switch.",
-   "Members can change membership type once a year."
+   "Club approval is required.",
+   "Hunters Run's Community Management Organization processes applications. Buyers must pass background and credit checks and get Board approval before closing."
   ]
  ],
  "homes": {
@@ -74,7 +75,11 @@
   ],
   [
    "Is membership mandatory at Hunters Run?",
-   "Yes. Golf, racquet sports and social memberships are offered, and members can switch once a year."
+   "Yes. If you buy a home at Hunters Run, you have to join the club. Buying the home doesn't automatically give you the seller's membership or golf privileges."
+  ],
+  [
+   "What should I confirm before making an offer at Hunters Run?",
+   "Give the [Hunters Run membership office](https://huntersrun.net/membership/) the property address and ask for the details in writing. Confirm which tiers are available to you, what each includes, whether any seller privileges or credits can carry over, when your application is due, and what you'll owe at closing and each year."
   ],
   [
    "Does Hunters Run have pickleball?",
