@@ -2,6 +2,7 @@
 title: Mandatory vs. optional club membership in Palm Beach County
 description: Some Palm Beach County club communities require membership with the home; others make it optional. How bundled, mandatory and optional membership work, and what to ask.
 date: 2026-11-24
+updated: 2026-12-31
 author: The Country Club Dudes
 topic: Membership & costs
 clubs: polo-club, royal-palm, pga-national, mirasol, frenchmans-reserve
