@@ -1,5 +1,20 @@
 {
  "membership": "Private club",
+ "glanceNote": "Every resident at The Club at Quail Ridge in Boynton Beach must hold one of [three resident memberships](https://www.quailridgecc.com/membership): Full, Intermediate or Primary.",
+ "glanceCards": [
+  [
+   "Full",
+   "Access to both golf courses with no greens fees. Golf cart fees apply."
+  ],
+  [
+   "Intermediate",
+   "40 rounds of golf per household per year. Off-season golf is unlimited at half the guest fee."
+  ],
+  [
+   "Primary",
+   "20 rounds of golf per household per year. Off-season golf is unlimited at half the guest fee."
+  ]
+ ],
  "stats": [
   [
    "36",
@@ -48,7 +63,11 @@
  "memberNotes": [
   [
    "The club has two pro shops and two grass driving ranges.",
-   "Ask us which membership the home you like carries."
+   ""
+  ],
+  [
+   "Buying a resale home?",
+   "Don't assume the seller's membership transfers with the home. Before you make an offer, ask the club to confirm in writing which tiers are available for that address, the current joining fees and dues, and the resale terms."
   ]
  ],
  "homes": {
