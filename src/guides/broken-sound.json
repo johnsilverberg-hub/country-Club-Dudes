@@ -1,5 +1,6 @@
 {
  "membership": "Three membership types",
+ "glanceNote": "If you buy a home in Boca Raton's Broken Sound community, you must apply for resident membership and join Broken Sound Club.",
  "stats": [
   [
    "36",
@@ -47,14 +48,23 @@
  ],
  "memberNotes": [
   [
-   "There are three membership types.",
-   "Sports, New Course and Old Course."
+   "Sports.",
+   "Includes tennis, pools, fitness, spa and dining. Club Course play is limited, and you can play the Old Course only as an Old Course member's guest."
   ],
   [
-   "Old Course has a wait list.",
-   "New residents who want Old Course membership join a waiting-list program. Ask us how long it is right now."
+   "Club Course Golf.",
+   "Includes Sports amenities and regular access to the Club Course, also called the New Course. Ask the club about seasonal play on the Old Course."
+  ],
+  [
+   "Old Course Golf.",
+   "Includes Sports amenities and golf access to both courses."
+  ],
+  [
+   "Before you make an offer.",
+   "Ask the club whether the seller's golf membership can transfer with the home and whether Old Course Golf is available for your closing date."
   ]
  ],
+ "memberIntro": "We don't publish fees or dues because they change. Fill out our form and we'll send you the current fees and dues for Broken Sound Club.",
  "homes": {
   "head": "Homes in Broken Sound",
   "body": [
@@ -75,7 +85,7 @@
   ],
   [
    "What memberships does Broken Sound offer?",
-   "Sports, New Course and Old Course memberships. Old Course has a waiting list for new residents."
+   "Broken Sound Club offers Sports, Club Course Golf and Old Course Golf memberships. Confirm Old Course Golf availability with the club before you buy."
   ],
   [
    "What tournament does Broken Sound host?",

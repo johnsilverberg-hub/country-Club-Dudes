@@ -1127,7 +1127,7 @@ function membershipSection(club) {
       <p class="eyebrow">Membership</p>
       <h2>What to know before you join</h2>
       <hr class="rule">
-      <p>${rfState(club) && !rfState(club).stale ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
+      <p>${club.memberIntro ? esc(club.memberIntro) : rfState(club) && !rfState(club).stale ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
       <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
 ${membershipReads()}    </div>
     <ul class="notes">
