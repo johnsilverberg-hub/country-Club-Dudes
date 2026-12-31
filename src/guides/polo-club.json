@@ -1,5 +1,6 @@
 {
- "membership": "Required",
+ "membership": "Social Only minimum",
+ "glanceNote": "Social Only is the minimum membership when you buy a home at The Polo Club in Boca Raton. It doesn't include golf.",
  "stats": [
   [
    "36",
@@ -43,10 +44,27 @@
    "where": "The Polo Club"
   }
  ],
+ "memberIntro": "Fill out our fees and dues form for the exact, current amounts. We'll check with the club before we send them.",
  "memberNotes": [
   [
-   "Club membership is required.",
-   "Ask us which membership the home you like carries."
+   "Social Only.",
+   "The required minimum includes dining, fitness, the spa, pool access and club events, but not golf."
+  ],
+  [
+   "Social with Golf.",
+   "Adds golf access to the Social Only benefits."
+  ],
+  [
+   "Social with Racquets.",
+   "Adds tennis and pickleball to the Social Only benefits, but not golf."
+  ],
+  [
+   "Social Full.",
+   "Adds year-round golf, tennis and pickleball to the Social Only benefits."
+  ],
+  [
+   "Before you make an offer.",
+   "Don't assume the seller's membership or golf access comes with the home. Ask The Polo Club to confirm in writing which options are available for your purchase, whether any privileges carry over and what commitment term applies."
   ]
  ],
  "homes": {
@@ -66,6 +84,10 @@
   [
    "How many golf courses does The Polo Club have?",
    "Two 18-hole courses, the Club Course and the Equestrian Course."
+  ],
+  [
+   "Does the seller's golf membership transfer when you buy at The Polo Club?",
+   "Don't count on the seller's golf membership transferring at The Polo Club. Before you make an offer, ask the club to confirm in writing whether Social with Golf or Social Full is available for your purchase, when golf access would start and what term you'd be committing to."
   ],
   [
    "Does The Polo Club have pickleball?",
