@@ -1,5 +1,7 @@
 {
+ "membershipLabel": "For community homeowners",
  "membership": "Private club",
+ "glanceNote": "Panther National club membership is reserved for community homeowners. It’s separate from buying a home and subject to club approval and applicable fees.",
  "stats": [
   [
    "18",
@@ -76,6 +78,10 @@
   [
    "How many homes are at Panther National?",
    "About 218 custom estate homes."
+  ],
+  [
+   "Does club membership transfer when I buy a resale home at Panther National?",
+   "Don’t assume the seller’s membership transfers with a Panther National resale. Before you make an offer, ask the club to confirm the current membership terms for that address, including whether a transfer is possible and what approval and fees apply. See Panther National’s [official FAQ](https://panthernational.com/panther-national-frequently-asked-questions/) for the club’s general membership terms."
   ],
   [
    "What are the membership fees and dues at Panther National?",
