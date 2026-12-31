@@ -575,3 +575,12 @@ footer .faces{margin:4px 0 10px}
 .dudes-match{max-width:340px;margin:24px 0 0}
 .dudes-post{max-width:220px;margin:0 0 16px}
 .page-hero .dudes-figure{max-width:640px;margin-top:28px}
+.buying-note{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;margin:0 0 56px;padding:36px 40px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px}
+.buying-note h3{font:400 28px/1.25 var(--display);margin:10px 0 14px}
+.buying-note p{font-size:17px;line-height:1.6;color:var(--muted);margin:0 0 12px}
+.buying-note-label{font-weight:600;color:var(--ink)!important}
+.buying-note ul{margin:0 0 14px;padding-left:20px}
+.buying-note li{font-size:17px;line-height:1.55;color:var(--muted);margin-bottom:8px}
+.buying-note-single{grid-template-columns:1fr;max-width:860px;margin:0}
+.buying-note a{color:var(--ink);text-decoration:underline}
+@media (max-width:800px){.buying-note{grid-template-columns:1fr;gap:20px;padding:26px 22px}}

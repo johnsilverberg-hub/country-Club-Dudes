@@ -896,7 +896,7 @@ function heroListingsBtn(c, cls = 'gold') {
 // Membership at a glance: only the facts that are filled in. Hidden entirely when there are none
 // (the reel strip still shows on its own).
 function glanceSection(club) {
-  const facts = [['Membership with the home', club.membership], ['Equity structure', club.equity], ['Details last verified', club.verified]].filter(([, v]) => v);
+  const facts = [[esc(club.membershipLabel || 'Membership with the home'), club.membership], ['Equity structure', club.equity], ['Details last verified', club.verified]].filter(([, v]) => v);
   const reel = club.reel ? `    <div class="reel-strip"${facts.length ? '' : ' style="margin-top:0"'}><div><p class="eyebrow" style="color:var(--gold)">Watch</p><h3 style="margin-top:8px">See ${esc(club.name)} through our camera</h3></div><a class="btn gold" href="${esc(club.reel)}" target="_blank" rel="noopener">Watch the reel</a></div>` : '';
   if (!facts.length && !reel) return '';
   return `<section class="band light">
@@ -1135,6 +1135,30 @@ ${club.memberNotes.map(([b, t]) => `      <li><strong>${esc(b)}</strong> ${esc(t
 `;
 }
 
+function beforeYouBuy(club) {
+  const n = club.beforeYouBuy;
+  if (!n) return '';
+  const link = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a href="${u}">${a}</a>`);
+  return `<section class="band light" style="padding-top:0">
+  <div class="wrap">
+    <div class="buying-note buying-note-single" id="before-you-buy">
+      <div><p class="eyebrow">${esc(n.eyebrow)}</p><h3>${esc(n.head)}</h3>${n.body.map((p) => `<p>${link(p)}</p>`).join('')}${(n.list || []).length ? `<ul>${n.list.map(([s, t]) => `<li><strong>${esc(s)}</strong> ${link(t)}</li>`).join('')}</ul>` : ''}</div>
+    </div>
+  </div>
+</section>
+`;
+}
+
+function buyingNote(club) {
+  const n = club.buyingNote;
+  if (!n) return '';
+  return `    <div class="buying-note" id="buying-membership">
+      <div><p class="eyebrow">${esc(n.eyebrow || 'Membership on a resale')}</p><h3>${esc(n.head)}</h3>${n.body.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+      <div><p class="buying-note-label">Get these from the club in writing before you make an offer</p><ul>${n.checks.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>${n.link ? `<p class="small"><a href="${esc(n.link[1])}">${esc(n.link[0])}</a></p>` : ''}</div>
+    </div>
+`;
+}
+
 function homesIntro(club) {
   const h = club.homes;
   if (!h) return '';
@@ -1252,10 +1276,10 @@ ${tagRow(club)}
   </div>
 </section>
 
-${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, (DUDE_CAPTIONS[club.slug] || `John Silverberg and Shawn Miller at ${club.name}`).replace('{club}', club.name), esc((DUDE_CAPTIONS[club.slug] || 'John and Shawn at {club}.').replace('{club}', club.name)))}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
+${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, (DUDE_CAPTIONS[club.slug] || `John Silverberg and Shawn Miller at ${club.name}`).replace('{club}', club.name), esc((DUDE_CAPTIONS[club.slug] || 'John and Shawn at {club}.').replace('{club}', club.name)))}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}${beforeYouBuy(club)}
 <section class="band sand">
   <div class="wrap">
-${homesIntro(club)}    ${listings}
+${homesIntro(club)}${buyingNote(club)}    ${listings}
   </div>
 </section>
 ${locationSection(club)}${faqSection(club)}

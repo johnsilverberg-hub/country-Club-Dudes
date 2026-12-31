@@ -1,5 +1,5 @@
 {
- "membership": "Required with the home",
+ "membership": "Required. Buyers join separately.",
  "stats": [
   [
    "18",
@@ -44,8 +44,8 @@
  ],
  "memberNotes": [
   [
-   "Membership comes with the home.",
-   "Every homeowner joins the club. Ask us which category fits you."
+   "Club membership is required.",
+   "Resale buyers join separately. Ask us which membership tier the home carries."
   ]
  ],
  "homes": {
@@ -68,7 +68,7 @@
   ],
   [
    "Is membership mandatory at Frenchman's Reserve?",
-   "Yes. Club membership comes with the home."
+   "Yes. Club membership is required at Frenchman's Reserve, but resale buyers join separately. The seller's membership doesn't transfer to the buyer."
   ],
   [
    "Does Frenchman's Reserve have pickleball?",
@@ -83,5 +83,24 @@
   "https://www.homes.com/palm-beach-gardens-fl/frenchmans-reserve-neighborhood",
   "https://jobs.rspa.net/company/1193/frenchmans-reserve-cc/"
  ],
- "seoDescription": "Frenchman's Reserve homes for sale in Palm Beach Gardens, FL. An Arnold Palmer course, a 45,000 sq ft clubhouse and a spa. Get fees and dues."
+ "seoDescription": "Frenchman's Reserve homes for sale in Palm Beach Gardens, FL. An Arnold Palmer course, a 45,000 sq ft clubhouse and a spa. Get fees and dues.",
+ "membershipLabel": "Club membership",
+ "beforeYouBuy": {
+  "eyebrow": "Before you make an offer",
+  "head": "Resale membership",
+  "body": [
+   "At Frenchman's Reserve, resale buyers join the club separately and pay an equity contribution. The seller can transfer their membership only back to the club, not directly to you.",
+   "See our guide to [mandatory club membership](/journal/mandatory-vs-optional-club-membership/) for more on how resales work."
+  ],
+  "list": [
+   [
+    "Check the home's tier.",
+    "Find out whether the home carries Full Golf Equity or Social/Sport Equity. You can join at the Social/Sport level only if the home already carries it."
+   ],
+   [
+    "Get it in writing.",
+    "Ask the club's Membership Office to confirm which tier you can join, what approvals you need and when, and the current equity contribution, other fees and annual dues."
+   ]
+  ]
+ }
 }
