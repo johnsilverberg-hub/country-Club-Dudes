@@ -1035,7 +1035,11 @@ function feeGate(club, section = CLUBS) {
   <div class="wrap">
     <div class="fee-copy">
       <p class="eyebrow">Membership fees &amp; dues</p>
-${club.rangefinder ? `      <h2>Get the exact fees and dues for ${esc(club.rangefinder.short || club.name)}.</h2>
+${club.feeGate ? `      <h2>${esc(club.feeGate.head)}</h2>
+      <p class="intro">${esc(club.feeGate.intro)}</p>
+      <ul class="fee-list">
+${club.feeGate.list.map((x) => `        <li>${esc(x)}</li>`).join('\n')}
+      </ul>` : club.rangefinder ? `      <h2>Get the exact fees and dues for ${esc(club.rangefinder.short || club.name)}.</h2>
       <p class="intro">Our Rangefinder gives you an idea of what it takes to join ${esc(club.rangefinder.short || club.name)}. The full fee sheet gives you the rest: every membership category and any additional fees, confirmed with the club before we send it.</p>
       <ul class="fee-list">
         <li>Every membership category, side by side</li>
