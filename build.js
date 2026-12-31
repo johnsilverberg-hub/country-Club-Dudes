@@ -1142,7 +1142,7 @@ function beforeYouBuy(club) {
   return `<section class="band light" style="padding-top:0">
   <div class="wrap">
     <div class="buying-note buying-note-single" id="before-you-buy">
-      <div><p class="eyebrow">${esc(n.eyebrow)}</p><h3>${esc(n.head)}</h3>${n.body.map((p) => `<p>${link(p)}</p>`).join('')}</div>
+      <div><p class="eyebrow">${esc(n.eyebrow)}</p><h3>${esc(n.head)}</h3>${n.body.map((p) => `<p>${link(p)}</p>`).join('')}${(n.list || []).length ? `<ul>${n.list.map(([s, t]) => `<li><strong>${esc(s)}</strong> ${link(t)}</li>`).join('')}</ul>` : ''}</div>
     </div>
   </div>
 </section>
