@@ -1,6 +1,6 @@
 ---
 title: Wycliffe Golf & Country Club Membership: How It Works
-description: At Wycliffe Golf & Country Club in Wellington, owning a home comes with membership. What the three tiers include, the two renovated courses and more.
+description: At Wycliffe Golf & Country Club in Wellington, club membership is tied to owning a home. What the three tiers include, the two renovated courses and more.
 date: 2026-12-28
 author: The Country Club Dudes
 topic: Membership & costs
@@ -17,7 +17,7 @@ Wycliffe's own description of its model is that home ownership grants membership
 
 For a buyer, that means two things:
 
-- **The club comes with the address.** You're buying into the club and the community at the same time.
+- **Membership is tied to owning a home.** Don't assume the seller's membership transfers. Ask the club to confirm in writing what, if anything, transfers before you buy.
 - **Your neighbors are members too.** Wycliffe describes itself as a community of friends and neighbors, and it says what sets it apart is the community itself.
 
 Ask the club or your agent to confirm current membership requirements and application steps for the specific home you're considering.
@@ -89,7 +89,7 @@ Then pick the neighborhood. With 14 communities of condos, villas and single-fam
 
 Before you make an offer, ask:
 
-- Which membership tier comes with this home, and can it be changed later?
+- Which membership tier is this home eligible for, and can it be changed later?
 - What is due at closing for the club, and what is due every year?
 - Are there neighborhood HOA fees on top of club dues?
 - Are any club projects or assessments planned?
