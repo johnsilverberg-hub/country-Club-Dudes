@@ -1,26 +1,26 @@
 ---
 title: Equity vs. non-equity country clubs in Palm Beach County
-description: How equity and non-equity club memberships differ in Palm Beach County: who owns the club, what happens to your initiation fee when you leave, and what to ask.
+description: How equity and non-equity club memberships differ in Palm Beach County: who owns and runs the club, why equity no longer means money back, and what to ask.
 date: 2026-11-24
 author: The Country Club Dudes
 topic: Membership & costs
 clubs: woodfield, polo-club, pga-national, old-palm, stonebridge, boca-pointe, old-marsh
-updated: 2026-12-24
+updated: 2026-12-29
 ---
 
-When you buy into a Palm Beach County country club community, one of the first things to find out is whether the club runs on an equity or non-equity membership model. It decides who owns the club, who votes on big decisions, and whether any of your initiation fee comes back to you when you sell.
+When you buy into a Palm Beach County country club community, one of the first things to find out is whether the club runs on an equity or non-equity membership model. It decides who owns the club and who votes on big decisions. It usually doesn't decide whether you get money back: at most clubs today, the initiation fee and dues are gone once you pay them.
 
 Here's how the two models work, and the questions that tell you which one you're looking at.
 
 ## What is an equity country club?
 
-In an equity club, the members own the club together. Your membership is a share of that ownership, which is why equity clubs usually give members voting rights on things like the budget, capital projects and assessments ([Real-ativity](https://www.real-ativity.com/?p=734)).
+In an equity club, the members own the club together, and they run it. Members usually elect the board and vote on things like the budget, capital projects and assessments ([Real-ativity](https://www.real-ativity.com/?p=734)). Most private clubs in Palm Beach County are equity clubs.
 
-Equity clubs often return part of what you paid when you leave. How much, and when, is set by each club's documents. As one example, Woodfield Country Club in Boca Raton listed a full-member refund of 25% of the current standard equity price on the sale of the property, in its published schedule for November 1, 2024 through October 31, 2025 ([Woodfield equity and dues schedule, FY 2024–25](https://www.echofineproperties.com/wp-content/uploads/2017/06/Woodfield-Equity-and-Dues-FY-24-25-NEW-JOIN-FEES.pdf)). Terms change from year to year, so confirm the current schedule with the club.
+What "equity" doesn't mean anymore is an investment you cash out. Years ago, some clubs gave back part of what members paid when they sold. Today, at most clubs, the initiation fee and the dues are gone once you pay them. You're buying a say in how the club is run, not a share you get money back for. Some clubs do return a small equity bond or fee when you leave, but that's a minor, separate item.
 
 ## What is a non-equity country club?
 
-In a non-equity club, you're buying access, not ownership. The club is owned by a developer, an operator or another organization, and the owner makes the decisions ([Real-ativity](https://www.real-ativity.com/?p=734)). The initiation fee is generally the price of admission and stays with the club, although some non-equity clubs refund a portion ([Private Club Marketing](https://privateclubmarketing.com/how-country-club-initiation-fees-work-equity-non-equity-refundable-deposits/)). If the value of memberships rises, that typically goes to the club or its owner rather than to the departing member ([PrivateCommunities.com](https://www.privatecommunities.com/blog/equity-vs-non-equity-golf.htm)).
+In a non-equity club, you're buying access, not ownership. The club is owned by a developer, an operator or another organization, and the owner makes the decisions ([Real-ativity](https://www.real-ativity.com/?p=734)). The initiation fee is the price of admission and stays with the club ([Private Club Marketing](https://privateclubmarketing.com/how-country-club-initiation-fees-work-equity-non-equity-refundable-deposits/)). If the value of memberships rises, that goes to the club or its owner ([PrivateCommunities.com](https://www.privatecommunities.com/blog/equity-vs-non-equity-golf.htm)).
 
 ## How do the two compare?
 
@@ -28,7 +28,7 @@ In a non-equity club, you're buying access, not ownership. The club is owned by 
 |---|---|---|
 | Who owns the club | The members, together | A developer, operator or organization |
 | Voting on budgets and projects | Members usually vote | The owner decides |
-| Initiation fee when you leave | Part may be refunded, per the club's documents | Usually kept by the club; some refund a portion |
+| Initiation fee and dues | Gone once paid, at most clubs | Gone once paid |
 | Dues after you resign | Some clubs bill dues until your spot is filled | Usually end when you leave |
 
 The last row matters more than most buyers expect. At some equity clubs, a resigning member keeps paying dues until a new member takes the spot ([Real-ativity](https://www.real-ativity.com/?p=734)). Ask whether that applies, and how long the wait has been.
@@ -45,17 +45,17 @@ Here's how a few clubs on our list describe their own model. These come from eac
 
 Notice that "equity" doesn't tell you everything. At Stonebridge, the refundable part is a bond, not the whole initiation fee. That's why the next question matters.
 
-## Is "equity" always refundable?
+## Does an equity membership mean money back?
 
-No. The label alone doesn't tell you what comes back. Some clubs refund a certificate or equity portion on resale while the initiation portion is non-refundable, and some memberships are entirely non-refundable ([ActiveRain](https://activerain.com/blogsview/5947394/buying-into-a-south-florida-golf-community-2026-fees--memberships--and-what-to-verify)). Read the refund section of the membership documents, not just the brochure.
+Not anymore, at most clubs. Plan on the initiation fee and the dues being gone once you pay them. If a club does list something that comes back, like Stonebridge's bond, it's a small, separate item, so read the membership documents rather than the brochure ([ActiveRain](https://activerain.com/blogsview/5947394/buying-into-a-south-florida-golf-community-2026-fees--memberships--and-what-to-verify)).
 
 ## What this means for buyers
 
 The model shapes three things that a listing won't show you:
 
-- **Your real cost to join and leave.** A higher initiation fee with a partial refund and a lower fee with no refund can land in very different places over the time you own the home.
+- **Your real cost.** Count the initiation fee and every year of dues as money spent, not money parked. That's true at equity and non-equity clubs alike.
 - **Your say in the club.** At an equity club, members vote on assessments and capital projects. At a non-equity club, those decisions sit with the owner.
-- **Your exit.** Refund timing, transfer rules and dues-until-replaced policies all affect how and when you can sell.
+- **Your exit.** Transfer rules and dues-until-replaced policies affect how and when you can sell.
 
 Many Palm Beach County club communities also tie membership to the home. Whether membership is mandatory, bundled or optional is a separate question, and we cover it in [mandatory vs. optional club membership](/journal/mandatory-vs-optional-club-membership/). It's also question two on our [Front Nine](/journal/the-front-nine/).
 
@@ -63,7 +63,7 @@ Many Palm Beach County club communities also tie membership to the home. Whether
 
 1. Is the club equity or non-equity, and who owns it?
 2. What is the initiation or equity amount for the membership level I want, and for which year?
-3. What portion is refunded when I leave, and when is it paid?
+3. Is any part of what I pay returned when I sell, such as a small equity bond? (For the initiation fee and dues, expect no.)
 4. Do I owe dues after I resign, and until when?
 5. Do members vote on assessments and capital projects?
 
@@ -71,23 +71,22 @@ Many Palm Beach County club communities also tie membership to the home. Whether
 
 ### Do equity clubs cost more than non-equity clubs?
 
-Not necessarily. Costs vary club by club and year by year. Compare the full picture, including initiation, any refund, annual dues, food and beverage minimums and assessments, using each club's current published schedule.
+Not necessarily. Costs vary club by club and year by year. Compare the full picture, including initiation, annual dues, food and beverage minimums and assessments, using each club's current published schedule.
 
-### Can a club change its refund terms?
+### Can a club change its membership terms?
 
-Clubs can amend their governing documents, and Florida courts have heard disputes over changes to membership refund terms ([National Law Review](https://natlawreview.com/node/62121/printable/print)). Ask how refund terms are set and whether they've changed for existing members.
+Yes. Clubs can amend their governing documents, and Florida courts have heard disputes over changes to membership refund terms ([National Law Review](https://natlawreview.com/node/62121/printable/print)). That's one reason older promises of money back have largely gone away. Ask whether terms have changed recently for existing members.
 
 ### Is a non-equity club a worse deal?
 
-It's a different structure. Non-equity can mean a lower or simpler cost to join and no dues after you leave, in exchange for no ownership or vote. Which fits depends on how long you plan to stay and how much say you want in the club.
+It's a different structure. Non-equity can mean a lower or simpler cost to join and no dues after you leave, in exchange for no ownership or vote. Since neither model usually gives money back, the real choice is how much say you want. Which fits depends on how long you plan to stay and how much say you want in the club.
 
 ## Get the details for the clubs on your list
 
-Membership terms change, so the club's current documents are the final word. If you're comparing a few clubs, send us a [Club Match](/#match) and we'll pull the current structure, fees and refund terms for each one, along with what's for sale inside the gates.
+Membership terms change, so the club's current documents are the final word. If you're comparing a few clubs, send us a [Club Match](/#match) and we'll pull the current structure and fees for each one, along with what's for sale inside the gates.
 
 ## Sources
 
-- [Woodfield Country Club equity and dues schedule, November 1, 2024 – October 31, 2025](https://www.echofineproperties.com/wp-content/uploads/2017/06/Woodfield-Equity-and-Dues-FY-24-25-NEW-JOIN-FEES.pdf)
 - [Real-ativity: equity membership](https://www.real-ativity.com/?p=734)
 - [Private Club Marketing: how initiation fees work](https://privateclubmarketing.com/how-country-club-initiation-fees-work-equity-non-equity-refundable-deposits/)
 - [PrivateCommunities.com: equity vs. non-equity golf memberships](https://www.privatecommunities.com/blog/equity-vs-non-equity-golf.htm)
