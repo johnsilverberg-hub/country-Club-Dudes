@@ -13,14 +13,14 @@ Fees aren't on this page. They change every season, and several clubs started ne
 
 ## Boca Raton clubs with mandatory membership
 
-At these clubs, membership comes with buying a home. Rules can differ by neighborhood inside the gates, so always confirm for the exact home.
+At these clubs, club membership is required when you buy a home. Rules can differ by neighborhood inside the gates, so always confirm for the exact home.
 
 - **[Boca West Country Club](/clubs/boca-west/).** A member-owned equity club with four golf courses. Membership is required with most home purchases ([East Boca Raton Real Estate](https://sites.google.com/site/eastbocaratonrealestate/home/country-club-communities)).
 - **[St. Andrews Country Club](/clubs/st-andrews/).** A guard-gated equity club. You join when you buy a home there.
 - **[Broken Sound Club](/clubs/broken-sound/).** Homeowners must join. The club offers Sports, New Course and Old Course memberships, and the Old Course has a waiting list for new residents ([ListSellFL](https://listsellfl.com/blog/broken-sound-boca-raton/)).
 - **[The Polo Club](/clubs/polo-club/).** Membership is required to buy a home, with social membership as the baseline ([PR Newswire](https://prnewswire.com/news-releases/the-polo-club-of-boca-raton-introduces-unprecedented-new-10-year-golf--tennis-membership-option-300280913.html)).
 - **[Boca Grove](/clubs/boca-grove/).** Membership comes with buying a home.
-- **[Stonebridge Country Club](/clubs/stonebridge/).** Membership comes with the home. The club also takes non-resident associate members.
+- **[Stonebridge Country Club](/clubs/stonebridge/).** Club membership is required. The club also takes non-resident associate members.
 - **[Woodfield Country Club](/clubs/woodfield/).** A member-owned club where membership comes with living there ([East Boca Raton Real Estate](https://sites.google.com/site/eastbocaratonrealestate/home/boca-raton-communities/woodfield-country-club)).
 - **[Bocaire Country Club](/clubs/bocaire/).** A member-owned club of 236 homes. Membership is required for buyers.
 - **[Boca Woods Country Club](/clubs/boca-woods/).** Mandatory for new buyers, with golf as the standard membership. Homes bought before the rule changed may still carry a social or tennis membership.

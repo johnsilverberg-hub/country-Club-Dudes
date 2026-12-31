@@ -53,7 +53,7 @@ Ask whether the club is member-owned or developer-owned, how its reserves look, 
 
 ## Get the answers for a specific club
 
-Each of our [club guides](/clubs/) covers the basics: the courses, racquets, dining, and whether membership comes with the home. For anything that changes year to year, like fees, waitlists and planned projects, fill out the form on the club's page and we'll get you this year's answers.
+Each of our [club guides](/clubs/) covers the basics: the courses, racquets, dining, and whether club membership is required. For anything that changes year to year, like fees, waitlists and planned projects, fill out the form on the club's page and we'll get you this year's answers.
 
 ## FAQ
 

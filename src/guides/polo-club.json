@@ -1,5 +1,5 @@
 {
- "membership": "Comes with the home",
+ "membership": "Required",
  "stats": [
   [
    "36",
@@ -45,7 +45,7 @@
  ],
  "memberNotes": [
   [
-   "Membership comes with the home.",
+   "Club membership is required.",
    "Ask us which membership the home you like carries."
   ]
  ],

@@ -7,7 +7,7 @@ topic: Membership & costs
 clubs: boca-west, st-andrews, broken-sound
 ---
 
-Boca West Country Club membership comes with the home. If you buy in any of Boca West's 55 villages, you join the club. This article covers how Boca West membership works, which levels you can choose, and what happens between your offer and closing.
+Boca West Country Club membership is required. If you buy in any of Boca West's 55 villages, you apply for your own membership in the club. This article covers how Boca West membership works, which levels you can choose, and what happens between your offer and closing.
 
 We don't post Boca West's fees here, because the club resets them every year. Fill out the form on the [Boca West page](/clubs/boca-west/) and we'll send you the current fee sheet.
 

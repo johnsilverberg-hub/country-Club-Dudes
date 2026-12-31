@@ -899,7 +899,7 @@ function glanceSection(club) {
   // glanceCards [[name, bold line, sentence]] replace the membership card; glanceAfter is a note under the cards (links allowed).
   // A two-item card [name, sentence] shows the name as the bold line with no small label above it.
   const cards = (club.glanceCards || []).map((c) => (c.length === 2 ? ['', c[0], c[1]] : [esc(c[0]), c[1], c[2]]));
-  const facts = [...(cards.length ? cards : [[esc(club.membershipLabel || 'Membership with the home'), club.membership]]), ['Equity structure', club.equity], ['Details last verified', club.verified]].filter(([, v]) => v);
+  const facts = [...(cards.length ? cards : [[esc(club.membershipLabel || 'Club membership'), club.membership]]), ['Equity structure', club.equity], ['Details last verified', club.verified]].filter(([, v]) => v);
   const reel = club.reel ? `    <div class="reel-strip"${facts.length ? '' : ' style="margin-top:0"'}><div><p class="eyebrow" style="color:var(--gold)">Watch</p><h3 style="margin-top:8px">See ${esc(club.name)} through our camera</h3></div><a class="btn gold" href="${esc(club.reel)}" target="_blank" rel="noopener">Watch the reel</a></div>` : '';
   if (!facts.length && !reel) return '';
   return `<section class="band light">
