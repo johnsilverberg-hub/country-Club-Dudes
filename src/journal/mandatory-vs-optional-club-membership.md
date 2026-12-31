@@ -4,7 +4,7 @@ description: Some Palm Beach County club communities require membership with the
 date: 2026-11-24
 author: The Country Club Dudes
 topic: Membership & costs
-clubs: polo-club, royal-palm, pga-national, mirasol
+clubs: polo-club, royal-palm, pga-national, mirasol, frenchmans-reserve
 ---
 
 In Palm Beach County club communities, the first membership question isn't the price. It's whether you have to join at all. Some communities require club membership with the home, some bundle it into what you pay as an owner, and others leave it up to you.
@@ -13,13 +13,13 @@ This one fact changes the full cost of the home, who your neighbors at the club 
 
 ## What does mandatory club membership mean?
 
-In a mandatory-membership community, joining the club is a condition of owning a home there, whether or not you plan to use the amenities ([55places](https://www.55places.com/blog/golf-membership-included-in-hoa-fees)). The membership effectively runs with the home ([Million Luxury](https://www.millionluxury.com/news/mandatory-vs-optional-club-memberships-south-florida-luxury-buyers-guide)), so every owner is a member and pays the club's fees.
+In a mandatory-membership community, joining the club is a condition of owning a home there, whether or not you plan to use the amenities ([55places](https://www.55places.com/blog/golf-membership-included-in-hoa-fees)). Every owner pays the club's fees, but that doesn't mean the seller's membership automatically passes to the next owner.
 
 ## What is a bundled golf community?
 
 "Bundled" is the term you'll hear most for golf. In a bundled golf community, the golf membership comes with the home purchase, making every homeowner a member of the club ([PrivateCommunities.com](https://www.privatecommunities.com/blog/what-is-a-bundled-golf-community.htm)). Some bundled communities cover the course through the HOA dues; others bill a required membership separately, so non-golfers still pay for golf ([55places](https://www.55places.com/blog/golf-membership-included-in-hoa-fees)).
 
-Some communities mix the two. At Mirasol in Palm Beach Gardens, for example, selected homes include a bundled or mandatory golf membership ([Roger Plevin](https://rogerplevin.com/blog/choosing-the-right-palm-beach-gardens-golf-community)). That's why it's worth asking about the specific home, not just the community.
+A club can require membership without requiring every owner to join at the golf level. Ask which membership category goes with the specific home, not just whether membership is mandatory.
 
 ## What does optional membership mean?
 
@@ -47,6 +47,20 @@ Membership is one line of several. Club communities can also carry neighborhood 
 - **For resale,** a mandatory membership means every future buyer has to join too. Factor that into how you think about selling.
 
 Whether the club is equity or non-equity is a separate question; see [equity vs. non-equity country clubs](/journal/equity-vs-non-equity-country-clubs/).
+
+### Resale membership at Mirasol and Frenchman's Reserve
+
+Both Palm Beach Gardens clubs require membership, but they handle resales differently. At The Country Club at Mirasol, the approved buyer purchases the seller's membership at closing. At Frenchman's Reserve, the buyer joins the club separately; the seller can't transfer the membership directly to the buyer.
+
+| Check | Mirasol | Frenchman's Reserve |
+| --- | --- | --- |
+| What you buy | You buy the seller's membership at closing. See [Mirasol's resale paperwork](https://www.mirasolmembers.com/files/Estoppel%20Explanation%202024.pdf). | You pay an equity contribution to join. The seller can [transfer membership only to the club](https://www.frenchmansreservecc.com/public/membership/membership-faqs). |
+| Approval | Mirasol Club & Association must approve you before you take title. | Ask the [Membership Office](https://www.frenchmansreservecc.com/public/membership/becoming-a-member) who approves buyers under the current Membership Plan. |
+| Home's tier | Confirm [Golf, Sports or Social](https://mirasolcc.com/membership/). Golf is available only with a home that already carries Golf. | Confirm Full Golf Equity or Social/Sport Equity. Social/Sport is available only with a home that already carries it. |
+
+Before you make an offer, ask the club for its current membership terms and written confirmation of the home's category, how you join, what approval you need, and what you'll pay in fees and dues. Don't rely on a listing that says "transferable" without that confirmation.
+
+Start your search with our [Mirasol homes for sale](/clubs/mirasol/#listings) and [Frenchman's Reserve homes for sale](/clubs/frenchmans-reserve/#listings).
 
 ## Questions to ask before you make an offer
 
