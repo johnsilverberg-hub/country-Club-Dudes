@@ -1189,9 +1189,9 @@ function faqSection(club, cta = ['#fees', 'Get the fees and dues']) {
   <div class="wrap split">
     <div class="split-intro">
       <p class="eyebrow">FAQ</p>
-      <h2>${esc(club.name)} questions, answered</h2>
+      <h2>${esc(club.faqHead || `${club.name} questions, answered`)}</h2>
       <hr class="rule">
-      <div class="cta-row"><a class="btn solid sm" href="${cta[0]}">${cta[1]}</a></div>
+${club.faqNote ? `      ${faqHtml(club.faqNote)}\n` : ''}      <div class="cta-row"><a class="btn solid sm" href="${cta[0]}">${cta[1]}</a></div>
     </div>
     <div class="faq">
 ${faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary>${faqRich(a) ? faqHtml(a) : `<p>${esc(a)}</p>`}</details>`).join('\n')}
