@@ -903,7 +903,7 @@ function glanceSection(club) {
   <div class="wrap">
 ${facts.length ? `    <div class="sec-head">
       <div><p class="eyebrow">The first two holes</p><h2 style="margin-top:12px">Membership at a glance</h2></div>
-      <p>Membership terms change, so confirm current details with us or the club before you buy.</p>
+      <p>${esc(club.glanceNote || 'Membership terms change, so confirm current details with us or the club before you buy.').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}" target="_blank" rel="noopener">${a}</a>`)}</p>
     </div>
     <div class="glance" style="grid-template-columns:repeat(${facts.length},minmax(0,1fr))">
 ${facts.map(([k, v]) => `      <div><span class="eyebrow">${k}</span><strong>${esc(v)}</strong></div>`).join('\n')}

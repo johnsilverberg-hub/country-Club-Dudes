@@ -1,5 +1,7 @@
 {
- "membership": "Comes with the home",
+ "membershipLabel": "Club membership",
+ "membership": "Equity membership required",
+ "glanceNote": "Buying a home in BallenIsles requires an equity membership at [BallenIsles Country Club](https://www.ballenisles.org/membership). Don't assume the seller's golf membership comes with the sale.",
  "stats": [
   [
    "54",
@@ -51,8 +53,28 @@
  ],
  "memberNotes": [
   [
-   "Membership comes with the home.",
-   "Ask us which membership the home you like carries."
+   "Full Golf",
+   "Year-round golf, with tee times you can book seven days ahead."
+  ],
+  [
+   "Sports",
+   "Golf tee times any time from May through October and after noon from November through April."
+  ],
+  [
+   "Racquets",
+   "Tennis and pickleball, plus access to dining, fitness and the pool."
+  ],
+  [
+   "Social/Fitness",
+   "Dining, club events, fitness and pool access. The club lists this tier as limited."
+  ],
+  [
+   "What to confirm for the home you like",
+   "Before you make an offer, ask the club to confirm in writing which tiers you can join at that address and whether Full Golf is available at closing. If not, ask about any waitlist or upgrade process and how long it could take. Confirm when to apply, when you need approval and when your playing privileges would start."
+  ],
+  [
+   "What you'll pay",
+   "Get the current equity contribution, any initiation fees, dues and assessments in writing. Ask what's due at closing."
   ]
  ],
  "homes": {
