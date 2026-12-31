@@ -1194,7 +1194,12 @@ function linkNames(paras, selfSlug, seen = new Set()) {
     let h = esc(text);
     const slots = [];
     for (const [name, href, s] of LINKABLE()) {
-      if (s === selfSlug || seen.has(s)) continue;
+      if (s === selfSlug || seen.has(s)) {
+        // Hide later mentions of this name as plain text, so a shorter name inside it ("Lotus" in
+        // "Lotus Edge") doesn't get linked to the wrong page.
+        h = h.split(esc(name)).join(`\u0000${slots.push(esc(name)) - 1}\u0000`);
+        continue;
+      }
       const i = h.indexOf(esc(name));
       if (i === -1) continue;
       seen.add(s);
