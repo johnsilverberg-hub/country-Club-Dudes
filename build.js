@@ -1463,6 +1463,46 @@ function beachIndex() {
     description: `${n} oceanfront condo buildings from Deerfield Beach to Jupiter Island, town by town, with live listings for each building.`,
     body: `
 ${pageHero('Beach condos', 'Deerfield Beach to Jupiter Island', `${n} oceanfront condo buildings, town by town from south to north. Pick a building to see what's for sale in it right now.`)}
+<section class="band light" aria-labelledby="beach-access-heading">
+  <div class="wrap">
+    <div class="town-group">
+      <h2 id="beach-access-heading">Beach access by building</h2>
+      <div class="sec-head">
+        <p>See which condo buildings sit directly on the sand and which have beach access across the road, from south to north.</p>
+      </div>
+      <table class="card-table" aria-labelledby="beach-access-heading">
+        <thead><tr><th scope="col">No.</th><th scope="col">Town / Building</th><th scope="col">Beach access</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="n">1</td>
+            <td class="q"><span class="eyebrow">Deerfield Beach</span><br><a class="text-link" href="https://www.countryclubdudes.com/beach/tiara-east/">Tiara East</a><br><span class="listing-addr">333 NE 21st Ave</span><br><a class="text-link listing-addr" href="https://homes.countryclubdudes.com/idx/results/listings?pt=sfr&amp;zipcode%5B%5D=33441&amp;aw_address%5B%5D=333+NE+21st" target="_blank" rel="noopener" aria-label="See units for sale in Tiara East">See units for sale →</a></td>
+            <td class="why"><strong>Across the road with beach access</strong><br>The beach clubhouse, not the residences, is on the sand.</td>
+          </tr>
+          <tr>
+            <td class="n">2</td>
+            <td class="q"><span class="eyebrow">Deerfield Beach</span><br><a class="text-link" href="https://www.countryclubdudes.com/beach/orchid-beach/">Orchid Beach</a><br><span class="listing-addr">701 SE 21st Ave</span><br><a class="text-link listing-addr" href="https://homes.countryclubdudes.com/idx/results/listings?pt=sfr&amp;zipcode%5B%5D=33441&amp;aw_address%5B%5D=701+SE+21st" target="_blank" rel="noopener" aria-label="See units for sale in Orchid Beach">See units for sale →</a></td>
+            <td class="why"><strong>Across the road with beach access</strong></td>
+          </tr>
+          <tr>
+            <td class="n">3</td>
+            <td class="q"><span class="eyebrow">Juno Beach</span><br><a class="text-link" href="https://www.countryclubdudes.com/beach/beachfront-at-juno-beach/">Beachfront at Juno Beach</a><br><span class="listing-addr">530 Ocean Dr</span><br><a class="text-link listing-addr" href="https://homes.countryclubdudes.com/idx/results/listings?pt=sfr&amp;zipcode%5B%5D=33408&amp;aw_address%5B%5D=530+Ocean+D" target="_blank" rel="noopener" aria-label="See units for sale in Beachfront at Juno Beach">See units for sale →</a></td>
+            <td class="why"><strong>Directly on the sand</strong></td>
+          </tr>
+          <tr>
+            <td class="n">4</td>
+            <td class="q"><span class="eyebrow">Jupiter</span><br><a class="text-link" href="https://www.countryclubdudes.com/beach/ocean-trail/">Ocean Trail</a><br><span class="listing-addr">100, 200, 300 and 400 Ocean Trail Way</span><br><a class="text-link listing-addr" href="https://homes.countryclubdudes.com/idx/results/listings?pt=sfr&amp;zipcode%5B%5D=33477&amp;aw_address%5B%5D=100+Ocean+Trail&amp;aw_address%5B%5D=200+Ocean+Trail&amp;aw_address%5B%5D=300+Ocean+Trail&amp;aw_address%5B%5D=400+Ocean+Trail" target="_blank" rel="noopener" aria-label="See units for sale in Ocean Trail">See units for sale →</a></td>
+            <td class="why"><strong>Directly on the sand</strong><br>No road to cross to reach the beach.</td>
+          </tr>
+          <tr>
+            <td class="n">5</td>
+            <td class="q"><span class="eyebrow">Jupiter Island</span><br><a class="text-link" href="https://www.countryclubdudes.com/beach/passages-of-jupiter-island/">Passages of Jupiter Island</a><br><span class="listing-addr">19750 S Beach Rd</span><br><a class="text-link listing-addr" href="https://homes.countryclubdudes.com/idx/results/listings?pt=sfr&amp;zipcode%5B%5D=33469&amp;aw_address%5B%5D=19750+S+Beach&amp;aw_address%5B%5D=19750+Beach" target="_blank" rel="noopener" aria-label="See units for sale in Passages of Jupiter Island">See units for sale →</a></td>
+            <td class="why"><strong>Directly on the sand</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
 <section class="band light">
   <div class="wrap">
     ${searchNav('beach')}
