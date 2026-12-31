@@ -1557,6 +1557,10 @@ function townPage(t) {
   const guide = fs.existsSync(gf) ? JSON.parse(fs.readFileSync(gf, 'utf8')) : null;
   const cityId = ((SEARCH.heroSearch || {}).cityIds || {})[t.name];
   const all = cityId ? idxUrl([['city[]', cityId]]) : '';
+  // Optional raw HTML section placed after the club list band, before the town guide intro:
+  // src/guides/towns/<town slug>.compare.html (used word for word).
+  const cf = path.join(GUIDES_DIR, 'towns', `${t.slug}.compare.html`);
+  const compare = fs.existsSync(cf) ? fs.readFileSync(cf, 'utf8').trim() : '';
   const n = t.clubs.length;
   const intro = `${n ? `${n} country club${n === 1 ? '' : 's'}` : ''}${n && t.communities.length ? ' and ' : ''}${t.communities.length ? `${t.communities.length} communit${t.communities.length === 1 ? 'y' : 'ies'} without a club` : ''} in ${t.name}, with live listings and what membership costs.`;
   return layout({
@@ -1580,7 +1584,7 @@ ${all ? `    <div class="cta-row" style="margin-bottom:32px"><a class="btn solid
 ` : ''}    <p><a class="text-link" href="/clubs/">See clubs in every town →</a></p>
   </div>
 </section>
-${guide && guide.intro ? `<section class="band sand">
+${compare ? `${compare}\n` : ''}${guide && guide.intro ? `<section class="band sand">
   <div class="wrap split">
     <div class="split-intro"><p class="eyebrow">${esc(t.name)} guide</p><h2>${esc(guide.intro.head)}</h2><hr class="rule"></div>
     <div>${linkNames(guide.intro.body).map((p) => `<p>${p}</p>`).join('')}</div>
