@@ -1,5 +1,6 @@
 {
- "membership": "Required with the home",
+ "membershipLabel": "Club membership",
+ "membership": "Mandatory for homeowners",
  "equity": "Equity club",
  "stats": [
   [
@@ -37,8 +38,8 @@
  },
  "memberNotes": [
   [
-   "Membership comes with the home.",
-   "Listings describe it as a mandatory equity membership."
+   "Equity membership is mandatory.",
+   "You pay an equity fee when you buy."
   ],
   [
    "It's residents-only.",
@@ -59,7 +60,7 @@
  "faq": [
   [
    "Is membership mandatory at Frenchman's Creek?",
-   "Listings describe it as a mandatory equity membership for homeowners. We'll confirm the current terms."
+   "Yes. Equity club membership is mandatory for homeowners at Frenchman's Creek."
   ],
   [
    "How many golf courses does Frenchman's Creek have?",
@@ -75,7 +76,7 @@
   ],
   [
    "What are the membership fees and dues at Frenchman's Creek?",
-   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current membership fees and dues schedule."
+   "When you buy a home at Frenchman's Creek, you pay an equity fee that includes a contribution to the Capital Reserve Fund. Each year, you pay club dues and property owners' association (POA) maintenance fees. Fill out the form on this page and we'll send you the current membership fees and dues schedule."
   ]
  ],
  "sources": [
