@@ -1,4 +1,23 @@
 {
+ "glanceNote": "Buying a home at Ibis generally requires purchasing a club membership. The seller's membership and golf tier don't automatically transfer with the home.",
+ "glanceCards": [
+  [
+   "Premier Golf",
+   "No greens fees",
+   "Advance tee-time booking and tournament priority."
+  ],
+  [
+   "Signature Golf",
+   "Greens fees per round",
+   "Access to all three courses and the practice facilities."
+  ],
+  [
+   "Tennis",
+   "Racquet access",
+   "Tennis and pickleball. No regular golf access."
+  ]
+ ],
+ "glanceAfter": "Before you make an offer, ask [The Club at Ibis](https://www.clubatibis.com/membership) which golf tiers are available for that home. Get the current joining fee, dues and any per-round charges in writing.",
  "membership": "Required with the home",
  "stats": [
   [
@@ -35,8 +54,8 @@
  },
  "memberNotes": [
   [
-   "Membership is mandatory.",
-   "Every home comes with a club membership."
+   "Club membership is generally required.",
+   "Don't assume the seller's membership or golf tier comes with the home."
   ],
   [
    "There are three membership types.",
@@ -67,7 +86,15 @@
  "faq": [
   [
    "Is membership mandatory at Ibis?",
-   "Yes. Ibis is a mandatory membership community."
+   "Yes. In a typical home purchase at Ibis, the buyer is required to purchase a membership at The Club at Ibis."
+  ],
+  [
+   "Does the seller's golf membership transfer at Ibis?",
+   "No, not automatically. Before you make an offer, ask The Club at Ibis which golf tiers are available for the home you're considering and confirm the current joining fee, dues and any per-round charges."
+  ],
+  [
+   "Which memberships at Ibis include golf?",
+   "At The Club at Ibis, Premier Golf has no greens fees. Signature Golf gives you access to all three courses, with greens fees charged per round. The Tennis tier includes tennis and pickleball, not regular golf access."
   ],
   [
    "How many golf courses does Ibis have?",

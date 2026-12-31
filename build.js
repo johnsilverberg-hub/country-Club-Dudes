@@ -896,7 +896,9 @@ function heroListingsBtn(c, cls = 'gold') {
 // Membership at a glance: only the facts that are filled in. Hidden entirely when there are none
 // (the reel strip still shows on its own).
 function glanceSection(club) {
-  const facts = [[esc(club.membershipLabel || 'Membership with the home'), club.membership], ['Equity structure', club.equity], ['Details last verified', club.verified]].filter(([, v]) => v);
+  // glanceCards [[name, bold line, sentence]] replace the membership card; glanceAfter is a note under the cards (links allowed).
+  const cards = (club.glanceCards || []).map(([k, v, t]) => [esc(k), v, t]);
+  const facts = [...(cards.length ? cards : [[esc(club.membershipLabel || 'Membership with the home'), club.membership]]), ['Equity structure', club.equity], ['Details last verified', club.verified]].filter(([, v]) => v);
   const reel = club.reel ? `    <div class="reel-strip"${facts.length ? '' : ' style="margin-top:0"'}><div><p class="eyebrow" style="color:var(--gold)">Watch</p><h3 style="margin-top:8px">See ${esc(club.name)} through our camera</h3></div><a class="btn gold" href="${esc(club.reel)}" target="_blank" rel="noopener">Watch the reel</a></div>` : '';
   if (!facts.length && !reel) return '';
   return `<section class="band light">
@@ -905,10 +907,10 @@ ${facts.length ? `    <div class="sec-head">
       <div><p class="eyebrow">The first two holes</p><h2 style="margin-top:12px">Membership at a glance</h2></div>
       <p>${esc(club.glanceNote || 'Membership terms change, so confirm current details with us or the club before you buy.').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}" target="_blank" rel="noopener">${a}</a>`)}</p>
     </div>
-    <div class="glance" style="grid-template-columns:repeat(${facts.length},minmax(0,1fr))">
-${facts.map(([k, v]) => `      <div><span class="eyebrow">${k}</span><strong>${esc(v)}</strong></div>`).join('\n')}
+    <div class="glance${cards.length ? ' cards' : ''}" style="grid-template-columns:repeat(${facts.length},minmax(0,1fr))">
+${facts.map(([k, v, t]) => `      <div><span class="eyebrow">${k}</span><strong>${esc(v)}</strong>${t ? `<p>${esc(t)}</p>` : ''}</div>`).join('\n')}
     </div>
-` : ''}${reel}
+${club.glanceAfter ? `    <div class="glance-note">${faqHtml(club.glanceAfter)}</div>\n` : ''}` : ''}${reel}
   </div>
 </section>
 `;
