@@ -1135,6 +1135,16 @@ ${club.memberNotes.map(([b, t]) => `      <li><strong>${esc(b)}</strong> ${esc(t
 `;
 }
 
+function buyingNote(club) {
+  const n = club.buyingNote;
+  if (!n) return '';
+  return `    <div class="buying-note" id="buying-membership">
+      <div><p class="eyebrow">${esc(n.eyebrow || 'Membership on a resale')}</p><h3>${esc(n.head)}</h3>${n.body.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
+      <div><p class="buying-note-label">Get these from the club in writing before you make an offer</p><ul>${n.checks.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>${n.link ? `<p class="small"><a href="${esc(n.link[1])}">${esc(n.link[0])}</a></p>` : ''}</div>
+    </div>
+`;
+}
+
 function homesIntro(club) {
   const h = club.homes;
   if (!h) return '';
@@ -1255,7 +1265,7 @@ ${tagRow(club)}
 ${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, (DUDE_CAPTIONS[club.slug] || `John Silverberg and Shawn Miller at ${club.name}`).replace('{club}', club.name), esc((DUDE_CAPTIONS[club.slug] || 'John and Shawn at {club}.').replace('{club}', club.name)))}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}
 <section class="band sand">
   <div class="wrap">
-${homesIntro(club)}    ${listings}
+${homesIntro(club)}${buyingNote(club)}    ${listings}
   </div>
 </section>
 ${locationSection(club)}${faqSection(club)}

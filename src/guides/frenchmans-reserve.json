@@ -44,8 +44,8 @@
  ],
  "memberNotes": [
   [
-   "Membership comes with the home.",
-   "Every homeowner joins the club. Ask us which category fits you."
+   "Membership is required with the home.",
+   "On a resale you join the club yourself; the seller's membership doesn't pass to you. Ask us which category fits you."
   ]
  ],
  "homes": {
@@ -68,7 +68,7 @@
   ],
   [
    "Is membership mandatory at Frenchman's Reserve?",
-   "Yes. Club membership comes with the home."
+   "Yes. Membership is required with the home. On a resale, the seller can transfer the membership only to the club, so you join separately with an equity contribution."
   ],
   [
    "Does Frenchman's Reserve have pickleball?",
@@ -83,5 +83,21 @@
   "https://www.homes.com/palm-beach-gardens-fl/frenchmans-reserve-neighborhood",
   "https://jobs.rspa.net/company/1193/frenchmans-reserve-cc/"
  ],
- "seoDescription": "Frenchman's Reserve homes for sale in Palm Beach Gardens, FL. An Arnold Palmer course, a 45,000 sq ft clubhouse and a spa. Get fees and dues."
+ "seoDescription": "Frenchman's Reserve homes for sale in Palm Beach Gardens, FL. An Arnold Palmer course, a 45,000 sq ft clubhouse and a spa. Get fees and dues.",
+ "buyingNote": {
+  "head": "Buying a resale: you join the club yourself",
+  "body": [
+   "Membership at Frenchman's Reserve is required with the home, but it doesn't pass from seller to buyer. The seller can transfer the membership only to the club, and you join separately by paying an equity contribution.",
+   "Each home carries Full Golf Equity or Social/Sport Equity. Social/Sport is available only with a home that already carries it, so confirm the home's category before you make an offer. Don't rely on a listing that says \"transferable\" alone."
+  ],
+  "checks": [
+   "The home's membership category: Full Golf Equity or Social/Sport Equity.",
+   "Who approves buyers under the current Membership Plan (ask the Membership Office).",
+   "The club's current membership terms, and what you'll pay to join and in fees and dues."
+  ],
+  "link": [
+   "How resale membership works at Mirasol and Frenchman's Reserve",
+   "/journal/mandatory-vs-optional-club-membership/#resale-membership-at-mirasol-and-frenchman-s-reserve"
+  ]
+ }
 }
