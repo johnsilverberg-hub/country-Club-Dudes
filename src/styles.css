@@ -581,4 +581,6 @@ footer .faces{margin:4px 0 10px}
 .buying-note-label{font-weight:600;color:var(--ink)!important}
 .buying-note ul{margin:0 0 14px;padding-left:20px}
 .buying-note li{font-size:17px;line-height:1.55;color:var(--muted);margin-bottom:8px}
+.buying-note-single{grid-template-columns:1fr;max-width:860px;margin:0}
+.buying-note a{color:var(--ink);text-decoration:underline}
 @media (max-width:800px){.buying-note{grid-template-columns:1fr;gap:20px;padding:26px 22px}}

@@ -1,5 +1,5 @@
 {
- "membership": "Required with the home",
+ "membership": "Required with ownership",
  "stats": [
   [
    "36",
@@ -48,8 +48,8 @@
  ],
  "memberNotes": [
   [
-   "Membership is required with the home.",
-   "On a resale, the approved buyer buys the seller's membership at closing. Ask us which category the home you like carries."
+   "Club membership is required.",
+   "Ask us which membership the home you like carries."
   ],
   [
    "Both courses have work planned.",
@@ -80,7 +80,7 @@
   ],
   [
    "Can I buy a Mirasol home with golf membership?",
-   "Yes, if the home already carries Golf. Golf is available only with a home that carries it, and on a resale you buy the seller's membership at closing after Mirasol Club & Association approves you. Ask the club to confirm the home's category in writing."
+   "Yes, if the home already carries one. Club membership is required, and you can buy a Golf membership only if the home already carries one. Mirasol Club & Association must approve your membership application before you take title, and on a typical resale you buy the seller's membership at closing. Get the details in writing from the club's Membership Office."
   ],
   [
    "Are the Mirasol courses being renovated?",
@@ -98,20 +98,15 @@
   "https://mirasolcc.com/masterplan/"
  ],
  "seoDescription": "Mirasol homes for sale in Palm Beach Gardens, FL. Fazio and Arthur Hills golf, 15 Har-Tru courts and indoor pickleball. Get the fees and dues.",
- "buyingNote": {
-  "head": "Buying a Mirasol home with Golf membership",
+ "membershipLabel": "Club membership",
+ "beforeYouBuy": {
+  "eyebrow": "Before you buy",
+  "head": "Golf membership on resale",
   "body": [
-   "Membership at The Country Club at Mirasol is required with the home. On a resale, you buy the seller's membership at closing, and Mirasol Club & Association must approve you before you take title.",
-   "Each home carries a Golf, Sports or Social membership. Golf is available only with a home that already carries Golf, so if you want to play, confirm the home's category before you make an offer. Don't rely on a listing that says \"transferable\" or \"golf\" alone."
-  ],
-  "checks": [
-   "The home's membership category: Golf, Sports or Social.",
-   "What approval you need from Mirasol Club & Association before closing.",
-   "The club's current membership terms, and what you'll pay in fees and dues for that category."
-  ],
-  "link": [
-   "How resale membership works at Mirasol and Frenchman's Reserve",
-   "/journal/mandatory-vs-optional-club-membership/#resale-membership-at-mirasol-and-frenchman-s-reserve"
+   "At The Country Club at Mirasol in Palm Beach Gardens, club membership is required. You can buy a Golf membership only if the home already carries one.",
+   "Mirasol Club & Association must approve your membership application before you take title. On a typical resale, you buy the seller's membership at closing.",
+   "Before you make an offer, get the details in writing from the club's Membership Office. Confirm the home's category (Golf, Sports or Social), which membership you can buy at closing, the approval steps and timing, and the current fees and dues.",
+   "See our guide to [mandatory vs. optional club membership](/journal/mandatory-vs-optional-club-membership/) for more on how resale membership works."
   ]
  }
 }
