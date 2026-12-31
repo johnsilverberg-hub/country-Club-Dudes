@@ -1131,7 +1131,7 @@ function membershipSection(club) {
       <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
 ${membershipReads()}    </div>
     <ul class="notes">
-${club.memberNotes.map(([b, t]) => `      <li><strong>${esc(b)}</strong> ${esc(t)}</li>`).join('\n')}
+${club.memberNotes.map(([b, t]) => `      <li><strong>${esc(b)}</strong> ${esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</li>`).join('\n')}
     </ul>
   </div>
 </section>
