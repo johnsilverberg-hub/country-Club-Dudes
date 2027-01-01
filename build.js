@@ -827,7 +827,7 @@ ${byTown(clubs).map(([town, list]) => `    <div class="town-group"><h2>${townHre
 
 // Club scorecard rows. Fill in per club with an optional "scorecard" object in clubs.json,
 // e.g. "scorecard": {"Golf": "Two 18-hole courses", "Dining": "..."}
-const AMENITIES = ['Golf', 'Racquets', 'Fitness & spa', 'Pools', 'Dining', 'Boating & marina', "Kids' programs", 'Social & events', 'Security & gates'];
+const AMENITIES = ['Golf', 'Racquets', 'Fitness & spa', 'Pools', 'Dining', 'Boating & marina', "Kids' programs", 'Social & events', 'Security & gates', 'Location'];
 
 // Listings for one club or community. Three sources, in order:
 //  1. src/listings/<slug>.json, written at build time from the IDX Broker API (see DESIGN-HANDOFF.md).
@@ -935,7 +935,7 @@ function scorecardSection(club) {
       <thead><tr><th scope="col">Hole</th><th scope="col">Amenity</th><th scope="col">What's here</th></tr></thead>
       <tbody>
 ${rows.map((a, i) => `        <tr><td class="n">${i + 1}</td><td class="q">${a}</td><td class="why">${esc(sc[a])}</td></tr>`).join('\n')}
-        <tr><td class="n">${rows.length + 1}</td><td class="q">The bottom line</td><td class="why">${esc(club.blurb)}</td></tr>
+        <tr><td class="n">${rows.length + 1}</td><td class="q">The bottom line</td><td class="why">${esc(club.bottomLine || club.blurb)}</td></tr>
       </tbody>
     </table>
   </div>

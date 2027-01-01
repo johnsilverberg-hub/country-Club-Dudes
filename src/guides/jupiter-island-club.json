@@ -16,7 +16,7 @@
  "scorecard": {
   "Golf": "18-hole William Diddel course",
   "Racquets": "Tennis courts",
-  "Security & gates": "Private island town"
+  "Location": "Jupiter Island, Martin County"
  },
  "courses": [
   {
@@ -27,8 +27,8 @@
  ],
  "memberNotes": [
   [
-   "Membership is by invitation.",
-   "Buying a home on the island doesn't come with membership."
+   "Buying on Jupiter Island doesn't include a transferable club membership.",
+   "Before you make an offer, ask the club in writing whether a current member must invite or sponsor you, what approval is required, and what golf access you'd have as a member or a guest."
   ]
  ],
  "homes": {
@@ -66,5 +66,13 @@
   "https://www.golflink.com/golf-courses/fl/hobe-sound/jupiter-island-club",
   "https://archive.lib.msu.edu/tic/flgre/article/1984spr50.pdf"
  ],
- "seoDescription": "Jupiter Island Club and Jupiter Island estate homes. An invitation-only club with a William Diddel course between ocean and Intracoastal."
+ "seoDescription": "Jupiter Island Club and Jupiter Island estate homes. An invitation-only club with a William Diddel course between ocean and Intracoastal.",
+ "lede": "Jupiter Island Club is a private, invitation-only club with a William Diddel golf course and tennis. Buying a home on Jupiter Island doesn't include club membership or golf access.",
+ "bottomLine": "Club membership and golf access are separate from buying a home on Jupiter Island.",
+ "listingsEyebrow": "Listings",
+ "listingsHead": "Jupiter Island homes for sale",
+ "listingsNote": "These are island properties. Buying one doesn't include Jupiter Island Club membership or golf access.",
+ "listingsPending": [
+  "Live home listings for Jupiter Island are coming soon."
+ ]
 }
