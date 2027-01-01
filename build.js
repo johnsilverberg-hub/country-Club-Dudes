@@ -838,7 +838,7 @@ const AMENITIES = ['Golf', 'Racquets', 'Fitness & spa', 'Pools', 'Dining', 'Boat
 //  2. "idx" on the club: an IDX Broker widget embed, shown as-is.
 //  3. Neither: a "coming soon" panel with the Club Match form.
 function listingsBlock(c) {
-  const head = (count) => `<div class="sec-head"><div><p class="eyebrow">For sale now${count ? ` · ${count} home${count === 1 ? '' : 's'}` : ''}</p><h2 style="margin-top:12px">Homes for sale inside the gates</h2></div>
+  const head = (count) => `<div class="sec-head"><div><p class="eyebrow">${c.listingsEyebrow ? esc(c.listingsEyebrow) : `For sale now${count ? ` · ${count} home${count === 1 ? '' : 's'}` : ''}`}</p><h2 style="margin-top:12px">${esc(c.listingsHead || 'Homes for sale inside the gates')}</h2></div>
       <p>${esc(c.listingsNote || 'See one you like? Ask us about it before you book a showing.')}</p></div>`;
   const file = path.join(SRC, 'listings', `${c.slug}.json`);
   if (fs.existsSync(file)) {
@@ -878,8 +878,8 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
       </div>`;
   return `${head(0)}
     <div class="listings" id="listings">
-        <p class="pending">Live listings for ${esc(c.name)} are coming soon.</p>
-        <p>Want to see what's for sale here today? Send a Club Match below and John will send you every active listing.</p>
+        <p class="pending">${esc((c.listingsPending || [])[0] || `Live listings for ${c.name} are coming soon.`)}</p>
+        <p>${esc((c.listingsPending || [])[1] || "Want to see what's for sale here today? Send a Club Match below and John will send you every active listing.")}</p>
         <a class="btn solid" href="#match">Send me the listings</a>
       </div>`;
 }
