@@ -1006,6 +1006,23 @@ function clubFaq(club) {
 }
 function rangefinder(club) {
   const r = club.rangefinder;
+  const b = club.clubBox;
+  if (!r && b) return `<div class="rf-band">
+  <div class="wrap">
+    <div class="rf club-box">
+      <div class="rf-scope">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="#BC9C22" stroke-width="4"/><circle cx="60" cy="60" r="32" fill="none" stroke="rgba(253,251,245,.35)" stroke-width="2"/><path d="M60 2v36M60 82v36M2 60h36M82 60h36" stroke="#BC9C22" stroke-width="4"/><circle cx="60" cy="60" r="12" fill="#FDFBF5"/></svg>
+        <div><p class="rf-name">${esc(b.name || 'Club membership')}</p><p class="rf-tag">${esc(b.tag)}</p></div>
+      </div>
+${(b.tiers || []).map(([k, v]) => `      <div class="rf-num"><p class="rf-lbl">${esc(k)}</p><p class="rf-val">${esc(v)}</p></div>`).join('\n')}
+      <div class="rf-note">
+        <p class="rf-fine">${esc(b.note)}</p>
+        <a class="rf-jump" href="#fees">${esc(b.link || 'Request current fees and dues ↓')}</a>
+      </div>
+    </div>
+  </div>
+</div>
+`;
   if (!r) return '';
   const { asOf, stale } = rfState(club);
   const name = esc(r.short || club.name);

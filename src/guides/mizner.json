@@ -1,9 +1,21 @@
 {
  "stats": [
-  ["1999", "Course opened"],
-  ["~470", "Single-family homes"],
-  ["18", "Holes, par 72"],
-  ["Jan 1", "2027 fee increase"]
+  [
+   "1999",
+   "Course opened"
+  ],
+  [
+   "~470",
+   "Single-family homes"
+  ],
+  [
+   "18",
+   "Holes, par 72"
+  ],
+  [
+   "Club",
+   "Membership required"
+  ]
  ],
  "intro": {
   "head": "Palmer golf in west Delray Beach",
@@ -19,24 +31,54 @@
   "Dining": "Restaurant and sports bar in the Lifestyle Centre"
  },
  "location": [
-  ["Town", "Delray Beach (unincorporated Palm Beach County), FL 33446"]
+  [
+   "Town",
+   "Delray Beach (unincorporated Palm Beach County), FL 33446"
+  ]
  ],
  "faq": [
-  ["Who designed the Mizner Country Club golf course?", "Arnold Palmer and Ed Seay designed it in 1999, and Kipp Schulties later redesigned it."],
-  ["Are Mizner's joining fees going up?", "Yes. The Full Golf and Sports joining fees go up on January 1, 2027. A buyer of a home that comes with the matching membership may keep the current fee by getting under contract by December 31, 2026 and closing by March 31, 2027, subject to the club's approval. Ask us which homes qualify."],
-  ["What are the membership fees and dues at Mizner Country Club?", "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."]
+  [
+   "Who designed the Mizner Country Club golf course?",
+   "Arnold Palmer and Ed Seay designed it in 1999, and Kipp Schulties later redesigned it."
+  ],
+  [
+   "Does the seller's Club Contribution transfer at Mizner?",
+   "No. The seller's Club Contribution doesn't transfer with a Mizner Country Club home. Homeowners must join the club, so resale buyers apply for club approval and pay their own one-time contribution."
+  ],
+  [
+   "What are the membership fees and dues at Mizner Country Club?",
+   "What you pay at Mizner Country Club depends on your membership tier. Use the Country Club Dudes [fees and dues form](#fees) to request the current Club Contribution, annual dues, and any additional fees."
+  ]
  ],
- "rangefinder": {
-  "short": "Mizner",
-  "buyIn": "$250K–$350K",
-  "dues": "$49K",
-  "checked": "2026-12-20",
-  "source": "Mizner Country Club 2027 joining fees (from Jan 1, 2027) and annual charges, checked by John Dec 20, 2026"
- },
  "sources": [
   "https://bocaratonobserver.com/locations/mizner-country-club/",
   "https://golfproperty.com/golf-course/mizner-country-club/",
   "https://www.bexrealty.com/Florida/Delray-Beach/Mizner-Country-Club/"
  ],
- "seoDescription": "Mizner Country Club homes for sale in Delray Beach. An Arnold Palmer course redesigned by Kipp Schulties, clay tennis, pickleball and a spa. Get the fees."
+ "seoDescription": "Mizner Country Club homes for sale in Delray Beach. An Arnold Palmer course redesigned by Kipp Schulties, clay tennis, pickleball and a spa. Get the fees.",
+ "clubBox": {
+  "name": "Club membership",
+  "tag": "Buying at Mizner",
+  "tiers": [
+   [
+    "Sports",
+    "Limited golf"
+   ],
+   [
+    "Full Golf",
+    "Unlimited"
+   ]
+  ],
+  "note": "Mizner Country Club homeowners must join the club. On a resale, you apply for club approval and pay your own one-time Club Contribution separately from the home price. The seller's contribution doesn't transfer. Confirm the available tier for the home before making an offer.",
+  "link": "Request current fees and dues ↓"
+ },
+ "feeGate": {
+  "head": "Get the exact fees and dues for Mizner.",
+  "intro": "Fill out the Country Club Dudes form to get Mizner's current fees and dues. We'll confirm the numbers with the club before we send them.",
+  "list": [
+   "Every membership category, side by side",
+   "Club Contribution, annual dues, and any extra fees",
+   "Confirmed with the club, not copied from last year"
+  ]
+ }
 }
