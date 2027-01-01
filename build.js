@@ -1081,7 +1081,7 @@ ${club.feeGate.list.map((x) => `        <li>${esc(x)}</li>`).join('\n')}
 function feeBand(club, line) {
   return `<section class="band dark fee-band">
   <div class="wrap">
-    <div><p class="eyebrow">Membership fees &amp; dues</p><h3>${line || `Want the current ${esc(club.name)} fees and dues?`}</h3></div>
+    <div><p class="eyebrow">Membership fees &amp; dues</p><h3>${line || `Want the current ${esc(club.name.replace(/^The /, ''))} fees and dues?`}</h3></div>
     <a class="btn gold" href="#fees">Get the fees and dues</a>
   </div>
 </section>
