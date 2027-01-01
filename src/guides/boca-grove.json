@@ -1,5 +1,5 @@
 {
- "membership": "Required for homeowners",
+ "membership": "Resident equity membership required",
  "stats": [
   [
    "18",
@@ -41,8 +41,16 @@
  ],
  "memberNotes": [
   [
-   "Club membership is required.",
-   "Every homeowner must be a member. Before you make an offer, ask the club to confirm in writing which membership options are available for the home you're buying."
+   "Golf is included.",
+   "Boca Grove requires homeowners to hold a resident equity membership. It includes unlimited play on the 18-hole Jim Fazio course with no tee times or green fees. Cart rentals cost extra."
+  ],
+  [
+   "Expect a background check.",
+   "Boca Grove says all memberships are subject to a background check, as permitted by law."
+  ],
+  [
+   "Check the resale terms before you make an offer.",
+   "Don't assume the seller's membership transfers. Give the club the property address and ask it to confirm in writing what, if anything, transfers. Ask when to apply, how long approval takes and what needs to be done before closing."
   ]
  ],
  "homes": {
@@ -59,6 +67,10 @@
   ]
  ],
  "faq": [
+  [
+   "Does golf membership transfer on a Boca Grove resale?",
+   "Don't assume the seller's Boca Grove golf membership transfers with the home. Ask the club to confirm in writing what transfers, if anything, and whether you need a new membership for that address."
+  ],
   [
    "Who designed the Boca Grove golf course?",
    "Jim Fazio. Members play without tee times."
@@ -80,5 +92,6 @@
   "https://bocaratonobserver.com/profiles/boca-grove_1",
   "https://www.echofineproperties.com/tobys-spotlight-on-boca-grove-plantation/"
  ],
- "seoDescription": "Boca Grove homes for sale in Boca Raton. A Jim Fazio course with no tee times, tennis, pickleball and 444 homes. Get the fees and dues."
+ "seoDescription": "Boca Grove homes for sale in Boca Raton. A Jim Fazio course with no tee times, tennis, pickleball and 444 homes. Get the fees and dues.",
+ "memberIntro": "Fill out our fees and dues form and we'll send you the current Boca Grove schedule."
 }
