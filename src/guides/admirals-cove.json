@@ -1,5 +1,5 @@
 {
- "membership": "Comes with the home",
+ "membership": "Required for homeowners",
  "stats": [
   [
    "45",
@@ -40,8 +40,8 @@
  ],
  "memberNotes": [
   [
-   "Membership comes with the home.",
-   "Ask us which membership the home you like carries."
+   "Club membership is required.",
+   "Every homeowner must be a member. Before you make an offer, ask the club to confirm in writing which membership options are available for the home you're buying."
   ]
  ],
  "homes": {
