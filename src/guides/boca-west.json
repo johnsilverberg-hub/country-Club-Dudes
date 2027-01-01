@@ -122,11 +122,19 @@
   "https://www.bocawestcc.org/amenities/",
   "https://www.bocawestcc.org/72-holes-by-palmer-fazio-dye-personify-boca-west-country-club-lifestyle/"
  ],
- "rangefinder": {
-  "short": "Boca West",
-  "buyIn": "$215K",
-  "checked": "2026-12-05",
-  "source": "Boca West Country Club initiation fee, confirmed by John Dec 5, 2026; annual dues not yet confirmed"
+ "seoDescription": "Boca West Country Club homes for sale in Boca Raton, FL. 55 villages, four golf courses by Palmer, Fazio and Dye, and a spa. Get fees and dues.",
+ "clubBox": {
+  "name": "Membership fees & dues",
+  "note": "Request the current Boca West joining fees and dues from Country Club Dudes.",
+  "link": "Get the fees and dues ↓"
  },
- "seoDescription": "Boca West Country Club homes for sale in Boca Raton, FL. 55 villages, four golf courses by Palmer, Fazio and Dye, and a spa. Get fees and dues."
+ "feeGate": {
+  "head": "Get the exact fees and dues for Boca West.",
+  "intro": "Fill out the form and we’ll send you the current Boca West fees and dues by membership category. We’ll check with the club before we send them.",
+  "list": [
+   "Every membership category, side by side",
+   "Any additional fees that apply",
+   "Confirmed with the club, not copied from last year"
+  ]
+ }
 }
