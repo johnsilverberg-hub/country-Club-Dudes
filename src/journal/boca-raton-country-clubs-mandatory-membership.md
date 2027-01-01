@@ -19,7 +19,7 @@ At these clubs, club membership is required when you buy a home. Rules can diffe
 - **[St. Andrews Country Club](/clubs/st-andrews/).** A guard-gated equity club. You join when you buy a home there.
 - **[Broken Sound Club](/clubs/broken-sound/).** Homeowners must join. The club offers Sports, New Course and Old Course memberships, and the Old Course has a waiting list for new residents ([ListSellFL](https://listsellfl.com/blog/broken-sound-boca-raton/)).
 - **[The Polo Club](/clubs/polo-club/).** Membership is required to buy a home, with social membership as the baseline ([PR Newswire](https://prnewswire.com/news-releases/the-polo-club-of-boca-raton-introduces-unprecedented-new-10-year-golf--tennis-membership-option-300280913.html)).
-- **[Boca Grove](/clubs/boca-grove/).** Membership comes with buying a home.
+- **[Boca Grove](/clubs/boca-grove/).** Club membership is required for every homeowner.
 - **[Stonebridge Country Club](/clubs/stonebridge/).** Club membership is required. The club also takes non-resident associate members.
 - **[Woodfield Country Club](/clubs/woodfield/).** A member-owned club where membership comes with living there ([East Boca Raton Real Estate](https://sites.google.com/site/eastbocaratonrealestate/home/boca-raton-communities/woodfield-country-club)).
 - **[Bocaire Country Club](/clubs/bocaire/).** A member-owned club of 236 homes. Membership is required for buyers.
