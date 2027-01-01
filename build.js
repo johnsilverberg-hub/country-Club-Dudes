@@ -1148,7 +1148,7 @@ function membershipSection(club) {
       <p class="eyebrow">Membership</p>
       <h2>What to know before you join</h2>
       <hr class="rule">
-      <p>${club.memberIntro ? esc(club.memberIntro) : rfState(club) && !rfState(club).stale ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
+      <p>${Array.isArray(club.memberIntro) ? club.memberIntro.map((x) => esc(x).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}" target="_blank" rel="noopener">${a}</a>`)).join('</p>\n      <p>') : club.memberIntro ? esc(club.memberIntro) : rfState(club) && !rfState(club).stale ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
       <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
 ${membershipReads()}    </div>
     <ul class="notes">

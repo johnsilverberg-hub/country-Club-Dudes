@@ -37,8 +37,24 @@
  ],
  "memberNotes": [
   [
-   "Golf membership is not required to own a home here.",
-   "Ask us about the homeowners' association too."
+   "Transfer.",
+   "Can you take over the seller's specific golf membership, or do you need to apply for your own? Don't rely on a listing that says “transferable.”"
+  ],
+  [
+   "Application and approval.",
+   "What paperwork do you need, and is a sponsor required? Ask who approves applications and whether you can get a decision before closing."
+  ],
+  [
+   "Availability.",
+   "Is the golf membership you want open, is there a waitlist, and can you play at all while you wait?"
+  ],
+  [
+   "First tee time.",
+   "When would your golf privileges start? Ask when the course will be open for play given the club's [golf course and clubhouse projects](https://www.tequestacountryclub.net/Default.aspx?p=DynamicModule&pageid=92&ssid=100122&vnf=1)."
+  ],
+  [
+   "Ask us about the homeowners' association too.",
+   ""
   ]
  ],
  "homes": {
@@ -64,6 +80,14 @@
    "No. Club membership is optional."
   ],
   [
+   "Can I take over the seller's golf membership at Tequesta Country Club?",
+   "Don't assume the seller's golf membership comes with the home. Before you make an offer, ask Tequesta Country Club to confirm in writing whether that membership can pass to you or whether you need to apply for your own."
+  ],
+  [
+   "When can I start playing golf at Tequesta Country Club after buying a home?",
+   "Closing on the home doesn't set your golf start date. Ask Tequesta Country Club for written confirmation of when your golf privileges would begin and when the course would be open for play."
+  ],
+  [
    "What are the membership fees and dues at Tequesta Country Club?",
    "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
   ]
@@ -72,5 +96,10 @@
   "https://clubandresortbusiness.com/history-remaking/",
   "https://golfproperty.com/communities/tequesta-country-club/"
  ],
- "seoDescription": "Tequesta Country Club homes on the Loxahatchee River. A 1957 Dick Wilson course restored by Tom Fazio II, optional membership. Get fees."
+ "seoDescription": "Tequesta Country Club homes on the Loxahatchee River. A 1957 Dick Wilson course restored by Tom Fazio II, optional membership. Get fees.",
+ "glanceNote": "Club membership is optional. Buying a home in Tequesta Country Club does not automatically give you golf access.",
+ "memberIntro": [
+  "The club's [membership page](https://www.tequestacountryclub.net/membership) tells you who to contact, but it doesn't spell out how to apply or whether memberships transfer. Before you make an offer, ask the club to confirm the details in writing for the home you're considering.",
+  "We don't publish fees or dues because they change. Fill out the form and we'll send the current schedule."
+ ]
 }
