@@ -46,8 +46,16 @@
    "Members own and run the club."
   ],
   [
-   "Family plays easily.",
-   "Members can bring children, parents or grandchildren to play without paying green fees."
+   "Is membership required?",
+   "Ask which membership, if any, is required for that home and whether you can take over the seller’s membership or need to join separately."
+  ],
+  [
+   "What approval do you need?",
+   "Ask what application or approval is needed, who approves it and whether approval must be in place before closing."
+  ],
+  [
+   "Who owes what at closing?",
+   "Ask what the buyer and seller each owe, including any joining or transfer fees, prorated dues or assessments. Confirm what you’ll owe after closing, too."
   ]
  ],
  "homes": {
@@ -69,6 +77,14 @@
    "Yes. Bocaire is a private, member-owned club of 236 homes."
   ],
   [
+   "Does Bocaire membership transfer when you buy a resale?",
+   "Don’t assume the seller’s Bocaire Country Club membership transfers with the home. Ask the club to confirm in writing whether membership is required for that address, whether the seller’s membership can transfer or you need to join separately, what approvals are needed and what each party owes at closing."
+  ],
+  [
+   "Can parents, children and grandchildren use Bocaire Country Club?",
+   "Yes. Bocaire Country Club says its “One Up, Two Down” policy gives members’ parents, children and grandchildren full access to club amenities at no additional cost, including golf without green fees. Ask the club who qualifies under the membership you’re considering and whether relatives need to register."
+  ],
+  [
    "Who designed the golf course at Bocaire?",
    "Joe Lee laid out the original course. Kipp Schulties redesigned it, and it reopened in January 2019 as The Challenge at Bocaire."
   ],
@@ -86,7 +102,7 @@
   ],
   [
    "What are the membership fees and dues at Bocaire?",
-   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+   "For current Bocaire Country Club fees and dues, fill out the Country Club Dudes [form](#fees). We’ll check with the club and send you the current breakdown."
   ]
  ],
  "sources": [
@@ -95,12 +111,21 @@
   "https://bocairecc.com/dining/",
   "https://ksgolfdesign.com/portfolio/bocaire-country-club/"
  ],
- "rangefinder": {
-  "short": "Bocaire",
-  "buyIn": "$300K",
-  "dues": "$59K",
-  "checked": "2026-11-01",
-  "source": "Bocaire Country Club 2026–27 fee schedule (Nov 1, 2026 to Oct 31, 2027)"
+ "seoDescription": "Bocaire Country Club homes for sale in Boca Raton, FL. 236 custom homes, a member-owned club and a Kipp Schulties course. Get fees and dues.",
+ "clubBox": {
+  "name": "Membership fees & dues",
+  "note": "Request the current Bocaire joining fees and dues from Country Club Dudes.",
+  "link": "Get the fees and dues ↓"
  },
- "seoDescription": "Bocaire Country Club homes for sale in Boca Raton, FL. 236 custom homes, a member-owned club and a Kipp Schulties course. Get fees and dues."
+ "feeGate": {
+  "head": "Get the exact fees and dues for Bocaire.",
+  "intro": "Fill out the form and we’ll send you the current Bocaire fees and dues by membership category. We’ll check with the club before we send them.",
+  "list": [
+   "Every membership category, side by side",
+   "Any additional fees that apply",
+   "Confirmed with the club, not copied from last year"
+  ]
+ },
+ "glanceNote": "Bocaire says its “One Up, Two Down” [policy](/journal/bocaire-country-club-membership-one-up-two-down/) gives members’ parents, children and grandchildren full access to club amenities at no additional cost.",
+ "memberIntro": "Don’t assume the seller’s Bocaire membership transfers with the home. Before you make an offer on a resale, give the club the property address and get these answers in writing."
 }
