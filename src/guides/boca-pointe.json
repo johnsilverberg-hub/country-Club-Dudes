@@ -1,5 +1,5 @@
 {
- "membership": "Golf or sports",
+ "membership": "Golf or Sports & Social",
  "stats": [
   [
    "18",
@@ -41,8 +41,16 @@
  ],
  "memberNotes": [
   [
-   "There are two main memberships.",
-   "Golf membership covers everything. Sports membership covers everything except golf."
+   "Golf.",
+   "Includes full golf access, plus tennis, pickleball, padel, fitness, aquatics, dining and social activities."
+  ],
+  [
+   "Sports & Social.",
+   "Includes the same racquet, fitness, aquatics, dining and social privileges, but not golf access."
+  ],
+  [
+   "Annual or seasonal.",
+   "Annual (12-month) and seasonal (6-month) Golf and Sports & Social memberships are subject to availability. Executive and Junior Executive tiers are annual only, with no seasonal option."
   ]
  ],
  "homes": {
@@ -69,11 +77,11 @@
   ],
   [
    "What memberships does Boca Pointe offer?",
-   "Golf, which covers everything, and sports, which covers everything except golf."
+   "At The Club at Boca Pointe, Golf includes course access and Sports & Social does not. Annual and seasonal terms are subject to availability. Executive and Junior Executive tiers do not offer seasonal memberships."
   ],
   [
    "Is membership mandatory at Boca Pointe?",
-   "No. Membership is optional and non-equity, and the club has no assessments. Categories include annual and seasonal golf, sports and social, executive levels, and a one-year Discovery membership."
+   "No. You can buy a home in Boca Pointe without joining the club. Membership is non-equity, and the club has no assessments. If a listing mentions the seller's membership, confirm what, if anything, transfers before you make an offer."
   ],
   [
    "Is Boca Pointe planning any renovations?",
@@ -81,7 +89,7 @@
   ],
   [
    "What are the membership fees and dues at Boca Pointe?",
-   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+   "Use the Country Club Dudes [request form](#fees) for current Boca Pointe joining fees, dues and any additional charges by membership category."
   ]
  ],
  "sources": [
@@ -89,12 +97,15 @@
   "https://issuu.com/heritagegolf/docs/2024_-_2025_flip_book",
   "https://www.padelbrowser.com/padel-courts/the-club-at-boca-pointe"
  ],
- "rangefinder": {
-  "short": "Boca Pointe",
-  "buyIn": "$5K–$35K",
-  "dues": "$6K–$23K",
-  "checked": "2026-11-11",
-  "source": "Boca Pointe Country Club 2026–27 membership fees (Country Club Dudes post, Nov 11, 2026), confirmed by John Dec 20, 2026"
+ "seoDescription": "Boca Pointe homes for sale in Boca Raton, FL. A Heritage Golf Group club with 13 Har-Tru courts, padel and pickleball. Get the fees and dues.",
+ "feeGate": {
+  "head": "Get the exact fees and dues for Boca Pointe.",
+  "intro": "Fill out the form and we'll send you the current joining fees and dues for Boca Pointe, broken out by membership category.",
+  "list": [
+   "Every membership category, side by side",
+   "Any additional charges to plan for",
+   "Confirmed with the club, not copied from last year"
+  ]
  },
- "seoDescription": "Boca Pointe homes for sale in Boca Raton, FL. A Heritage Golf Group club with 13 Har-Tru courts, padel and pickleball. Get the fees and dues."
+ "memberIntro": "If golf matters to you, ask us which memberships have room before you make an offer."
 }
