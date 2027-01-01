@@ -45,8 +45,20 @@
  ],
  "memberNotes": [
   [
-   "Membership is by invitation.",
-   "Guests play only when hosted by a member."
+   "Membership is by invitation only.",
+   "Guests play only when hosted by a member. Before you make an offer, get these three answers in writing."
+  ],
+  [
+   "Does this home require club membership?",
+   "Check the current HOA or condo documents for the address and ask the club to confirm whether membership is required to buy the home."
+  ],
+  [
+   "Can the seller's golf membership transfer?",
+   "Ask the club whether the seller has a golf membership that can transfer to you or whether you need your own invitation. Confirm whether owning the home affects your eligibility and what approvals you need."
+  ],
+  [
+   "When can you start playing?",
+   "Ask the club when you can start booking tee times and playing as a member. Confirm whether that's at closing or later, and whether any approvals or a waitlist could delay access."
   ]
  ],
  "homes": {
@@ -76,6 +88,10 @@
    "No. It is private, and guests play only with a member."
   ],
   [
+   "Does a Jupiter Hills Village home come with golf membership?",
+   "Not automatically. Jupiter Hills Club membership is by invitation only. Before you make an offer, ask the club to confirm in writing whether the seller's golf membership can transfer to you or you need your own invitation, and when you could start playing."
+  ],
+  [
    "What are the membership fees and dues at Jupiter Hills Club?",
    "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
   ]
@@ -85,5 +101,6 @@
   "https://linksmagazine.com/classic-course-jupiter-hills/",
   "https://www.golfdigest.com/story/jupiter-hills-club-hills"
  ],
- "seoDescription": "Jupiter Hills Club homes in Tequesta. Two hilly Fazio courses, a USGA host club and just 212 homes on 366 acres. Get the fees and dues."
+ "seoDescription": "Jupiter Hills Club homes in Tequesta. Two hilly Fazio courses, a USGA host club and just 212 homes on 366 acres. Get the fees and dues.",
+ "glanceNote": "Buying a home in Jupiter Hills Village does not guarantee club membership or golf access. Confirm the terms for the specific home before you make an offer."
 }
