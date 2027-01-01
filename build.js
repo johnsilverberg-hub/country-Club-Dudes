@@ -839,7 +839,7 @@ const AMENITIES = ['Golf', 'Racquets', 'Fitness & spa', 'Pools', 'Dining', 'Boat
 //  3. Neither: a "coming soon" panel with the Club Match form.
 function listingsBlock(c) {
   const head = (count) => `<div class="sec-head"><div><p class="eyebrow">For sale now${count ? ` · ${count} home${count === 1 ? '' : 's'}` : ''}</p><h2 style="margin-top:12px">Homes for sale inside the gates</h2></div>
-      <p>See one you like? Ask us about it before you book a showing.</p></div>`;
+      <p>${esc(c.listingsNote || 'See one you like? Ask us about it before you book a showing.')}</p></div>`;
   const file = path.join(SRC, 'listings', `${c.slug}.json`);
   if (fs.existsSync(file)) {
     const data = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -1063,7 +1063,7 @@ ${club.feeGate.list.map((x) => `        <li>${esc(x)}</li>`).join('\n')}
         <li>Extra fees the Rangefinder leaves out</li>
         <li>Confirmed with the club, not copied from last year</li>
       </ul>` : `      <h2>Get the current ${esc(club.name)} fees and dues schedule.</h2>
-      <p class="intro">Club fees and dues change, so we don't post them here. Tell us where to send them and we'll get you the current membership fees and dues schedule for ${esc(club.name)}.</p>
+      <p class="intro">${club.feeIntro ? esc(club.feeIntro) : `Club fees and dues change, so we don't post them here. Tell us where to send them and we'll get you the current membership fees and dues schedule for ${esc(club.name)}.`}</p>
       <ul class="fee-list">
         <li>Membership fees</li>
         <li>Dues schedule</li>
@@ -1292,7 +1292,7 @@ function clubPage(club, section = CLUBS) {
       <p class="crumbs"><a href="${section.base}">${section.label}</a> / ${townHref(club.town) && section === CLUBS ? `<a href="${townHref(club.town)}">${esc(club.town)}</a>` : esc(club.town)}</p>
       <p class="eyebrow">${esc(club.town)}${club.status ? ` · ${esc(club.status)}` : ''}</p>
       <h1>${esc(club.name)}</h1>
-      <p class="lede">${esc(club.blurb)}</p>
+      <p class="lede">${esc(club.lede || club.blurb).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}" target="_blank" rel="noopener">${a}</a>`)}</p>
 ${tagRow(club)}
       <div class="cta-row">
         <a class="btn gold" href="#fees">Get membership fees &amp; dues</a>
