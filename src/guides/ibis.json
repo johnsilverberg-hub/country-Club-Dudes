@@ -147,11 +147,18 @@
    "body": "A par-72, links-style layout."
   }
  ],
- "rangefinder": {
-  "short": "Ibis",
-  "buyIn": "$130K–$200K",
-  "dues": "$17K–$28K",
-  "checked": "2026-11-01",
-  "source": "Club at Ibis 2026–27 Schedule of Club Charges (Nov 1, 2026 to Oct 31, 2027)"
+ "clubBox": {
+  "name": "Membership fees & dues",
+  "note": "Request the current Ibis joining fees and dues from Country Club Dudes.",
+  "link": "Get the fees and dues ↓"
+ },
+ "feeGate": {
+  "head": "Get the exact fees and dues for Ibis.",
+  "intro": "Fill out the form and we’ll send you the current Ibis fees and dues by membership category. We’ll check with the club before we send them.",
+  "list": [
+   "Every membership category, side by side",
+   "Any additional fees that apply",
+   "Confirmed with the club, not copied from last year"
+  ]
  }
 }

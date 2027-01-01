@@ -110,5 +110,19 @@
   "https://poloclub.org/club-amenities",
   "https://bocaratonobserver.com/locations/the-polo-club-of-boca-raton/"
  ],
- "seoDescription": "The Polo Club homes for sale in Boca Raton, FL. 1,100 gated acres, two golf courses, the AURA Wellness Center and pickleball. Get fees and dues."
+ "seoDescription": "The Polo Club homes for sale in Boca Raton, FL. 1,100 gated acres, two golf courses, the AURA Wellness Center and pickleball. Get fees and dues.",
+ "clubBox": {
+  "name": "Membership fees & dues",
+  "note": "Request the current The Polo Club joining fees and dues from Country Club Dudes.",
+  "link": "Get the fees and dues ↓"
+ },
+ "feeGate": {
+  "head": "Get the exact fees and dues for The Polo Club.",
+  "intro": "Fill out the form and we’ll send you the current The Polo Club fees and dues by membership category. We’ll check with the club before we send them.",
+  "list": [
+   "Every membership category, side by side",
+   "Any additional fees that apply",
+   "Confirmed with the club, not copied from last year"
+  ]
+ }
 }
