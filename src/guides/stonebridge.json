@@ -42,8 +42,8 @@
  ],
  "memberNotes": [
   [
-   "Club membership is required.",
-   "Resident golf and social memberships are offered."
+   "Buying a resale?",
+   "Before you make an offer, confirm with the club which membership options are available for that address, whether the seller's membership can transfer, and what application or approval steps apply."
   ],
   [
    "Non-residents can join too.",
@@ -69,6 +69,10 @@
    "Club membership is required. Resident golf and social memberships are offered, and there's also a non-resident associate program."
   ],
   [
+   "Does club membership transfer when you buy a resale home at Stonebridge?",
+   "Don't assume the seller's Stonebridge membership transfers with the home. Before you make an offer, ask the club which membership options are available for that address, whether you can take over the seller's membership or need to join separately, and what approvals are required."
+  ],
+  [
    "Who designed the Stonebridge golf course?",
    "Karl Litten designed the original course, and Kipp Schulties redesigned it. The new course opened in December 2015."
   ],
@@ -82,11 +86,11 @@
   ],
   [
    "What costs come on top of the initiation fee at Stonebridge?",
-   "Several. There is a small equity bond, a one-time property owners association contribution and an annual POA charge, plus tax on dues and extra charges such as a trail fee, a renovation charge, a no-tipping charge and a food minimum. Ask us for the full fee sheet so you see the whole cost."
+   "Several. There is a small equity bond, a one-time property owners association contribution and an annual POA charge, plus tax on dues and extra charges such as a trail fee, a renovation charge, a no-tipping charge and a food minimum. Use our [fees and dues form](#fees) for the full breakdown."
   ],
   [
    "What are the membership fees and dues at Stonebridge?",
-   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+   "Fill out our Stonebridge [fees and dues form](#fees) and we'll send you the current breakdown for Equity Golf and Equity Social."
   ]
  ],
  "sources": [
@@ -94,12 +98,16 @@
   "https://golfproperty.com/golf-course/stonebridge-country-club/",
   "https://bocaratonobserver.com/locations/stonebridge-country-club"
  ],
- "rangefinder": {
-  "short": "Stonebridge",
-  "buyIn": "$150K+",
-  "dues": "$24K–$29K",
-  "checked": "2026-12-22",
-  "source": "Stonebridge 2026-27 property owner fee sheet; tax, equity bond, POA and other charges are extra. Checked by John Dec 22, 2026"
+ "seoDescription": "Stonebridge Country Club homes for sale in Boca Raton, FL. 398 homes, a Kipp Schulties golf course and 6 lighted Har-Tru courts. Get fees and dues.",
+ "feeGate": {
+  "head": "Get the exact fees and dues for Stonebridge.",
+  "intro": "Fill out the form and we'll send you the current fees and dues for each Stonebridge membership option, including any additional charges. We confirm the details with the club first.",
+  "list": [
+   "Every membership category, side by side",
+   "Extra charges beyond initiation and dues",
+   "Confirmed with the club, not copied from last year"
+  ]
  },
- "seoDescription": "Stonebridge Country Club homes for sale in Boca Raton, FL. 398 homes, a Kipp Schulties golf course and 6 lighted Har-Tru courts. Get fees and dues."
+ "glanceNote": "Stonebridge Country Club requires membership when you buy a home. Equity Golf includes unlimited year-round golf. Equity Social lets you play up to twice a month.",
+ "memberIntro": "Fees and dues change. Fill out our form and we'll send you the current Stonebridge schedule."
 }
