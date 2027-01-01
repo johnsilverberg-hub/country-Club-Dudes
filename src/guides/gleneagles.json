@@ -1,5 +1,5 @@
 {
- "membership": "Comes with the home",
+ "membership": "Required for homeowners",
  "stats": [
   [
    "36",
@@ -47,8 +47,8 @@
  ],
  "memberNotes": [
   [
-   "Membership comes with the home.",
-   "Ask us which membership the home you like carries."
+   "Club membership is required.",
+   "Before you make an offer, ask the club to confirm in writing which membership options are available for the home you're buying. Don't assume the seller's membership or golf access transfers with the home."
   ]
  ],
  "homes": {
@@ -66,6 +66,14 @@
  ],
  "faq": [
   [
+   "Does the seller's club membership transfer at Gleneagles?",
+   "Buying a home at Gleneagles Country Club doesn't automatically give you the seller's membership or golf access. You do have to join the club. Ask the club to confirm in writing which memberships are available for that address and how you'll join."
+  ],
+  [
+   "Which Gleneagles memberships include full golf access?",
+   "Golf and Full memberships at Gleneagles Country Club include full golf access. Golf adds full use of both courses and the practice facilities to the Social benefits. Full includes all Golf, Tennis and Social privileges.\n\nSocial includes dining, fitness, the spa, pools and other social amenities. Tennis adds full use of the tennis and pickleball facilities to the Social benefits."
+  ],
+  [
    "How many golf courses does Gleneagles have?",
    "Two 18-hole courses, the Legends and the Victory."
   ],
@@ -79,7 +87,7 @@
   ],
   [
    "What are the membership fees and dues at Gleneagles?",
-   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+   "For exact Gleneagles Country Club membership costs, fill out the Country Club Dudes [fees and dues form](#fees) and we'll send you the current schedule."
   ]
  ],
  "sources": [
@@ -87,5 +95,6 @@
   "https://www.gleneagles.cc/files/Eagle%20Apr%202025%20WEB.pdf",
   "https://www.gleneagles.cc/files/Eagle%20Spring%202026%20WEB.pdf"
  ],
- "seoDescription": "Gleneagles Country Club homes for sale in Delray Beach, FL. 1,082 homes, 36 holes and a new Tennis & Pickleball Center. Get fees and dues."
+ "seoDescription": "Gleneagles Country Club homes for sale in Delray Beach, FL. 1,082 homes, 36 holes and a new Tennis & Pickleball Center. Get fees and dues.",
+ "glanceNote": "Club membership is required at Gleneagles Country Club. The four options are Social, Golf, Tennis and Full. Golf and Full include full golf access."
 }
