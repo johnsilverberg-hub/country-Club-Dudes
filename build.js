@@ -906,7 +906,7 @@ function glanceSection(club) {
   <div class="wrap">
 ${facts.length ? `    <div class="sec-head">
       <div><p class="eyebrow">The first two holes</p><h2 style="margin-top:12px">Membership at a glance</h2></div>
-      <p>${esc(club.glanceNote || 'Membership terms change, so confirm current details with us or the club before you buy.').replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}" target="_blank" rel="noopener">${a}</a>`)}</p>
+      <p>${esc(club.glanceNote || 'Membership terms change, so confirm current details with us or the club before you buy.').replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/)[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>
     </div>
     <div class="glance${cards.length ? ' cards' : ''}" style="grid-template-columns:repeat(${facts.length},minmax(0,1fr))">
 ${facts.map(([k, v, t]) => `      <div>${k ? `<span class="eyebrow">${k}</span>` : ''}<strong>${esc(v)}</strong>${t ? `<p>${esc(t)}</p>` : ''}</div>`).join('\n')}
@@ -1012,12 +1012,12 @@ function rangefinder(club) {
     <div class="rf club-box">
       <div class="rf-scope">
         <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="#BC9C22" stroke-width="4"/><circle cx="60" cy="60" r="32" fill="none" stroke="rgba(253,251,245,.35)" stroke-width="2"/><path d="M60 2v36M60 82v36M2 60h36M82 60h36" stroke="#BC9C22" stroke-width="4"/><circle cx="60" cy="60" r="12" fill="#FDFBF5"/></svg>
-        <div><p class="rf-name">${esc(b.name || 'Club membership')}</p><p class="rf-tag">${esc(b.tag)}</p></div>
+        <div><p class="rf-name">${esc(b.name || 'Club membership')}</p>${b.tag ? `<p class="rf-tag">${esc(b.tag)}</p>` : ''}</div>
       </div>
 ${(b.tiers || []).map(([k, v]) => `      <div class="rf-num"><p class="rf-lbl">${esc(k)}</p><p class="rf-val">${esc(v)}</p></div>`).join('\n')}
       <div class="rf-note">
-        <p class="rf-fine">${esc(b.note)}</p>
-        <a class="rf-jump" href="#fees">${esc(b.link || 'Request current fees and dues ↓')}</a>
+${b.note ? `        <p class="rf-fine">${esc(b.note)}</p>
+` : ''}        <a class="rf-jump" href="#fees">${esc(b.link || 'Request current fees and dues ↓')}</a>
       </div>
     </div>
   </div>
