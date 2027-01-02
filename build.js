@@ -878,17 +878,17 @@ ${listingsAfterHtml(c)}        <div class="cta-row"><a class="btn solid" href="$
 ${listingsBelowHtml(c)}      </div>`;
   return `${head(0)}
     <div class="listings" id="listings">
-        <p class="pending">${esc((c.listingsPending || [])[0] || `Live listings for ${c.name} are coming soon.`)}</p>
-${listingsAfterHtml(c)}        <p>${esc((c.listingsPending || [])[1] || "Want to see what's for sale here today? Send a Club Match below and John will send you every active listing.")}</p>
+        <p class="pending">${esc((c.listingsPending || [])[0] || `Live listings for ${c.name} are coming soon.`).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>
+${listingsAfterHtml(c)}        <p>${esc((c.listingsPending || [])[1] || "Want to see what's for sale here today? Send a Club Match below and John will send you every active listing.").replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>
         <a class="btn solid" href="#match">Send me the listings</a>
-      </div>`;
+${listingsBelowHtml(c)}      </div>`;
 }
 
 // listingsBelow: {eyebrow, head, body} box just below the live-listing buttons ([text](url) links allowed).
 function listingsBelowHtml(c) {
   const n = c.listingsBelow;
   if (!n) return '';
-  return `        <div class="listings-below">${n.eyebrow ? `<p class="eyebrow">${esc(n.eyebrow)}</p>` : ''}<h3>${esc(n.head)}</h3>${n.body.map((p) => `<p>${esc(p).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>`).join('')}</div>\n`;
+  return `        <div class="listings-below">${n.eyebrow ? `<p class="eyebrow">${esc(n.eyebrow)}</p>` : ''}${n.head ? `<h3>${esc(n.head)}</h3>` : ''}${n.body.map((p) => p.h3 ? `<h3>${esc(p.h3)}</h3>` : `<p>${esc(p).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>`).join('')}</div>\n`;
 }
 
 // listingsAfter: optional paragraphs under the live-listings line ([text](url) links allowed, e.g. (#fees)).
@@ -1192,7 +1192,7 @@ function afterListings(club, n = club.afterListings, id = 'club-access') {
   return `<section class="band light" id="${id}">
   <div class="wrap">
     <div class="sec-head"><div>${n.eyebrow ? `<p class="eyebrow">${esc(n.eyebrow)}</p>` : ''}<h2 style="margin-top:12px">${esc(n.head)}</h2></div></div>
-${(n.body || []).map((b) => `    <p>${link(b)}</p>\n`).join('')}${(n.qa || []).map(([q, a]) => `    <h3>${esc(q)}</h3>\n    <p>${link(a)}</p>`).join('\n')}
+${(n.body || []).map((b) => b.h3 ? `    <h3>${esc(b.h3)}</h3>\n` : b.list ? `    <ul class="after-list">${b.list.map(([k, v]) => `<li><b>${esc(k)}</b> ${link(v)}</li>`).join('')}</ul>\n` : `    <p>${link(b)}</p>\n`).join('')}${(n.qa || []).map(([q, a]) => `    <h3>${esc(q)}</h3>\n    <p>${link(a)}</p>`).join('\n')}
 ${n.foot ? `    <p>${link(n.foot)}</p>\n` : ''}  </div>
 </section>
 `;
@@ -1328,7 +1328,7 @@ ${tagRow(club)}
   </div>
 </section>
 
-${rangefinder(club)}${club.beforeFees ? afterListings(club, club.beforeFees, 'membership-access') : ''}${feeGate(club, section)}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, (DUDE_CAPTIONS[club.slug] || `John Silverberg and Shawn Miller at ${club.name}`).replace('{club}', club.name), esc((DUDE_CAPTIONS[club.slug] || 'John and Shawn at {club}.').replace('{club}', club.name)))}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}${beforeYouBuy(club)}
+${rangefinder(club)}${club.beforeFees ? afterListings(club, club.beforeFees, 'membership-access') : ''}${feeGate(club, section)}${club.afterFees ? afterListings(club, club.afterFees, 'before-you-buy') : ''}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, (DUDE_CAPTIONS[club.slug] || `John Silverberg and Shawn Miller at ${club.name}`).replace('{club}', club.name), esc((DUDE_CAPTIONS[club.slug] || 'John and Shawn at {club}.').replace('{club}', club.name)))}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}${beforeYouBuy(club)}
 <section class="band sand">
   <div class="wrap">
 ${homesIntro(club)}${buyingNote(club)}    ${listings}
