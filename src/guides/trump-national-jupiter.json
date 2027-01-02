@@ -94,5 +94,17 @@
   "https://www.trumpnationaljupiter.com/fitness",
   "https://en.wikipedia.org/wiki/Trump_National_Golf_Club_Jupiter"
  ],
- "seoDescription": "Trump National Golf Club Jupiter homes and Eagle Tree. A Jack Nicklaus course, a 68,000 sq ft clubhouse and spa. Get the fees and dues."
+ "seoDescription": "Trump National Golf Club Jupiter homes and Eagle Tree. A Jack Nicklaus course, a 68,000 sq ft clubhouse and spa. Get the fees and dues.",
+ "glanceNote": "The Trump National Golf Club Jupiter [membership overview](https://www.trumpnationaljupiter.com/membership) lists unlimited golf access for Full Golf and limited golf access for Social & Spa.",
+ "glanceCards": [
+  [
+   "Full Golf Membership",
+   "Unlimited access to the 18-hole Jack Nicklaus course and golf practice areas."
+  ],
+  [
+   "Social & Spa Membership",
+   "Limited access to the course and other golf facilities. Includes unlimited access to the clubhouse, spa, fitness center, tennis courts and pool."
+  ]
+ ],
+ "glanceAfter": "**Before you make an offer:** Ask the club in writing how many rounds Social & Spa allows, when you can book tee times and play, and which practice areas you can use. Ask whether the membership you want is available now or has a waitlist. Fill out [our form](#fees) for current fees and dues."
 }
