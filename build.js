@@ -873,7 +873,7 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
   const live = communityUrl(c.slug, c.town);
   if (live) return `${head(0)}
     <div class="listings" id="listings">
-        <p class="pending">See every home for sale in ${esc(c.name)} right now, live from the MLS.</p>
+        <p class="pending">${c.listingsLive ? esc(c.listingsLive) : `See every home for sale in ${esc(c.name)} right now, live from the MLS.`}</p>
 ${listingsAfterHtml(c)}        <div class="cta-row"><a class="btn solid" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale in ${esc(c.name)}</a><a class="btn outline" href="#match">Get alerts for new listings</a></div>
       </div>`;
   return `${head(0)}
@@ -932,7 +932,7 @@ function scorecardSection(club) {
     <div class="split-intro">
       <h2>The Scorecard</h2>
       <hr class="rule">
-      <p>Amenities at a glance, hole by hole. Offerings change, so confirm before you buy.</p>
+      <p>${esc(club.scorecardIntro || 'Amenities at a glance, hole by hole. Offerings change, so confirm before you buy.')}</p>
       <div class="cta-row"><a class="btn gold sm" href="#fees">Get the fees and dues</a></div>
     </div>
     <table class="card-table">
@@ -1167,13 +1167,27 @@ ${club.memberNotes.map(([b, t]) => `      <li><strong>${esc(b)}</strong> ${esc(t
 function beforeYouBuy(club) {
   const n = club.beforeYouBuy;
   if (!n) return '';
-  const link = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a href="${u}">${a}</a>`);
+  const link = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`);
   return `<section class="band light" style="padding-top:0">
   <div class="wrap">
     <div class="buying-note buying-note-single" id="before-you-buy">
       <div><p class="eyebrow">${esc(n.eyebrow)}</p><h3>${esc(n.head)}</h3>${n.body.map((p) => `<p>${link(p)}</p>`).join('')}${(n.list || []).length ? `<ul>${n.list.map(([s, t]) => `<li><strong>${esc(s)}</strong> ${link(t)}</li>`).join('')}</ul>` : ''}</div>
     </div>
   </div>
+</section>
+`;
+}
+
+// afterListings: {head, qa: [[question, answer]], foot} section right after the listings (answers allow [text](url) links).
+function afterListings(club) {
+  const n = club.afterListings;
+  if (!n) return '';
+  const link = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`);
+  return `<section class="band light" id="club-access">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 style="margin-top:12px">${esc(n.head)}</h2></div></div>
+${(n.qa || []).map(([q, a]) => `    <h3>${esc(q)}</h3>\n    <p>${link(a)}</p>`).join('\n')}
+${n.foot ? `    <p>${link(n.foot)}</p>\n` : ''}  </div>
 </section>
 `;
 }
@@ -1314,7 +1328,7 @@ ${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${hasImage(`du
 ${homesIntro(club)}${buyingNote(club)}    ${listings}
   </div>
 </section>
-${locationSection(club)}${faqSection(club)}
+${afterListings(club)}${locationSection(club)}${faqSection(club)}
 ${matchSection(club)}
 ${nearby.length ? `
 <section class="band light">
