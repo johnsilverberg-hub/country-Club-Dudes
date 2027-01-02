@@ -923,7 +923,7 @@ ${facts.length ? `    <div class="sec-head">
     <div class="glance${cards.length ? ' cards' : ''}" style="grid-template-columns:repeat(${facts.length},minmax(0,1fr))">
 ${facts.map(([k, v, t]) => `      <div>${k ? `<span class="eyebrow">${k}</span>` : ''}<strong>${esc(v)}</strong>${t ? `<p>${esc(t)}</p>` : ''}</div>`).join('\n')}
     </div>
-${club.glanceAfter ? `    <div class="glance-note">${faqHtml(club.glanceAfter)}</div>\n` : ''}` : ''}${reel}
+${club.glanceAfter ? `    <div class="glance-note">${faqHtml(club.glanceAfter).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')}</div>\n` : ''}` : ''}${reel}
   </div>
 </section>
 `;
