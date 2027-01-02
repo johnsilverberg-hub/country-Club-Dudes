@@ -60,14 +60,15 @@ const communityUrl = (slug, town) => {
   // "dev" (MLS Development Name) wins over subdivision names: agents tag a club's listings with it far
   // more reliably than the plat names (Boca West: 27 active by development name vs 1 by subdivision).
   const dev = (e && !Array.isArray(e) && e.dev) || [];
-  if (!names.length && !dev.length) return '';
+  if (!names.length && !dev.length && !(e && e.cityOnly)) return '';
   const towns = e && !Array.isArray(e) && e.city !== undefined ? [].concat(e.city) : [town].filter(Boolean);
   const ids = towns.map((t) => {
     const id = cityIds()[t];
     if (!id) console.warn(`IDX: no city ID for "${t}" (${slug}); add it to heroSearch.cityIds in src/search.json.`);
     return id;
   }).filter(Boolean);
-  const fields = dev.length ? dev.map((v) => ['a_customPropertyDevelopmentName[]', v]) : names.map((v) => ['a_subdivision[]', v]);
+  // cityOnly: search the whole town (e.g. the City of Atlantis), no development or subdivision filter.
+  const fields = e && e.cityOnly ? [] : dev.length ? dev.map((v) => ['a_customPropertyDevelopmentName[]', v]) : names.map((v) => ['a_subdivision[]', v]);
   return idxUrl([...ids.map((id) => ['city[]', id]), ...fields]);
 };
 const allHomesUrl = () => idxUrl(Object.values(cityIds()).map((id) => ['city[]', id]));
