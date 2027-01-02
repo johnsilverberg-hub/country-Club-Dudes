@@ -1286,7 +1286,12 @@ function linkNames(paras, selfSlug, seen = new Set()) {
   return paras.map((text) => {
     let h = esc(text);
     const slots = [];
-    for (const [name, href, s] of LINKABLE()) {
+    // Keep town names whole, so "Royal Palm" (the club) isn't linked inside "Royal Palm Beach" (the town).
+    const linkable = LINKABLE();
+    for (const t of new Set([...clubs, ...communities].map((c) => c.town).filter(Boolean))) {
+      if (linkable.some(([n]) => n !== t && t.includes(n))) h = h.split(esc(t)).join(`\u0000${slots.push(esc(t)) - 1}\u0000`);
+    }
+    for (const [name, href, s] of linkable) {
       if (s === selfSlug || seen.has(s)) {
         // Hide later mentions of this name as plain text, so a shorter name inside it ("Lotus" in
         // "Lotus Edge") doesn't get linked to the wrong page.

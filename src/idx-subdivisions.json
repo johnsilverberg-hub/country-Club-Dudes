@@ -1069,5 +1069,82 @@
    "Parkland Golf and CC",
    "Parkland Golf and Country Club"
   ]
+ },
+ "fountains": {
+  "city": [
+   "Lake Worth",
+   "Greenacres"
+  ],
+  "names": [
+   "ENCLAVE AT THE FOUNTAINS 3",
+   "FOUNTAINS SOUTH TR B-3-2",
+   "FOUNTAINS",
+   "FOUNTAINS San Marino",
+   "FOUNTAINS SOUTH CONDO 3A",
+   "FOUNTAINS SOUTH CONDO 3B",
+   "FOUNTAINS SOUTH CONDO 3C",
+   "Fountains at Palm Beach",
+   "Fountains",
+   "Fountains of Palm Beach Cond",
+   "FOUNTAINS OF PALM BEACH C",
+   "Fountains of Palm Beach Condo No 9 (Plaza Court)",
+   "FOUNTAINS OF PALM BEACH CONDO 1",
+   "FOUNTAINS OF PALM BEACH CONDO 2",
+   "FOUNTAINS OF PALM BEACH CONDO 3",
+   "FOUNTAINS OF PALM BEACH CONDO 4",
+   "FOUNTAINS OF PALM BEACH CONDO 5",
+   "FOUNTAINS OF PALM BEACH CONDO 6",
+   "FOUNTAINS OF PALM BEACH CONDO 7",
+   "FOUNTAINS OF PALM BEACH CONDO 8",
+   "FOUNTAINS OF PALM BEACH CONDO 9",
+   "FOUNTAINS OF PALM BEACH CONDO 10"
+  ]
+ },
+ "winston-trails": {
+  "city": [
+   "Lake Worth",
+   "Greenacres"
+  ],
+  "names": [
+   "WINSTON TRAILS",
+   "The Greens at Winston Trails",
+   "WINSTON TRAILS PAR 11 PH 2",
+   "WINSTON TRAILS PAR 9A",
+   "WINSTON TRAILS PAR 9B",
+   "WINSTON TRAILS PAR 1",
+   "WINSTON TRAILS PAR 2",
+   "WINSTON TRAILS PAR 3",
+   "WINSTON TRAILS PAR 4",
+   "WINSTON TRAILS PAR 5",
+   "WINSTON TRAILS PAR 6",
+   "WINSTON TRAILS PAR 7",
+   "WINSTON TRAILS PAR 8",
+   "WINSTON TRAILS PAR 9",
+   "WINSTON TRAILS PAR 10",
+   "WINSTON TRAILS PAR 11",
+   "WINSTON TRAILS PAR 12",
+   "WINSTON TRAILS PAR 13",
+   "WINSTON TRAILS PAR 14",
+   "WINSTON TRAILS PAR 15",
+   "WINSTON TRAILS PAR 16",
+   "WINSTON TRAILS PAR 17",
+   "WINSTON TRAILS PAR 18"
+  ]
+ },
+ "madison-green": {
+  "city": [
+   "Royal Palm Beach",
+   "West Palm Beach"
+  ],
+  "names": [
+   "MADISON GREEN",
+   "Madison Green",
+   "MADISON GREEN 1",
+   "MADISON GREEN 1 PAR B",
+   "MADISON GREEN 1 PARS A, H AND K",
+   "MADISON GREEN 1 PARS F AND J",
+   "MADISON GREEN 1 PARS F, G AND I",
+   "MADISON GREEN 2"
+  ]
  }
 }
