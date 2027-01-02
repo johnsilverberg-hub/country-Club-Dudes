@@ -1,5 +1,5 @@
 {
- "membership": "Private club",
+ "membership": "Private club; membership optional for homeowners",
  "stats": [
   [
    "18",
@@ -38,14 +38,28 @@
  ],
  "memberNotes": [
   [
-   "Hotel guests can also use the club, so it can be busier than a members-only club.",
-   "Ask us which membership includes the beach and yacht clubs."
+   "Beach Club",
+   "Private beach, pool, oceanfront dining and Yacht Club access. The Seagate doesn't list golf with this membership."
+  ],
+  [
+   "Resort",
+   "Full golf access, plus Beach Club and Yacht Club access, Har-Tru tennis and pickleball."
+  ],
+  [
+   "Sport & Social",
+   "Clubhouse dining, tennis, pickleball and fitness, with golf access June through September. Beach and yacht access aren't listed with this membership."
+  ],
+  [
+   "Hotel guests",
+   "The Seagate Hotel offers Golf Club and Beach Club access during your stay. Ask the hotel about tee times. Guest access isn't a club membership or a homeowner benefit."
   ]
  ],
  "homes": {
   "head": "Homes around Seagate",
   "body": [
    "Homes and condos in the Hamlet neighborhood around the course, a short drive from Atlantic Avenue and the beach.",
+   "The [Hamlet Residents Association](https://www.hamletcommunity.com/) says club membership is optional. Buying a home in The Hamlet doesn't automatically give you access to the golf, beach or yacht clubs.",
+   "Before you make an offer, send us the exact address. Check the HOA or condo documents for that home. Ask The Seagate to confirm in writing whether the seller's membership can transfer or you'll need to apply separately. Ask which memberships you qualify for, whether there's a waitlist or approval process, and the first date you can play golf. Don't assume it's closing day.",
    "Ask us which homes face the course."
   ]
  },
@@ -61,8 +75,12 @@
    "Joe Lee, in 1973. J. Drew Rogers led a renovation that finished in 2023."
   ],
   [
+   "Does a home at Seagate come with a golf membership?",
+   "Not automatically. Buying a home in The Hamlet in Delray Beach doesn't make you a Seagate Country Club member. If a listing says the seller's golf membership can transfer, get written confirmation from The Seagate before you make an offer."
+  ],
+  [
    "Does Seagate membership include the beach club?",
-   "Some memberships include the Seagate Beach Club and the Seagate Yacht Club. Ask us which ones do."
+   "It depends on the membership. The Seagate lists Beach Club and Yacht Club access with both Beach Club and Resort memberships. Resort also includes full golf access."
   ],
   [
    "Does Seagate have pickleball?",
@@ -78,5 +96,8 @@
   "https://bocaratonobserver.com/profiles/the-seagate-country-club/",
   "https://www.golfpass.com/travel-advisor/articles/golf-resort-review-the-seagate-hotel-delray-beach-florida"
  ],
- "seoDescription": "Seagate Country Club in Delray Beach. A Joe Lee course near Atlantic Ave, tennis, pickleball and a beach club. Get the fees and dues."
+ "seoDescription": "Seagate Country Club in Delray Beach. A Joe Lee course near Atlantic Ave, tennis, pickleball and a beach club. Get the fees and dues.",
+ "memberIntro": [
+  "The Seagate lists [three membership options](https://www.seagatedelray.com/membership/). We don't publish fees or dues because they change. [Fill out our form](#fees) and we'll send the current schedule."
+ ]
 }
