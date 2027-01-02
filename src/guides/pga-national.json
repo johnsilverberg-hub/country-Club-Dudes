@@ -101,5 +101,32 @@
   "https://www.pgaresort.com/golf/courses/palmer",
   "https://www.pgaresort.com/membership/summer"
  ],
- "seoDescription": "PGA National homes for sale in Palm Beach Gardens, FL. The Champion course, an optional Members Club and 12 pickleball courts. Get the fees and dues."
+ "seoDescription": "PGA National homes for sale in Palm Beach Gardens, FL. The Champion course, an optional Members Club and 12 pickleball courts. Get the fees and dues.",
+ "scorecardIntro": "Amenities at a glance, hole by hole. Owning a home doesn't automatically give you access to club or resort facilities.",
+ "beforeYouBuy": {
+  "eyebrow": "Before you buy",
+  "head": "Club and resort access",
+  "body": [
+   "Buying a home at PGA National in Palm Beach Gardens doesn't automatically include PGA National Members Club membership or access to the golf courses, racquet courts, fitness center or resort pool. Joining the club is optional, and PGA National Resort has separate rules for guests and visitors.",
+   "[Get the fees and dues](#fees)"
+  ],
+  "list": [
+   [
+    "Membership advertised with a home",
+    "Before you make an offer, ask the [PGA National Members Club](https://www.pgamembersclub.com/membership) to confirm in writing whether the seller's membership can transfer, whether you need a new application and what approval is required. Check the membership tier and when you could start using it."
+   ],
+   [
+    "Golf and tee times",
+    "[PGA National Resort](https://www.pgaresort.com/about/faq) reserves tee times for resort guests and members with golf privileges, subject to availability. Confirm which courses your membership or stay lets you play, including the Champion, and how far ahead you can book. Sports membership includes limited golf."
+   ],
+   [
+    "Pool, tennis, pickleball and fitness",
+    "The [resort pool](https://www.pgaresort.com/activities/resort-pool/) is for eligible members, their guests and hotel guests. Resort Social membership includes tennis, pickleball and fitness. If you don't plan to join, ask the resort what you can book separately."
+   ],
+   [
+    "Spa and dining",
+    "You can book a [spa treatment](https://www.pgaresort.com/spa/overview) by appointment without joining the club or staying at the hotel. For dining, check access and reservations with the restaurant you want to visit."
+   ]
+  ]
+ }
 }

@@ -1,7 +1,7 @@
 {
  "membershipLabel": "Required for new homeowners",
  "membership": "Resident Social Membership",
- "glanceNote": "Golf upgrades are optional. Full Golf Membership includes unlimited play on both courses.",
+ "glanceNote": "At Eastpointe Country Club, new homeowners must hold a Resident Social Membership. Golf upgrades are optional. Full Golf Membership includes unlimited play on both courses.",
  "stats": [
   [
    "36",
@@ -46,7 +46,15 @@
  ],
  "memberNotes": [
   [
-   "Ask the club if the seller's golf membership can transfer.",
+   "Check golf availability before you make an offer.",
+   "Give Eastpointe's [membership office](https://www.eastpointe-cc.com/Contact_Us) the home's address and your expected closing date. Ask which golf upgrade, if any, is available to you, whether there's a waitlist, and what you need to do to apply. Get the earliest date you can start playing in writing. Don't assume it's your closing date."
+  ],
+  [
+   "Don't assume the seller's golf membership transfers.",
+   "Confirm which membership the seller holds, if any. Ask the club whether it can transfer to you or whether you'll need to apply for your own golf upgrade."
+  ],
+  [
+   "",
    "The tennis club runs camps and lessons."
   ]
  ],
@@ -71,6 +79,10 @@
   [
    "Does Eastpointe have pickleball?",
    "Yes, along with Har-Tru tennis."
+  ],
+  [
+   "Does the seller's golf membership transfer when you buy a home at Eastpointe?",
+   "Don't count on the seller's golf membership transferring when you buy at Eastpointe Country Club. We can help you check with the club whether the seller's membership can transfer, whether a golf upgrade is available for the home you're considering, and when you could start playing."
   ],
   [
    "What are the membership fees and dues at Eastpointe Country Club?",
