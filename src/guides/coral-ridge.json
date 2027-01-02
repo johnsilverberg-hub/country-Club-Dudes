@@ -1,0 +1,106 @@
+{
+ "membership": "Private, by invitation",
+ "verified": "January 2027",
+ "stats": [
+  [
+   "1954",
+   "Year the club was founded"
+  ],
+  [
+   "18 + 9",
+   "Holes: Robert Trent Jones Sr. course and a Rees Jones par 3"
+  ],
+  [
+   "11",
+   "Lighted clay tennis courts"
+  ]
+ ],
+ "intro": {
+  "head": "Robert Trent Jones Sr.'s own home course, in the middle of Fort Lauderdale",
+  "body": [
+   "Coral Ridge Country Club sits among the homes of Coral Ridge Country Club Estates in northeast Fort Lauderdale, a short drive from the beach. The club was founded in 1954. It's private and non-equity, and membership is by invitation only.",
+   "Robert Trent Jones Sr. designed the 18-hole course in 1954 and made it his own home course. His son Rees Jones restored it in 2020 and added a 9-hole par-3 course in 2015. The Enclave, a gated neighborhood inside the estates, runs along the par-3 course."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Robert Trent Jones Sr. course (1954, restored by Rees Jones in 2020), a 9-hole Rees Jones par-3 course, a 12-hole putting green and east and west practice tees",
+  "Racquets": "11 lighted clay tennis courts",
+  "Pools": "25-yard heated pool",
+  "Dining": "The Terrace and the Carousel snack bar",
+  "Security & gates": "The Enclave has a gated entrance with 24-hour manned security. The rest of the estates are open streets."
+ },
+ "courses": [
+  {
+   "name": "Championship Course",
+   "where": "3801 Bayview Dr",
+   "by": "Robert Trent Jones Sr., restored by Rees Jones (2020)",
+   "body": "Jones Sr. built it in 1954 and made it his home course. The club hosts the Jones/Doherty women's amateur championship."
+  },
+  {
+   "name": "Par-3 Course",
+   "where": "Along The Enclave",
+   "by": "Rees Jones (2015)",
+   "body": "A 9-hole par-3 course for quick rounds and short-game practice."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Membership is by invitation.",
+   "The club is private and non-equity. Owning a home nearby doesn't make you a member."
+  ],
+  [
+   "The estates association is voluntary.",
+   "The Coral Ridge Country Club Estates Community Association is a voluntary association, separate from the club."
+  ],
+  [
+   "The Enclave is gated.",
+   "The Enclave, at 3850 N Federal Hwy, has a gated entrance with 24-hour manned security and was planned by Philip P. Smith."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Coral Ridge Country Club Estates",
+  "body": [
+   "Single-family homes on the streets around the club, plus The Enclave, a gated neighborhood along the par-3 course.",
+   "Ask us which homes face the course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "3801 Bayview Dr, Fort Lauderdale, FL 33308 (club)"
+  ],
+  [
+   "Phone",
+   "(954) 449-4400"
+  ]
+ ],
+ "faq": [
+  [
+   "Do I have to join Coral Ridge Country Club to live in Coral Ridge Country Club Estates?",
+   "No. The club is private, and membership is by invitation only. The estates association is voluntary too."
+  ],
+  [
+   "Who designed the Coral Ridge Country Club course?",
+   "Robert Trent Jones Sr., in 1954. Rees Jones restored it in 2020 and built the 9-hole par-3 course in 2015."
+  ],
+  [
+   "Is Coral Ridge Country Club equity?",
+   "No. It's a private, non-equity club."
+  ],
+  [
+   "Is The Enclave gated?",
+   "Yes. The Enclave has a gated entrance with 24-hour manned security."
+  ],
+  [
+   "What are the membership fees and dues at Coral Ridge Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.coralridgecc.com/",
+  "https://www.enclavecrcc.com/",
+  "https://www.crcceassociation.com/"
+ ],
+ "seoDescription": "Coral Ridge Country Club Estates and The Enclave homes for sale in Fort Lauderdale. Robert Trent Jones Sr.'s home course, private by invitation.",
+ "listingsHead": "Homes for sale in Coral Ridge Country Club Estates"
+}

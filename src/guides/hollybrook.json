@@ -1,0 +1,105 @@
+{
+ "membership": "Included for residents",
+ "verified": "January 2027",
+ "stats": [
+  [
+   "55+",
+   "Condo community"
+  ],
+  [
+   "18 + 18",
+   "Championship and executive courses"
+  ],
+  [
+   "1968",
+   "Year the course opened"
+  ]
+ ],
+ "intro": {
+  "head": "A 55-plus condo community with golf included",
+  "body": [
+   "Hollybrook Golf & Tennis Club is a gated 55-plus condo community in Pembroke Pines, with 24-hour security. According to the condo association, the golf membership fee for residents is included in the maintenance fees, and the only charge to play is the golf cart.",
+   "The 18-hole championship course opened in 1968 and had many of its greens and fairways reworked in 2014. An 18-hole executive par-3 course winds through the community. From November 1 to April 15, the course is private for residents. From April 16 to October 31 it's open to the public."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole, par-72 championship course (five tees, 4,700 to 6,500 yards), an 18-hole executive par-3 course and a driving range",
+  "Racquets": "12 tennis courts plus 6 pickleball courts",
+  "Fitness & spa": "Gym",
+  "Pools": "7 swimming pools",
+  "Dining": "Full-service restaurant overlooking the course",
+  "Social & events": "Playhouse theater, clubhouse, library and many resident clubs",
+  "Security & gates": "Gated, with 24-hour security and a roving patrol"
+ },
+ "courses": [
+  {
+   "name": "Championship Course",
+   "where": "900 Hollybrook Drive",
+   "body": "Par 72, five tees from 4,700 to 6,500 yards. Private for residents from November 1 to April 15."
+  },
+  {
+   "name": "Executive Par-3 Course",
+   "body": "18 holes that run through Phases 3 to 6 of the community."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Golf is included for residents.",
+   "The condo association says the golf membership fee is part of the maintenance fees. You pay only for the cart."
+  ],
+  [
+   "It's a 55-plus community.",
+   "Check the age and approval rules with the association before you make an offer."
+  ],
+  [
+   "Tee times go by turns.",
+   "The reservation system hands out tee times based on how often each unit's owners have played."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Hollybrook",
+  "body": [
+   "One- and two-bedroom condos, many right on the golf course.",
+   "Ask us which buildings face the course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "900 Hollybrook Drive, Pembroke Pines, FL 33025"
+  ],
+  [
+   "Pro shop",
+   "954-431-4545"
+  ]
+ ],
+ "faq": [
+  [
+   "Is golf included at Hollybrook?",
+   "Yes. The condo association says the golf membership fee is included in the maintenance fees. The only charge to play is the golf cart."
+  ],
+  [
+   "Is Hollybrook a 55-plus community?",
+   "Yes."
+  ],
+  [
+   "Can the public play Hollybrook?",
+   "From April 16 to October 31. From November 1 to April 15 the course is private for residents."
+  ],
+  [
+   "Is Hollybrook gated?",
+   "Yes, with security on duty 24 hours a day."
+  ],
+  [
+   "What are the maintenance fees at Hollybrook?",
+   "Fees change, so we don't post them. Fill out the form on this page and we'll send you the current numbers."
+  ]
+ ],
+ "sources": [
+  "https://www.hollybrook.com/",
+  "https://www.hollybrook.com/golfandtennis",
+  "https://www.hollybrook.com/tennis"
+ ],
+ "seoDescription": "Hollybrook Golf & Tennis Club condos for sale in Pembroke Pines. A gated 55-plus community with two 18-hole courses, golf included for residents.",
+ "listingsHead": "Homes for sale in Hollybrook"
+}

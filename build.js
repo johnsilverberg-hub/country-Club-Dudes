@@ -60,7 +60,7 @@ const communityUrl = (slug, town) => {
   // "dev" (MLS Development Name) wins over subdivision names: agents tag a club's listings with it far
   // more reliably than the plat names (Boca West: 27 active by development name vs 1 by subdivision).
   const dev = (e && !Array.isArray(e) && e.dev) || [];
-  if (!names.length && !dev.length && !(e && e.cityOnly)) return '';
+  if (!names.length && !dev.length && !(e && (e.cityOnly || e.contains))) return '';
   const towns = e && !Array.isArray(e) && e.city !== undefined ? [].concat(e.city) : [town].filter(Boolean);
   const ids = towns.map((t) => {
     const id = cityIds()[t];
@@ -68,7 +68,10 @@ const communityUrl = (slug, town) => {
     return id;
   }).filter(Boolean);
   // cityOnly: search the whole town (e.g. the City of Atlantis), no development or subdivision filter.
-  const fields = e && e.cityOnly ? [] : dev.length ? dev.map((v) => ['a_customPropertyDevelopmentName[]', v]) : names.map((v) => ['a_subdivision[]', v]);
+  // contains: subdivision names that CONTAIN these words (IDX aw_ field), for communities with too many
+  // plat names to list exactly (Palm-Aire has 100+ numbered condo plats; a URL over ~4,000 characters fails).
+  const contains = (e && !Array.isArray(e) && e.contains) || [];
+  const fields = e && e.cityOnly ? [] : contains.length ? contains.map((v) => ['aw_subdivision[]', v]) : dev.length ? dev.map((v) => ['a_customPropertyDevelopmentName[]', v]) : names.map((v) => ['a_subdivision[]', v]);
   return idxUrl([...ids.map((id) => ['city[]', id]), ...fields]);
 };
 const allHomesUrl = () => idxUrl(Object.values(cityIds()).map((id) => ['city[]', id]));
@@ -232,7 +235,7 @@ function callLine(club, lead) {
 
 // Towns listed south to north along the county. A town not listed here sorts after these, A to Z.
 const TOWN_ORDER = [
-  'Parkland', 'Boca Raton', 'Highland Beach', 'Delray Beach', 'Gulf Stream', 'Boynton Beach', 'Ocean Ridge',
+  'Pembroke Pines', 'Weston', 'Davie', 'Fort Lauderdale', 'Pompano Beach', 'Coral Springs', 'Deerfield Beach', 'Parkland', 'Boca Raton', 'Highland Beach', 'Delray Beach', 'Gulf Stream', 'Boynton Beach', 'Ocean Ridge',
   'Lantana', 'Manalapan', 'Lake Worth', 'Lake Worth Beach', 'Atlantis', 'Greenacres', 'Wellington',
   'Royal Palm Beach', 'Loxahatchee', 'Westlake', 'West Palm Beach', 'Palm Beach', 'Riviera Beach',
   'Lake Park', 'North Palm Beach', 'Palm Beach Gardens', 'Juno Beach', 'Jupiter', 'Jupiter Island', 'Tequesta',
@@ -646,7 +649,7 @@ function homePage() {
   const doors = [
     ['Buying in a club', 'Match your golf, social life and budget to the right club before you fall for a house in the wrong one.', 'Get my Club Match', '#match', 'solid'],
     ['Buying outside a club, or not sure yet', "Not everyone wants dues. We'll lay out the tradeoff honestly and show you homes with or without a membership attached.", 'Communities without a club', '/search/no-club/', 'outline'],
-    ['Comparing clubs', `Our guides to ${clubs.length} Palm Beach County clubs: what each is known for and what's for sale inside the gates.`, 'Browse the club guides', '/clubs/', 'solid'],
+    ['Comparing clubs', `Our guides to ${clubs.length} clubs and golf communities from Pembroke Pines to Jupiter Island: what each is known for and what's for sale.`, 'Browse the club guides', '/clubs/', 'solid'],
     ['Selling a club home', 'Your buyer picks the club first and the house second. We market the membership and lifestyle alongside the home.', 'Talk through a sale', '#match', 'outline'],
   ];
   return layout({
@@ -810,12 +813,12 @@ ${pageHero('New developments', 'New club communities', "New construction with a 
 
 function clubsIndex() {
   return layout({
-    title: 'Palm Beach County Country Clubs | Country Club Dudes',
-    description: `Guides to ${clubs.length} private country clubs in Palm Beach County and next door, from Parkland to Jupiter Island: golf, racquets, membership and homes for sale.`,
-    jsonld: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Palm Beach County country clubs',
+    title: 'Palm Beach & Broward Country Clubs | Country Club Dudes',
+    description: `Guides to ${clubs.length} country clubs and golf communities in Palm Beach and Broward counties, from Pembroke Pines to Jupiter Island: golf, racquets, membership and homes for sale.`,
+    jsonld: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Palm Beach and Broward country clubs',
       itemListElement: clubs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${SITE}/clubs/${c.slug}/` })) }),
     body: `
-${pageHero('Club guides', 'Palm Beach County country clubs', `${clubs.length} private clubs across Palm Beach County, plus a few just over the line in Parkland, Tequesta and Jupiter Island, grouped by town. Each guide covers the golf, racquets, dining, how membership works and what's for sale inside the gates.`)}
+${pageHero('Club guides', 'Palm Beach and Broward country clubs', `${clubs.length} clubs and golf communities from Pembroke Pines to Jupiter Island, grouped by town. Each guide covers the golf, racquets, dining, how membership works and what's for sale.`)}
 <section class="band light">
   <div class="wrap">
 ${byTown(clubs).map(([town, list]) => `    <div class="town-group"><h2>${townHref(town) ? `<a href="${townHref(town)}">${esc(town)}</a>` : esc(town)}</h2>
@@ -1158,7 +1161,7 @@ function coursesSection(club) {
   <div class="wrap">
     <div class="sec-head"><div><p class="eyebrow">The golf</p><h2 style="margin-top:12px">${club.courses.length === 1 ? 'The course' : `${club.courses.length} courses`}</h2></div>${club.coursesNote ? `<p>${esc(club.coursesNote)}</p>` : ''}</div>
     <div class="card-grid">
-${club.courses.map((c) => `      <article class="course-card"><span class="eyebrow">${esc(c.where)}</span><h3>${esc(c.name)}</h3>${c.by ? `<p class="by">${esc(c.by)}</p>` : ''}${c.body ? `<p>${esc(c.body)}</p>` : ''}</article>`).join('\n')}
+${club.courses.map((c) => `      <article class="course-card">${c.where ? `<span class="eyebrow">${esc(c.where)}</span>` : ''}<h3>${esc(c.name)}</h3>${c.by ? `<p class="by">${esc(c.by)}</p>` : ''}${c.body ? `<p>${esc(c.body)}</p>` : ''}</article>`).join('\n')}
     </div>
   </div>
 </section>
