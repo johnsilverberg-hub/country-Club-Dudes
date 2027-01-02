@@ -879,7 +879,7 @@ ${listingsAfterHtml(c)}        <div class="cta-row"><a class="btn solid" href="$
   return `${head(0)}
     <div class="listings" id="listings">
         <p class="pending">${esc((c.listingsPending || [])[0] || `Live listings for ${c.name} are coming soon.`)}</p>
-        <p>${esc((c.listingsPending || [])[1] || "Want to see what's for sale here today? Send a Club Match below and John will send you every active listing.")}</p>
+${listingsAfterHtml(c)}        <p>${esc((c.listingsPending || [])[1] || "Want to see what's for sale here today? Send a Club Match below and John will send you every active listing.")}</p>
         <a class="btn solid" href="#match">Send me the listings</a>
       </div>`;
 }
