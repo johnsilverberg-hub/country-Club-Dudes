@@ -1010,7 +1010,8 @@
    "CITY OF ATLANTIS",
    "CITY OFATLANTIS",
    "PALMS AT ATLANTIS"
-  ]
+  ],
+  "cityOnly": true
  },
  "preserve-at-ironhorse": {
   "dev": [

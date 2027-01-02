@@ -5,6 +5,7 @@ date: 2026-12-09
 author: The Country Club Dudes
 topic: Club guides
 clubs: bear-lakes
+updated: 2027-01-02
 ---
 
 [Bear Lakes Country Club](/clubs/bear-lakes/) in West Palm Beach has a simple reputation: it's a golfer's club. That isn't our label. It's how Jack Nicklaus describes it on the club's own site. If you're looking at Bear Lakes, the real question is what that reputation means for your week once you're a member. This guide covers the golf, the daily games, the practice setup and the questions worth asking before you join.
@@ -36,9 +37,9 @@ Why that matters:
 The club's membership page describes 36 holes of Jack Nicklaus Signature and Davis Love III Signature golf.
 
 - **The Lakes Course** is a Jack Nicklaus Signature "Parkland Style" course. Nicklaus Design lists it at 7,439 yards, par 72, originally designed in 1984 and renovated in 2003.
-- **The Davis Love III Signature "American Links Style" course** is the second layout. The club's About page describes it as "coming soon," so ask the membership office where that course stands and what play looks like in the meantime.
+- **The Davis Love III Signature "American Links Style" course** is the second layout, now called The Burn. The club's [hours page](https://www.bearlakes.org/about-us/hours-of-operation) lists tee times on both The Burn and the Lakes Course.
 
-Two different styles means two different tests: a parkland layout and a links-style layout that the club lists as coming. For a golfer who plays several times a week, variety is what keeps a home course interesting.
+Two different styles means two different tests: a parkland layout and a links-style layout. For a golfer who plays several times a week, variety is what keeps a home course interesting.
 
 ## What does the practice facility include?
 
@@ -58,7 +59,7 @@ No. In the same quote, Nicklaus says Bear Lakes "never lost sight of the importa
 Beyond golf, the club lists:
 
 - Six Har-Tru tennis courts, lighted for night play (membership page)
-- A 25-meter pool (Amenities page)
+- A new 25-meter pool in an Aquatics Center the club expects to be ready by mid-2027 (Amenities page)
 - An indoor/outdoor dining venue the club says is coming in 2027 (Amenities page)
 - A renovated 22,000-square-foot clubhouse with a view of the 9th and 18th holes of the Lakes Course (About page)
 

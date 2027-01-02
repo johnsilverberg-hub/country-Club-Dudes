@@ -60,14 +60,15 @@ const communityUrl = (slug, town) => {
   // "dev" (MLS Development Name) wins over subdivision names: agents tag a club's listings with it far
   // more reliably than the plat names (Boca West: 27 active by development name vs 1 by subdivision).
   const dev = (e && !Array.isArray(e) && e.dev) || [];
-  if (!names.length && !dev.length) return '';
+  if (!names.length && !dev.length && !(e && e.cityOnly)) return '';
   const towns = e && !Array.isArray(e) && e.city !== undefined ? [].concat(e.city) : [town].filter(Boolean);
   const ids = towns.map((t) => {
     const id = cityIds()[t];
     if (!id) console.warn(`IDX: no city ID for "${t}" (${slug}); add it to heroSearch.cityIds in src/search.json.`);
     return id;
   }).filter(Boolean);
-  const fields = dev.length ? dev.map((v) => ['a_customPropertyDevelopmentName[]', v]) : names.map((v) => ['a_subdivision[]', v]);
+  // cityOnly: search the whole town (e.g. the City of Atlantis), no development or subdivision filter.
+  const fields = e && e.cityOnly ? [] : dev.length ? dev.map((v) => ['a_customPropertyDevelopmentName[]', v]) : names.map((v) => ['a_subdivision[]', v]);
   return idxUrl([...ids.map((id) => ['city[]', id]), ...fields]);
 };
 const allHomesUrl = () => idxUrl(Object.values(cityIds()).map((id) => ['city[]', id]));
@@ -923,7 +924,7 @@ ${facts.length ? `    <div class="sec-head">
     <div class="glance${cards.length ? ' cards' : ''}" style="grid-template-columns:repeat(${facts.length},minmax(0,1fr))">
 ${facts.map(([k, v, t]) => `      <div>${k ? `<span class="eyebrow">${k}</span>` : ''}<strong>${esc(v)}</strong>${t ? `<p>${esc(t)}</p>` : ''}</div>`).join('\n')}
     </div>
-${club.glanceAfter ? `    <div class="glance-note">${faqHtml(club.glanceAfter)}</div>\n` : ''}` : ''}${reel}
+${club.glanceAfter ? `    <div class="glance-note">${faqHtml(club.glanceAfter).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')}</div>\n` : ''}` : ''}${reel}
   </div>
 </section>
 `;
@@ -1137,7 +1138,7 @@ ${statsStrip(club)}${i || ins ? `    <div class="split club-intro">
         <hr class="rule">
       </div>
       <div class="intro-body">
-${i ? linkNames(i.body, club.slug).map((p) => `        <p>${p}</p>`).join('\n') : ''}
+${i ? linkNames(i.body, club.slug).map((p) => `        <p>${p.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}" target="_blank" rel="noopener">${a}</a>`)}</p>`).join('\n') : ''}
 ${ins ? `        <aside class="insider">
           <p class="eyebrow">The insider take</p>
           <h3>${esc(ins.head)}</h3>
