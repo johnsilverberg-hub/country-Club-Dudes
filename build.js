@@ -573,7 +573,7 @@ const FRONT_NINE = [
 
 function matchSection(club) {
   const head = club
-    ? `<p class="eyebrow">Interested in ${esc(club.name)}?</p>
+    ? `<p class="eyebrow">${club.matchEyebrow ? esc(club.matchEyebrow) : `Interested in ${esc(club.name)}?`}</p>
       <h2>${esc(club.matchHead || "Get the real numbers and what's for sale.")}</h2>
       <p class="intro">${esc(club.matchIntro || "Tell us a little about what you want and we'll send current listings, membership costs, and similar clubs worth a look.")}</p>`
     : `<p class="eyebrow">Club Match</p>
@@ -1060,6 +1060,23 @@ ${b.note ? `        <p class="rf-fine">${esc(b.note)}</p>
 }
 
 function feeGate(club, section = CLUBS) {
+  // feeSwap: {head, body[], card:{eyebrow, head, text, button}} replaces the fee copy and form (e.g. a closed course).
+  const fs = club.feeSwap;
+  if (fs) return `<section class="band dark-2 fee-gate" id="fees">
+  <div class="wrap">
+    <div class="fee-copy">
+      <h2>${esc(fs.head)}</h2>
+${fs.body.map((b) => `      <p class="intro">${esc(b).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>`).join('\n')}
+    </div>
+    <a class="fee-form swap-card" href="#match">
+      <p class="eyebrow">${esc(fs.card.eyebrow)}</p>
+      <h3>${esc(fs.card.head)}</h3>
+      <p>${esc(fs.card.text)}</p>
+      <span class="btn gold">${esc(fs.card.button)}</span>
+    </a>
+  </div>
+</section>
+`;
   return `<section class="band dark-2 fee-gate" id="fees">
   <div class="wrap">
     <div class="fee-copy">
@@ -1320,7 +1337,7 @@ function clubPage(club, section = CLUBS) {
       <p class="lede">${esc(club.lede || club.blurb).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}" target="_blank" rel="noopener">${a}</a>`)}</p>
 ${tagRow(club)}
       <div class="cta-row">
-        <a class="btn gold" href="#fees">Get membership fees &amp; dues</a>
+        <a class="btn gold" href="#fees">${club.heroFeeLabel ? esc(club.heroFeeLabel) : 'Get membership fees &amp; dues'}</a>
         ${heroListingsBtn(club, 'outline')}
       </div>
     </div>

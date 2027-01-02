@@ -286,6 +286,10 @@ form .btn{min-height:52px;margin-top:8px;width:100%}
 .listings-after-head{font:400 24px/1.25 var(--display);margin:24px 0 10px}
 .after-list{margin:0 0 18px;padding-left:20px;max-width:46em}
 .after-list li{margin:0 0 10px;line-height:1.6}
+.swap-card{display:block;text-decoration:none;color:var(--ink);padding:40px;border-radius:var(--radius)}
+.swap-card .btn{width:100%;min-height:52px}
+.swap-card h3{font:400 26px/1.25 var(--display);margin:8px 0 12px}
+.swap-card p{margin:0 0 18px}
 .listings-below{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
 .listings-below h3{font:400 26px/1.25 var(--display);margin:8px 0 12px}
 .closing{text-align:center}
