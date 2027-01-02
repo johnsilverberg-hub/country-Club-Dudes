@@ -1,5 +1,5 @@
 {
- "membership": "Golf optional",
+ "membership": "Sports required, golf optional",
  "stats": [
   [
    "18",
@@ -39,8 +39,12 @@
  ],
  "memberNotes": [
   [
-   "Golf membership is optional. Homeowners get the social side of the club.",
-   "Ask us which membership the home you like carries."
+   "Resident Sports Membership is required for homeowners.",
+   "It gives you access to tennis and pickleball courts, the fitness center and group classes, pools, club dining, Kid's Cove and year-round social events."
+  ],
+  [
+   "Resident Golf Membership is an optional upgrade.",
+   "It adds full access to the 18-hole golf course, driving range and practice facilities."
   ]
  ],
  "homes": {
@@ -63,7 +67,11 @@
   ],
   [
    "Is golf membership required at Parkland Golf & Country Club?",
-   "No. Golf membership is optional."
+   "No. Parkland Golf & Country Club requires homeowners to have a Resident Sports Membership. Resident Golf Membership is an optional upgrade."
+  ],
+  [
+   "Does golf membership transfer with a Parkland Golf & Country Club home?",
+   "Don't assume the seller's golf membership transfers with a Parkland Golf & Country Club home. Ask the club what golf membership you qualify for at that address and when you can start playing."
   ],
   [
    "Who built Parkland Golf & Country Club?",
@@ -83,5 +91,8 @@
   "https://golfproperty.com/communities/parkland-golf-and-country-club/",
   "https://www.zfc.com/real-estate/Parkland/Parkland-Golf-And-Country-Club"
  ],
- "seoDescription": "Parkland Golf & Country Club homes for sale. A Greg Norman course, Toll Brothers homes, tennis, pickleball and splash pads. Get fees and dues."
+ "seoDescription": "Parkland Golf & Country Club homes for sale. A Greg Norman course, Toll Brothers homes, tennis, pickleball and splash pads. Get fees and dues.",
+ "listingsAfter": [
+  "Buying a resale? Before you make an offer, ask the club to confirm in writing whether the seller's golf membership can transfer or you need to apply for your own. Ask if there's a spot available or a waitlist, and whether you can book tee times at closing or only later."
+ ]
 }
