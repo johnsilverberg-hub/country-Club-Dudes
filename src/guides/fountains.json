@@ -1,0 +1,104 @@
+{
+ "membership": "Ask for your address",
+ "verified": "January 2027",
+ "stats": [
+  [
+   "18",
+   "Holes at Fountains"
+  ],
+  [
+   "12",
+   "Har-Tru clay tennis courts"
+  ],
+  [
+   "2",
+   "Clubs, with Indian Spring"
+  ]
+ ],
+ "intro": {
+  "head": "A big gated community with an active tennis club",
+  "body": [
+   "Fountains Country Club sits inside The Fountains, a large gated community on Lake Worth Road west of Lake Worth, between the Turnpike and I-95. Homes range from condos to single-family houses, spread across many separate sections.",
+   "The club now runs together with Indian Spring Country Club in Boynton Beach. Fountains has an 18-hole course, a Tennis Center with 12 Har-Tru clay courts (4 lit for night play), a pool and its own dining room. Members with the right membership can also play Indian Spring's two courses."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole course at Fountains, plus Indian Spring's two courses with a Dual membership",
+  "Racquets": "12 Har-Tru clay tennis courts, 4 lighted, plus pickleball",
+  "Pools": "Pool",
+  "Dining": "Fountains dining room, plus Indian Spring",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "Fountains",
+   "where": "Inside The Fountains",
+   "body": "18 holes with water in play on many of them. It's the course the club shares with Indian Spring members on a Dual Full Golf membership."
+  }
+ ],
+ "memberNotes": [
+  [
+   "Four ways to join.",
+   "The club's [membership page](https://www.indianspringcc.com/membership) lists Dual Full Golf (both clubs), Indian Spring Only Full Golf, Dual Club Social, and Social at either Indian Spring or Fountains."
+  ],
+  [
+   "Tennis and pickleball are at Fountains.",
+   "Dual members use the Fountains tennis and pickleball courts."
+  ],
+  [
+   "Check the rules for your section.",
+   "The Fountains is made up of many separate associations, and some sections are 55+. GRS Management, which runs one of them, describes The Fountains as a gated golf community with no membership requirement. Confirm that for the exact address before you buy."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in The Fountains",
+  "body": [
+   "Condos, villas, townhomes and single-family homes in separate sections, each with its own association.",
+   "Ask us which sections face the course and which are 55+."
+  ]
+ },
+ "location": [
+  [
+   "Area",
+   "Lake Worth Road between Florida's Turnpike and I-95, west of Lake Worth"
+  ],
+  [
+   "Club phone",
+   "Fountains Country Club, 561-642-2700"
+  ]
+ ],
+ "faq": [
+  [
+   "Do I have to join Fountains Country Club to live in The Fountains?",
+   "GRS Management, which manages one of The Fountains' associations, describes it as a gated golf community with no membership requirement. Rules can differ by section, so confirm with the association for the exact address."
+  ],
+  [
+   "Is Fountains Country Club connected to Indian Spring?",
+   "Yes. The two clubs share one website and one set of memberships. Dual memberships cover both clubs."
+  ],
+  [
+   "How many tennis courts does Fountains have?",
+   "12 Har-Tru clay courts, 4 of them lighted for night play."
+  ],
+  [
+   "Is The Fountains a 55+ community?",
+   "Some sections are 55+ and some aren't. Ask us which is which."
+  ],
+  [
+   "Does a seller's membership transfer with a Fountains home?",
+   "Don't assume it does. Ask the club to confirm in writing what, if anything, carries over with the sale."
+  ],
+  [
+   "What are the membership fees and dues at Fountains Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.indianspringcc.com/about",
+  "https://www.indianspringcc.com/membership",
+  "https://www.indianspringcc.com/tennis-and-pickleball",
+  "https://www.indianspringcc.com/fountains-course-tour",
+  "https://www.grsmgt.com/association/deste-court-the-fountains/"
+ ],
+ "seoDescription": "Fountains Country Club homes for sale in Lake Worth, FL. A gated golf community with 12 clay tennis courts, paired with Indian Spring. See live listings."
+}

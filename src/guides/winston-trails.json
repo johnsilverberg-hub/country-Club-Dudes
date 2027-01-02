@@ -1,0 +1,101 @@
+{
+ "membership": "Optional",
+ "verified": "January 2027",
+ "stats": [
+  [
+   "1,891",
+   "Single-family homes"
+  ],
+  [
+   "18",
+   "Holes, Joe Lee course"
+  ],
+  [
+   "6 + 2",
+   "Tennis and pickleball courts"
+  ]
+ ],
+ "intro": {
+  "head": "Gated golf living without a required membership",
+  "body": [
+   "Winston Trails is a gated community of 1,891 single-family homes in western Lake Worth. The homes surround Winston Trails Golf Club, a public course.",
+   "The course is a Joe Lee design that plays to over 7,000 yards from the back tees. Residents also have an Olympic-size heated pool, 6 tennis courts, 2 pickleball courts, a fitness park and a 2-mile walking and biking path."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole Joe Lee course, open to the public, with a lighted driving range",
+  "Racquets": "6 tennis courts and 2 pickleball courts",
+  "Fitness & spa": "Fitness park, plus the golf club's fitness center",
+  "Pools": "Olympic-size, temperature-controlled pool",
+  "Dining": "The Trails at Winston, open to the public",
+  "Security & gates": "Gated community"
+ },
+ "courses": [
+  {
+   "name": "Winston Trails Golf Club",
+   "where": "6101 Winston Trails Blvd",
+   "by": "Joe Lee",
+   "body": "Over 7,000 yards from the championship tees, with a 70-yard short-game area, chipping green and a driving range lit for night practice."
+  }
+ ],
+ "memberNotes": [
+  [
+   "The course is public.",
+   "Anyone can book a tee time at Winston Trails Golf Club."
+  ],
+  [
+   "Golf memberships are optional.",
+   "The golf club sells its own memberships. You don't need one to live here."
+  ],
+  [
+   "Villages have their own rules.",
+   "Winston Trails is split into villages such as Bay Hill, Muirfield, Oakmont and Shadow Creek. Check the village and master association rules for the home you want."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Winston Trails",
+  "body": [
+   "1,891 single-family homes in villages around the course.",
+   "Ask us which homes face the course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "6101 Winston Trails Blvd, Lake Worth, FL 33463 (golf club)"
+  ]
+ ],
+ "faq": [
+  [
+   "Do I have to join a club to live in Winston Trails?",
+   "No. The golf course is public, and golf memberships are sold separately by the golf club."
+  ],
+  [
+   "Who designed the Winston Trails golf course?",
+   "Joe Lee."
+  ],
+  [
+   "How many homes are in Winston Trails?",
+   "1,891 single-family homes, according to the Winston Trails HOA."
+  ],
+  [
+   "Is Winston Trails gated?",
+   "Yes."
+  ],
+  [
+   "What amenities does Winston Trails have?",
+   "An Olympic-size heated pool, 6 tennis courts, 2 pickleball courts, a fitness park and a 2-mile walking and biking path, plus the golf club and its restaurant."
+  ],
+  [
+   "What are the membership fees and dues at Winston Trails Golf Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://winstontrailshoa.com/",
+  "https://winston.golf/course-details/",
+  "https://winston.golf/practice-facilities/",
+  "https://winston.golf/winstons-on-the-green/"
+ ],
+ "seoDescription": "Winston Trails homes for sale in Lake Worth, FL. A gated community of 1,891 homes around a public Joe Lee golf course. No golf membership needed."
+}
