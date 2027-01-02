@@ -1,0 +1,91 @@
+{
+ "membership": "Open to the public",
+ "verified": "January 2027",
+ "stats": [
+  [
+   "1971",
+   "Year the course opened"
+  ],
+  [
+   "18",
+   "Holes, Arthur Hills layout"
+  ],
+  [
+   "2026",
+   "Greens rebuilt, reopened Oct 1"
+  ]
+ ],
+ "intro": {
+  "head": "A public course in Deerfield Beach, just rebuilt",
+  "body": [
+   "Deer Creek is a neighborhood of condos, villas and homes in Deerfield Beach around the Deer Creek golf course. The course is public, and the club keeps a waitlist for memberships.",
+   "The course opened in 1971 and hosted the LPGA Mazda Classic from 1979 to 1984. It reopened on October 1, 2026 after a restoration that rebuilt all 18 greens to USGA specifications with TifEagle grass, returned it to Arthur Hills' 2004 layout, expanded the range and added a chipping green of more than 8,000 square feet."
+  ]
+ },
+ "scorecard": {
+  "Golf": "18-hole public course on the Arthur Hills 2004 layout, with an expanded range and a chipping green of more than 8,000 square feet",
+  "Dining": "Deer Creek Grille",
+  "Social & events": "Ballroom event venue"
+ },
+ "courses": [
+  {
+   "name": "Deer Creek Golf Club",
+   "by": "Arthur Hills (2004 layout)",
+   "body": "Opened in 1971. It hosted the LPGA Mazda Classic from 1979 to 1984 and USGA qualifiers. All 18 greens were rebuilt in 2026."
+  }
+ ],
+ "memberNotes": [
+  [
+   "The course is public.",
+   "Anyone can book a tee time at Deer Creek."
+  ],
+  [
+   "Memberships have a waitlist.",
+   "The club asks golfers who want a membership to join its waitlist."
+  ],
+  [
+   "Each neighborhood has its own association.",
+   "Deer Creek is made up of separate condo and villa communities, like the Lakes, Wildwood and the Villas. Check the rules for the one you want."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Deer Creek",
+  "body": [
+   "Condos, villas and single-family homes in neighborhoods around the course.",
+   "Ask us which homes face the course."
+  ]
+ },
+ "location": [
+  [
+   "Town",
+   "Deerfield Beach, FL"
+  ]
+ ],
+ "faq": [
+  [
+   "Do I have to join Deer Creek to live there?",
+   "We didn't find any requirement. The course is public, and memberships are sold separately by the club, which keeps a waitlist."
+  ],
+  [
+   "When did Deer Creek reopen?",
+   "On October 1, 2026, after a restoration that rebuilt all 18 greens."
+  ],
+  [
+   "Who designed Deer Creek?",
+   "The course is back on Arthur Hills' 2004 layout."
+  ],
+  [
+   "Did Deer Creek host a pro tournament?",
+   "Yes. The LPGA Mazda Classic was played there from 1979 to 1984."
+  ],
+  [
+   "What are the membership fees and dues at Deer Creek?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.deercreekflorida.com/"
+ ],
+ "seoDescription": "Deer Creek homes and condos for sale in Deerfield Beach. A public Arthur Hills course, once home of the LPGA Mazda Classic, rebuilt in 2026.",
+ "listingsHead": "Homes for sale in Deer Creek"
+}

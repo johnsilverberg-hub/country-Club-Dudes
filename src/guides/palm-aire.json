@@ -1,0 +1,104 @@
+{
+ "membership": "Open to the public",
+ "verified": "January 2027",
+ "stats": [
+  [
+   "54",
+   "Holes on three courses"
+  ],
+  [
+   "1959",
+   "Year the first course opened"
+  ],
+  [
+   "2",
+   "Driving ranges"
+  ]
+ ],
+ "intro": {
+  "head": "Three golf courses in the middle of Pompano Beach",
+  "body": [
+   "Palm-Aire is a large neighborhood of condos, villas and single-family homes in Pompano Beach, built around the three courses of Palm Aire Country Club. ClubLink runs the club. It welcomes all golfers for daily-fee play and also sells memberships.",
+   "The first course, the Palms, opened in 1959. Tom and George Fazio added the Oaks in 1971 and the Cypress in 1972. Sam Snead once set the Palms course record with a 65."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Three 18-hole courses: the Palms, the Cypress and the Oaks. Two golf shops, two driving ranges and a golf academy."
+ },
+ "courses": [
+  {
+   "name": "The Palms",
+   "by": "William Mitchell",
+   "body": "6,944 yards, par 72, five sets of tees, recently regrassed with TifEagle greens."
+  },
+  {
+   "name": "The Cypress",
+   "by": "Tom and George Fazio (1972)",
+   "body": "6,810 yards, par 72, five sets of tees, recently regrassed with TifEagle greens."
+  },
+  {
+   "name": "The Oaks",
+   "by": "Tom and George Fazio (1971)",
+   "body": "6,910 yards, par 71, four sets of tees."
+  }
+ ],
+ "memberNotes": [
+  [
+   "The courses are public.",
+   "Palm Aire Country Club is a daily-fee facility that welcomes all golfers."
+  ],
+  [
+   "Memberships are sold by the club.",
+   "ClubLink sells golf memberships at Palm Aire. We didn't find anything saying homeowners have to join."
+  ],
+  [
+   "Each building has its own association.",
+   "Palm-Aire is made up of many condo and homeowner associations. Check the rules for the one you're buying in."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Palm-Aire",
+  "body": [
+   "Mostly condos, plus villas, townhomes and single-family homes, many along the three courses.",
+   "Ask us which buildings face the course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "3701 Oaks Clubhouse Dr, Pompano Beach, FL 33069 (club)"
+  ],
+  [
+   "Phone",
+   "954-978-1737"
+  ]
+ ],
+ "faq": [
+  [
+   "Do I have to join Palm Aire Country Club to live in Palm-Aire?",
+   "We didn't find any requirement. The courses are open to the public, and ClubLink sells memberships separately. Check the association rules for the home you want."
+  ],
+  [
+   "How many golf courses does Palm-Aire have?",
+   "Three 18-hole courses: the Palms, the Cypress and the Oaks."
+  ],
+  [
+   "Who designed the Palm-Aire courses?",
+   "Tom and George Fazio designed the Oaks (1971) and the Cypress (1972). William Mitchell designed the Palms."
+  ],
+  [
+   "Who runs Palm Aire Country Club?",
+   "ClubLink."
+  ],
+  [
+   "What are the membership fees and dues at Palm Aire Country Club?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://palmaire.clublink.com/",
+  "https://palmaire.clublink.com/about/"
+ ],
+ "seoDescription": "Palm-Aire homes and condos for sale in Pompano Beach. Three public 18-hole courses at Palm Aire Country Club, with memberships sold separately.",
+ "listingsHead": "Homes for sale in Palm-Aire"
+}

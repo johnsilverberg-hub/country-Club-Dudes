@@ -1,0 +1,103 @@
+{
+ "membership": "Private club",
+ "verified": "January 2027",
+ "stats": [
+  [
+   "36",
+   "Holes by Robert Trent Jones Jr."
+  ],
+  [
+   "50,000",
+   "Sq. ft. renovated clubhouse"
+  ],
+  [
+   "8",
+   "Har-Tru tennis courts"
+  ]
+ ],
+ "intro": {
+  "head": "36 private holes in Weston",
+  "body": [
+   "Weston Hills is a Weston neighborhood built around The Club at Weston Hills, a private club run by Arcis Golf. It was known for years as Weston Hills Country Club.",
+   "Robert Trent Jones Jr. designed both 18-hole courses. The Tour course was recently reimagined by Fry/Straka. The club has hosted the Honda Classic and the LPGA Chrysler Plymouth Tournament of Champions."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Two 18-hole Robert Trent Jones Jr. courses, the Tour and the Players, and two practice facilities (Weston Academy)",
+  "Racquets": "8 Har-Tru tennis courts plus pickleball",
+  "Fitness & spa": "Fitness center",
+  "Pools": "Aquatics complex",
+  "Dining": "Table Eighty-Nine in the newly renovated 50,000 sq. ft. clubhouse",
+  "Social & events": "The Royal Palm Ballroom"
+ },
+ "courses": [
+  {
+   "name": "Tour Course",
+   "by": "Robert Trent Jones Jr., reimagined by Fry/Straka",
+   "body": "Par 72, 7,069 yards."
+  },
+  {
+   "name": "Players Course",
+   "by": "Robert Trent Jones Jr.",
+   "body": "Par 72, 7,260 yards."
+  }
+ ],
+ "memberNotes": [
+  [
+   "It's a private club.",
+   "The Club at Weston Hills is private and run by Arcis Golf."
+  ],
+  [
+   "Ask before you buy.",
+   "The club's site doesn't say whether homeowners must join. Ask the club and the association for the home you want."
+  ],
+  [
+   "Ask about Arcis Access.",
+   "The club offers an Arcis Access upgrade. Ask the club what it includes."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Weston Hills",
+  "body": [
+   "Single-family homes in neighborhoods such as Bay Pointe, Poinciana, Hunters Pointe, Eagle Run and Victoria Pointe.",
+   "Ask us which homes face the course."
+  ]
+ },
+ "location": [
+  [
+   "Address",
+   "2600 Country Club Way, Weston, FL 33332 (club)"
+  ],
+  [
+   "Phone",
+   "954.384.4600"
+  ]
+ ],
+ "faq": [
+  [
+   "Do I have to join The Club at Weston Hills to live there?",
+   "The club's site doesn't say. Ask the club and the homeowners association for the home you want."
+  ],
+  [
+   "How many holes does Weston Hills have?",
+   "36, on two Robert Trent Jones Jr. courses, the Tour and the Players."
+  ],
+  [
+   "Who runs The Club at Weston Hills?",
+   "Arcis Golf."
+  ],
+  [
+   "Did Weston Hills host the Honda Classic?",
+   "Yes. It also hosted the LPGA Chrysler Plymouth Tournament of Champions."
+  ],
+  [
+   "What are the membership fees and dues at The Club at Weston Hills?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.arcisgolf.com/clubs/the-club-at-weston-hills/"
+ ],
+ "seoDescription": "Weston Hills homes for sale in Weston, FL, around The Club at Weston Hills: 36 private holes by Robert Trent Jones Jr. and a renovated clubhouse.",
+ "listingsHead": "Homes for sale in Weston Hills"
+}

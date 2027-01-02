@@ -1,0 +1,98 @@
+{
+ "membership": "Open to the public",
+ "verified": "January 2027",
+ "stats": [
+  [
+   "27",
+   "Holes on three nines"
+  ],
+  [
+   "3",
+   "Nines: Grand, Royal and Sabal"
+  ],
+  [
+   "1",
+   "Hotel on site"
+  ]
+ ],
+ "intro": {
+  "head": "27 public holes and a hotel in Pembroke Pines",
+  "body": [
+   "Grand Palms is a Pembroke Pines neighborhood of homes, townhomes and condos around the Grand Palms golf course and hotel. The golf welcomes locals, members and visiting golfers.",
+   "The course has three nine-hole courses, Grand, Royal and Sabal, played in pairs. The owners have also posted a proposed concept for a new hotel and resort at Grand Palms. It's only a proposal, and their renderings are marked as subject to change."
+  ]
+ },
+ "scorecard": {
+  "Golf": "Three nine-hole courses (Grand, Royal and Sabal) played as 18-hole pairs, up to 6,813 yards",
+  "Social & events": "Hotel on site"
+ },
+ "courses": [
+  {
+   "name": "Grand / Royal",
+   "body": "Up to 6,813 yards from the gold tees."
+  },
+  {
+   "name": "Royal / Sabal",
+   "body": "Up to 6,724 yards from the gold tees."
+  },
+  {
+   "name": "Sabal / Grand",
+   "body": "Up to 6,547 yards from the gold tees."
+  }
+ ],
+ "memberNotes": [
+  [
+   "The golf is public.",
+   "Anyone can book a tee time at Grand Palms."
+  ],
+  [
+   "A new resort is proposed.",
+   "The owners have shared a concept for a new hotel and resort. It isn't approved or built, so ask us for the latest before you buy."
+  ],
+  [
+   "Neighborhoods have their own associations.",
+   "Check the association rules for the home you want."
+  ]
+ ],
+ "homes": {
+  "head": "Homes in Grand Palms",
+  "body": [
+   "Single-family homes, townhomes and condos around the 27 holes.",
+   "Ask us which homes face the course."
+  ]
+ },
+ "location": [
+  [
+   "Town",
+   "Pembroke Pines, FL"
+  ],
+  [
+   "Phone",
+   "954-431-8800 (hotel and tee times)"
+  ]
+ ],
+ "faq": [
+  [
+   "Is Grand Palms golf open to the public?",
+   "Yes. It welcomes locals, members and visiting golfers."
+  ],
+  [
+   "How many holes does Grand Palms have?",
+   "27, on three nine-hole courses: Grand, Royal and Sabal."
+  ],
+  [
+   "Is Grand Palms being redeveloped?",
+   "The owners have posted a proposed concept for a new hotel and resort. It's only a proposal so far."
+  ],
+  [
+   "What are the membership fees and dues at Grand Palms?",
+   "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ]
+ ],
+ "sources": [
+  "https://www.thegrandpalms.com/golf",
+  "https://www.thegrandpalms.com/proposed-concept"
+ ],
+ "seoDescription": "Grand Palms homes for sale in Pembroke Pines, around 27 public holes and a hotel, with a new resort proposed.",
+ "listingsHead": "Homes for sale in Grand Palms"
+}
