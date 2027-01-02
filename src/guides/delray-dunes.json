@@ -1,5 +1,5 @@
 {
- "membership": "Member-owned club",
+ "membership": "Required for homebuyers",
  "stats": [
   [
    "1969",
@@ -45,6 +45,18 @@
   [
    "It's a small club.",
    "With 323 homes, members get to know each other."
+  ],
+  [
+   "Club membership is required.",
+   "[Delray Dunes Golf & Country Club](https://www.delraydunes.org/membership) requires homebuyers to join and has a homeowner application. Buying the home doesn't automatically give you the seller's golf privileges."
+  ],
+  [
+   "Confirm golf access for the address.",
+   "Before you make an offer, ask the club to confirm in writing which membership is available to you, what golf it includes, who in your household can play, and when you can start booking tee times."
+  ],
+  [
+   "Check what transfers and what needs approval.",
+   "Ask the club to put in writing what membership the seller holds and whether any part of it can transfer or you'll need to join separately. Get the club and homeowners association application steps, required approvals and deadlines in writing before closing."
   ]
  ],
  "homes": {
@@ -76,6 +88,10 @@
   [
    "What are the membership fees and dues at Delray Dunes?",
    "Fees and dues change, so we don't post them. Fill out the form on this page and we'll send you the current schedule."
+  ],
+  [
+   "Does the seller's golf membership transfer at Delray Dunes?",
+   "Not automatically. Delray Dunes Golf & Country Club requires homebuyers to apply for membership. Ask the club to confirm in writing whether anything transfers for the home you're buying and when your own golf privileges would begin."
   ]
  ],
  "sources": [
@@ -84,5 +100,6 @@
   "https://www.delraydunes.org/amenities",
   "https://www.golfcoursearchitecture.net/content/scot-sherman-to-begin-dye-restoration-at-delray-dunes"
  ],
- "seoDescription": "Delray Dunes homes for sale in Boynton Beach, FL. 323 homes on large lots around Pete Dye's first Florida course. Get the fees and dues."
+ "seoDescription": "Delray Dunes homes for sale in Boynton Beach, FL. 323 homes on large lots around Pete Dye's first Florida course. Get the fees and dues.",
+ "glanceNote": "Delray Dunes is a member-owned club. Membership terms change, so confirm current details with us or the club before you buy."
 }
