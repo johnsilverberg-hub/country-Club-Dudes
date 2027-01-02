@@ -1179,14 +1179,13 @@ function beforeYouBuy(club) {
 }
 
 // afterListings: {head, qa: [[question, answer]], foot} section right after the listings (answers allow [text](url) links).
-function afterListings(club) {
-  const n = club.afterListings;
+function afterListings(club, n = club.afterListings, id = 'club-access') {
   if (!n) return '';
   const link = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`);
-  return `<section class="band light" id="club-access">
+  return `<section class="band light" id="${id}">
   <div class="wrap">
-    <div class="sec-head"><div><h2 style="margin-top:12px">${esc(n.head)}</h2></div></div>
-${(n.qa || []).map(([q, a]) => `    <h3>${esc(q)}</h3>\n    <p>${link(a)}</p>`).join('\n')}
+    <div class="sec-head"><div>${n.eyebrow ? `<p class="eyebrow">${esc(n.eyebrow)}</p>` : ''}<h2 style="margin-top:12px">${esc(n.head)}</h2></div></div>
+${(n.body || []).map((b) => `    <p>${link(b)}</p>\n`).join('')}${(n.qa || []).map(([q, a]) => `    <h3>${esc(q)}</h3>\n    <p>${link(a)}</p>`).join('\n')}
 ${n.foot ? `    <p>${link(n.foot)}</p>\n` : ''}  </div>
 </section>
 `;
@@ -1322,7 +1321,7 @@ ${tagRow(club)}
   </div>
 </section>
 
-${rangefinder(club)}${feeGate(club, section)}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, (DUDE_CAPTIONS[club.slug] || `John Silverberg and Shawn Miller at ${club.name}`).replace('{club}', club.name), esc((DUDE_CAPTIONS[club.slug] || 'John and Shawn at {club}.').replace('{club}', club.name)))}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}${beforeYouBuy(club)}
+${rangefinder(club)}${club.beforeFees ? afterListings(club, club.beforeFees, 'membership-access') : ''}${feeGate(club, section)}${introSection(club)}${hasImage(`dudes/clubs/${club.slug}.jpg`) ? `<section class="band light toured"><div class="wrap">${dudesFigure(`dudes/clubs/${club.slug}.jpg`, (DUDE_CAPTIONS[club.slug] || `John Silverberg and Shawn Miller at ${club.name}`).replace('{club}', club.name), esc((DUDE_CAPTIONS[club.slug] || 'John and Shawn at {club}.').replace('{club}', club.name)))}</div></section>` : ''}${glanceSection(club)}${scorecardSection(club)}${coursesSection(club)}${club.courses || club.memberNotes ? feeBand(club) : ''}${membershipSection(club)}${beforeYouBuy(club)}
 <section class="band sand">
   <div class="wrap">
 ${homesIntro(club)}${buyingNote(club)}    ${listings}
