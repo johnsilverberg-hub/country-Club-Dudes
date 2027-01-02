@@ -1137,7 +1137,7 @@ ${statsStrip(club)}${i || ins ? `    <div class="split club-intro">
         <hr class="rule">
       </div>
       <div class="intro-body">
-${i ? linkNames(i.body, club.slug).map((p) => `        <p>${p}</p>`).join('\n') : ''}
+${i ? linkNames(i.body, club.slug).map((p) => `        <p>${p.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}" target="_blank" rel="noopener">${a}</a>`)}</p>`).join('\n') : ''}
 ${ins ? `        <aside class="insider">
           <p class="eyebrow">The insider take</p>
           <h3>${esc(ins.head)}</h3>
