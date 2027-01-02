@@ -21,14 +21,14 @@
  "intro": {
   "head": "A golfer's club near downtown West Palm",
   "body": [
-   "Bear Lakes Country Club is a private, golf-first club in West Palm Beach, close to downtown and the airport. It has two Jack Nicklaus courses, the Lakes and the Links.",
-   "Davis Love III's Love Golf Design is reimagining the Links Course in the spirit of Macdonald and Raynor. The renovated 22,000-square-foot clubhouse has three dining spots, and there are 6 Har-Tru tennis courts and a poolside tiki bar."
+   "Bear Lakes Country Club is a private, golf-first club in West Palm Beach, close to downtown and the airport. It has two 18-hole courses: Jack Nicklaus's Lakes Course and The Burn, the former Links Course redesigned by Davis Love III's Love Golf Design.",
+   "The renovated 22,000-square-foot clubhouse has three dining spots, and there are 6 Har-Tru tennis courts. The pool is closed for renovations. The new [Aquatics Center](https://www.bearlakes.org/amenities/pool) is under construction. The club expects it to be ready by mid-2027, with a 25-meter pool and lap lanes."
   ]
  },
  "scorecard": {
-  "Golf": "Two 18-hole courses: the Nicklaus Lakes and the Links, being redone by Love Golf Design",
+  "Golf": "Two 18-hole courses: the Lakes Course and The Burn (formerly the Links Course)",
   "Racquets": "6 Har-Tru tennis courts",
-  "Pools": "Pool with tiki bar",
+  "Pools": "Pool closed for renovations. New Aquatics Center expected by mid-2027.",
   "Dining": "Three dining spots in a 22,000 sq ft clubhouse"
  },
  "courses": [
@@ -39,16 +39,16 @@
    "body": "Parkland style, renovated by Nicklaus Design."
   },
   {
-   "name": "The Links Course",
+   "name": "The Burn",
    "where": "Bear Lakes",
-   "by": "Nicklaus Design, reimagined by Love Golf Design",
-   "body": "Rerouted with new greens, bunkers and tees."
+   "by": "Former Links Course, redesigned by Love Golf Design",
+   "body": "Rerouted with new greens, bunkers and tees, in the spirit of Macdonald and Raynor."
   }
  ],
  "memberNotes": [
   [
    "Bear Lakes is built for golfers.",
-   "Ask us whether the Links Course has reopened."
+   "The club lists [tee times](https://www.bearlakes.org/about-us/hours-of-operation) for both the Lakes Course and The Burn."
   ]
  ],
  "homes": {
@@ -67,7 +67,7 @@
  "faq": [
   [
    "Who designed the Bear Lakes courses?",
-   "Jack Nicklaus. Davis Love III's firm is reimagining the Links Course."
+   "Jack Nicklaus designed the Lakes Course. Davis Love III's Love Golf Design redesigned the former Links Course, now called The Burn."
   ],
   [
    "Does Bear Lakes have tennis?",
