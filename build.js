@@ -1110,7 +1110,7 @@ ${club.feeGate.list.map((x) => `        <li>${esc(x)}</li>`).join('\n')}
 function feeBand(club, line) {
   return `<section class="band dark fee-band">
   <div class="wrap">
-    <div><p class="eyebrow">Membership fees &amp; dues</p><h3>${line || `Want the current ${esc(club.name.replace(/^The /, ''))} fees and dues?`}</h3></div>
+    <div><p class="eyebrow">Membership fees &amp; dues</p><h3>${line || (club.feeBandHead ? esc(club.feeBandHead) : '') || `Want the current ${esc(club.name.replace(/^The /, ''))} fees and dues?`}</h3></div>
     <a class="btn gold" href="#fees">Get the fees and dues</a>
   </div>
 </section>
@@ -1175,7 +1175,7 @@ function membershipSection(club) {
   <div class="wrap split">
     <div class="split-intro">
       <p class="eyebrow">Membership</p>
-      <h2>What to know before you join</h2>
+      <h2>${esc(club.memberHead || 'What to know before you join')}</h2>
       <hr class="rule">
       <p>${Array.isArray(club.memberIntro) ? club.memberIntro.map((x) => esc(x).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)).join('</p>\n      <p>') : club.memberIntro ? esc(club.memberIntro) : rfState(club) && !rfState(club).stale ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
       <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
