@@ -2,6 +2,7 @@
 title: "Breakers West Country Club: golf, membership and The Breakers connection"
 description: What to know about Breakers West in West Palm Beach: the renovated Rees Jones course, membership types, summer access to The Breakers, and how buying there works.
 date: 2026-12-30
+updated: 2027-01-02
 author: The Country Club Dudes
 topic: Club guides
 clubs: breakers-west, mayacoo-lakes, bear-lakes
@@ -32,9 +33,10 @@ This is what sets Breakers West apart from other West Palm Beach clubs. Annual m
 
 ## Membership types
 
-The club lists three ways in ([Breakers West Club](https://www.breakerswestclub.com/membership)):
+The club lists four ways in ([Breakers West Club](https://www.breakerswestclub.com/membership)):
 
 - **Rees Jones Annual**, the full year-round membership
+- **Sport & Social Annual**, for the pool, fitness center, tennis, pickleball, Kids' Club and social side of the club
 - **Rees Jones Summer**, a seasonal option
 - **Ocean Club**, a membership tied to The Breakers
 
