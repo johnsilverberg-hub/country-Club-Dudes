@@ -32,7 +32,7 @@ At these clubs you can buy the home without joining.
 - **[Royal Palm Yacht & Country Club](/clubs/royal-palm/).** Membership is separate from the home and by invitation ([East Boca Raton Real Estate](https://sites.google.com/site/eastbocaratonrealestate/home/country-club-communities)).
 - **[Boca Pointe Country Club](/clubs/boca-pointe/).** Membership is optional, with golf and sports options ([Isabella Scott](https://isabellascott.com/?p=233)).
 - **[Boca Lago Country Club](/clubs/boca-lago/).** A non-proprietary club with optional membership ([Isabella Scott](https://isabellascott.com/?p=233)).
-- **[Boca Greens Country Club](/clubs/boca-greens/).** Membership isn't required to buy a home ([Isabella Scott](https://isabellascott.com/?p=233)).
+- **[Boca Greens Country Club](/clubs/boca-greens/).** Membership isn't required to buy a home ([Isabella Scott](https://isabellascott.com/?p=233)). The golf course is closed.
 
 ## Why mandatory membership matters
 

@@ -574,8 +574,8 @@ const FRONT_NINE = [
 function matchSection(club) {
   const head = club
     ? `<p class="eyebrow">Interested in ${esc(club.name)}?</p>
-      <h2>Get the real numbers and what's for sale.</h2>
-      <p class="intro">Tell us a little about what you want and we'll send current listings, membership costs, and similar clubs worth a look.</p>`
+      <h2>${esc(club.matchHead || "Get the real numbers and what's for sale.")}</h2>
+      <p class="intro">${esc(club.matchIntro || "Tell us a little about what you want and we'll send current listings, membership costs, and similar clubs worth a look.")}</p>`
     : `<p class="eyebrow">Club Match</p>
       <h2>Tell us how you play. We'll send your short list.</h2>
       <ol class="steps">
@@ -893,7 +893,7 @@ function listingsBelowHtml(c) {
 
 // listingsAfter: optional paragraphs under the live-listings line ([text](url) links allowed, e.g. (#fees)).
 function listingsAfterHtml(c) {
-  return (c.listingsAfter || []).map((p) => `        <p>${esc(p).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>\n`).join('');
+  return (c.listingsAfterHead ? `        <h3 class="listings-after-head">${esc(c.listingsAfterHead)}</h3>\n` : '') + (c.listingsAfter || []).map((p) => `        <p>${esc(p).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>\n`).join('');
 }
 
 // Hero "See homes for sale" button: opens the live IDX search for this club or community when there is
