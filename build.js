@@ -874,7 +874,7 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
   if (live) return `${head(0)}
     <div class="listings" id="listings">
         <p class="pending">See every home for sale in ${esc(c.name)} right now, live from the MLS.</p>
-        <div class="cta-row"><a class="btn solid" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale in ${esc(c.name)}</a><a class="btn outline" href="#match">Get alerts for new listings</a></div>
+${listingsAfterHtml(c)}        <div class="cta-row"><a class="btn solid" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale in ${esc(c.name)}</a><a class="btn outline" href="#match">Get alerts for new listings</a></div>
       </div>`;
   return `${head(0)}
     <div class="listings" id="listings">
@@ -882,6 +882,11 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
         <p>${esc((c.listingsPending || [])[1] || "Want to see what's for sale here today? Send a Club Match below and John will send you every active listing.")}</p>
         <a class="btn solid" href="#match">Send me the listings</a>
       </div>`;
+}
+
+// listingsAfter: optional paragraphs under the live-listings line ([text](url) links allowed, e.g. (#fees)).
+function listingsAfterHtml(c) {
+  return (c.listingsAfter || []).map((p) => `        <p>${esc(p).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>\n`).join('');
 }
 
 // Hero "See homes for sale" button: opens the live IDX search for this club or community when there is
