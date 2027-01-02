@@ -875,13 +875,20 @@ ${items.map((l) => `      <a class="listing" href="${esc(l.url || data.url || '#
     <div class="listings" id="listings">
         <p class="pending">${c.listingsLive ? esc(c.listingsLive) : `See every home for sale in ${esc(c.name)} right now, live from the MLS.`}</p>
 ${listingsAfterHtml(c)}        <div class="cta-row"><a class="btn solid" href="${esc(live)}" target="_blank" rel="noopener">See homes for sale in ${esc(c.name)}</a><a class="btn outline" href="#match">Get alerts for new listings</a></div>
-      </div>`;
+${listingsBelowHtml(c)}      </div>`;
   return `${head(0)}
     <div class="listings" id="listings">
         <p class="pending">${esc((c.listingsPending || [])[0] || `Live listings for ${c.name} are coming soon.`)}</p>
 ${listingsAfterHtml(c)}        <p>${esc((c.listingsPending || [])[1] || "Want to see what's for sale here today? Send a Club Match below and John will send you every active listing.")}</p>
         <a class="btn solid" href="#match">Send me the listings</a>
       </div>`;
+}
+
+// listingsBelow: {eyebrow, head, body} box just below the live-listing buttons ([text](url) links allowed).
+function listingsBelowHtml(c) {
+  const n = c.listingsBelow;
+  if (!n) return '';
+  return `        <div class="listings-below">${n.eyebrow ? `<p class="eyebrow">${esc(n.eyebrow)}</p>` : ''}<h3>${esc(n.head)}</h3>${n.body.map((p) => `<p>${esc(p).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>`).join('')}</div>\n`;
 }
 
 // listingsAfter: optional paragraphs under the live-listings line ([text](url) links allowed, e.g. (#fees)).
@@ -1153,7 +1160,7 @@ function membershipSection(club) {
       <p class="eyebrow">Membership</p>
       <h2>What to know before you join</h2>
       <hr class="rule">
-      <p>${Array.isArray(club.memberIntro) ? club.memberIntro.map((x) => esc(x).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}" target="_blank" rel="noopener">${a}</a>`)).join('</p>\n      <p>') : club.memberIntro ? esc(club.memberIntro) : rfState(club) && !rfState(club).stale ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
+      <p>${Array.isArray(club.memberIntro) ? club.memberIntro.map((x) => esc(x).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)).join('</p>\n      <p>') : club.memberIntro ? esc(club.memberIntro) : rfState(club) && !rfState(club).stale ? "The Rangefinder at the top of this page gives you rounded estimates. Fees and dues change, so ask us and we'll send the current schedule." : "We don't publish fees or dues because they change. Ask us and we'll send the current schedule."}</p>
       <div class="cta-row"><a class="btn gold" href="#fees">Get the fees and dues</a></div>
 ${membershipReads()}    </div>
     <ul class="notes">
@@ -1204,7 +1211,7 @@ function buyingNote(club) {
 function homesIntro(club) {
   const h = club.homes;
   if (!h) return '';
-  return `    <div class="sec-head homes-head"><div><p class="eyebrow">Real estate</p><h2 style="margin-top:12px">${esc(h.head)}</h2></div><div class="homes-body">${h.body.map((p) => `<p>${esc(p)}</p>`).join('')}</div></div>
+  return `    <div class="sec-head homes-head"><div><p class="eyebrow">Real estate</p><h2 style="margin-top:12px">${esc(h.head)}</h2></div><div class="homes-body">${h.body.map((p) => `<p>${esc(p).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a class="text-link" href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`)}</p>`).join('')}</div></div>
 `;
 }
 
